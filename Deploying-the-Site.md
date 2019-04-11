@@ -65,11 +65,11 @@ After you are finished with your changes and confirmed that all is working and l
 #### Create a PR Against the Release Branch in GitHub
 In GitHub, create a PR against the release branch.
 
-1. Click ***New Pull Request*** or ***Create Pull Request***.
-2. Select ***base: release-branch-name*** and then ***compare: working-branch-name***.
+1. Click **New Pull Request** or **Create Pull Request**.
+2. Select **base: release-branch-name** and then **compare: working-branch-name**.
 3. Add your reviewers to the pull request.
 4. Assign the `doc release` label.
-4. Click ***Create PR***.
+4. Click **Create PR**.
 5. Confirm that you only see the expected changes and that all the tests pass. 
 
 ### You are Making a Hotfix Change
