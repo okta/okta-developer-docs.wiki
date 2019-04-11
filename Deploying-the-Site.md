@@ -11,7 +11,7 @@ Use these steps to add your changes to a release branch.
 #### Create a Release Branch
 > Note: These steps assume that a release branch has not already been created. If it has, skip to step [Create a Working Branch off of the Release Branch](#create-a-working-branch-off-of-the-release-branch). 
 
-Create a new branch for the release using the [Monthly Release Plan Calendar](https://oktawiki.atlassian.net/wiki/spaces/eng/pages/79825358/Monthly+Release+Plan+Calendar) to name the release. For example, a monthly release branch might be named **release-2019.04.0** and a weekly release branch might be named **release-2019.04.0**.
+Create a new branch for the release using the [Monthly Release Plan Calendar](https://oktawiki.atlassian.net/wiki/spaces/eng/pages/79825358/Monthly+Release+Plan+Calendar) to name the release. For example, a monthly release branch might be named **release-2019.04.0** and a weekly release branch might be named **release-2019.04.1**.
 
 1. Ensure that your local master branch is up-to-date with remote:
 
