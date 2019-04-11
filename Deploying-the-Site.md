@@ -1,11 +1,15 @@
-Changes are automatically deployed from the `master` branch. We use a release branch to collect doc PRs that can't be pushed until the next release. If you have changes that can't wait until the next release, such as blog posts or critical doc bug fixes, use the hotfix process.
+Changes are automatically deployed from the `master` branch. We use a release branch to collect doc PRs that can't be pushed until the next release. If you have changes that can't wait until the next release, such as blog posts or critical doc bug fixes, use the Non-Release-Related Content process.
 
-- [You are deploying the release branch](#you-are-deploying-the-release-branch-with-rn-and-release-related-changes)
-- [You are deploying a hotfix change](#you-are-making-a-hotfix-change)
+- [Release-Related Content](#release-related content)
+- [Not Release-Related Content](#not-release-related content)
 
-All changes must be merged into the `master` branch to be published. 
+> Note: All changes must be merged into the `master` branch to be published.
 
-### You are Deploying the Release Branch with RN and Release-Related Changes
+## Prerequisites
+*  Cloned the okta-developer-docs repo
+*  Yarn installed
+
+### Release-Related Content
 Use these steps to add your changes to a release branch.
 
 #### Create a Release Branch
@@ -47,11 +51,6 @@ Next you need to create your working branch for the changes that you want includ
 ```bash
    [okta-developer-docs branch]$ yarn dev
  ```
-> Note: If you haven't installed yarn yet: 
-
-```bash
-   [okta-developer-docs branch]$ yarn install
- ```
 #### Push the Working Branch to GitHub
 After you are finished with your changes and confirmed that all is working and looking the way that it should locally, push your branch.
 
@@ -72,18 +71,17 @@ In GitHub, create a PR against the release branch.
 4. Click **Create PR**.
 5. Confirm that you only see the expected changes and that all the tests pass. 
 
-### You are Making a Hotfix Change
-
-Hotfix commits are merged in to the `master` branch. About fifteen minutes after it's merged, it's live on developer.okta.com (deployed via CI).
+### Not Release-Related Content
+Content not related to a release are merged in to the `master` branch. About fifteen minutes after it's merged, it's live on developer.okta.com (deployed via CI).
 
 #### Contributor
 
-1. Fetch latest from origin and create a new topic branch off of `source`:
+1. Fetch latest from origin and create a new topic branch off of `master`:
 
     ```bash
-    [okta.github.io source]$ git fetch origin
-    [okta.github.io source]$ git merge origin/source
-    [okta.github.io source]$ git checkout -b my-hotfix-branch
+    [okta.github.io master]$ git fetch origin
+    [okta.github.io master]$ git merge origin/master
+    [okta.github.io master]$ git checkout -b my-branch
     ```
 2. Make your changes inside the `packages/@okta/vuepress-site/` directory.
 
