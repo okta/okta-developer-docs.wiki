@@ -6,8 +6,8 @@ Changes are automatically deployed from the `master` branch. We use a release br
 > Note: All changes must be merged into the `master` branch to be published.
 
 ## Prerequisites
-*  Cloned the okta-developer-docs repo
-*  Yarn installed
+*  Clone the okta-developer-docs repo
+*  Install Yarn
 
 ### Release-Related Content
 Use these steps to add your changes to a release branch.
