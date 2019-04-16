@@ -79,9 +79,9 @@ Content not related to a release are merged in to the `master` branch. About fif
 1. Fetch latest from origin and create a new topic branch off of `master`:
 
     ```bash
-    [okta.github.io master]$ git fetch origin
-    [okta.github.io master]$ git merge origin/master
-    [okta.github.io master]$ git checkout -b my-branch
+    [okta-developer-docs master]$ git fetch origin
+    [okta-developer-docs master]$ git merge origin/master
+    [okta-developer-docs master]$ git checkout -b my-branch
     ```
 2. Make your changes inside the `packages/@okta/vuepress-site/` directory.
 
