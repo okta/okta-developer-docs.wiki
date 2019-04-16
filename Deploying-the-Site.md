@@ -1,7 +1,7 @@
 Changes are automatically deployed from the `master` branch. We use a release branch to collect doc PRs that can't be pushed until the next release. If you have changes that can't wait until the next release, such as blog posts or critical doc bug fixes, use the Non-Release-Related Content process.
 
-- [Release-Related Content](#release-related content)
-- [Not Release-Related Content](#not-release-related content)
+- [Release-Related Content](#release-related-content)
+- [Not Release-Related Content](#not-release-related-content)
 
 > Note: All changes must be merged into the `master` branch to be published.
 
