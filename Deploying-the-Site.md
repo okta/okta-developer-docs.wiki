@@ -26,7 +26,7 @@ Create a new branch for the release using the [Monthly Release Plan Calendar](ht
 2. Create the release branch:
 
 ```bash
-   [okta.github.io master]$ git checkout -b release-branch-name
+   [okta-developer-docs master]$ git checkout -b release-branch-name
 ```
 #### Create a Working Branch off of the Release Branch
 Next you need to create your working branch for the changes that you want included in the release.
