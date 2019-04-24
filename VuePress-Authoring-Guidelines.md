@@ -43,7 +43,17 @@ Available operations are:
 * `post`
 * `get` 
 * `put`
-* `delete` 
+* `delete`
+
+For example, this Markdown: 
+
+```html
+<ApiOperation method="delete" url="/api/v1/apps" />
+```
+
+would render as:
+
+![](https://github.com/okta/okta-developer-docs/blob/master/.github/images/api-operations-rendered.png)
 
 ### Lifecycle Tags
 
@@ -53,6 +63,16 @@ We have special markdown tags and a custom plugin which enables you to mark cont
 
 * Early Access content: `<ApiLifecycle access="ea" />`
 * Deprecated content: `<ApiLifecycle access="deprecated" />`
+
+For example, if you add
+
+```html
+<ApiLifecycle access="beta" />
+``` 
+
+this would render as:
+
+![](https://github.com/okta/okta-developer-docs/blob/master/.github/images/api-lifecycle-rendered.png)
 
 ### Images
 
@@ -67,3 +87,29 @@ The image files (we prefer `.png`) should be added to the `packages/@okta/vuepre
 If you'd like to add something to the navigation bar, edit the following file:
 
 `packages/@okta/vuepress-site/.vuepress/nav/main.js`
+
+### Category Links
+If you need to include a list of links for a category group which was defined in the frontmatter, you can use the `CategoryLinks` component.
+
+As long as you have the category defined in your markdowns frontmatter such as:
+
+```
+---
+category: myCategory
+---
+```
+
+You can then use the `<CategoryLinks>` tag:
+
+```html
+<CategoryLinks category="myCategory" />
+```
+
+A few options are provided for you to allow for some customization:
+
+| Property    | Description                                                                                   |
+|-------------|-----------------------------------------------------------------------------------------------|
+| category    | The category you want to display for the links. This is based on your markdown frontmatter    |
+| linkPrefix  | [ADVANCED] This property allows you to include links based on the path, instead of a category |
+| sort        | Allows you to sort based on the defined property                                              |
+| showExcerpt | This property defaults to `true` and will display the frontmatter excerpt                     |
