@@ -31,7 +31,7 @@ The content under the front matter should not have any `h1`s - this will be set 
 
 All `h2`s in the content will be rendered as a link in the table of contents that renders on the right of the page.
 
-> Note: Headings will only render alphanumeric characters, along with `-` (dash) and `_` (underscore). All other characters will be removed.
+> Note: Anchor tags for headings will only render alphanumeric characters, along with `-` (dash) and `_` (underscore). All other characters will be removed.
 
 ### API CRUD Tags
 
