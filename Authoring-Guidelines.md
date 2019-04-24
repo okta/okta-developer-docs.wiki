@@ -4,7 +4,7 @@ File names should be short, all lowercase, with words separated by hyphens.
 
 ### Front Matter
 
-Every page can specify a layout in its [front matter](https://v1.vuepress.vuejs.org/guide/markdown.html#front-matter). If you do not specify a `layout`, VuePress will default to the default one, which is simply `Layout`. So for a standard API reference page page, you would use this front matter:
+Every page can specify a layout in its [front matter](https://v1.vuepress.vuejs.org/guide/markdown.html#front-matter). If you do not specify a `layout`, VuePress will default to the default one, which is simply `Layout`. So for a standard API reference page, you would use this front matter:
 
 ```
 ---
