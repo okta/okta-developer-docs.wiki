@@ -1,16 +1,16 @@
-Changes are automatically deployed from the `master` branch. We use a release branch to collect doc PRs that can't be pushed until the next release. If you have changes that can't wait until the next release, such as blog posts or critical doc bug fixes, use the Non-Release-Related Content process.
+Changes are automatically deployed when they are merged into the `master` branch. We use a release branch to collect doc PRs that can't be pushed until the next release. If you have changes that don't need to wait until the next release, use the All Other Content process.
 
 - [Release-Related Content](#release-related-content)
-- [Not Release-Related Content](#not-release-related-content)
+- [All Other Content](#all-other-content)
 
 > Note: All changes must be merged into the `master` branch to be published.
 
 ## Prerequisites
-*  Clone the okta-developer-docs repo
-*  Install Yarn
+*  Follow [the Contributing instructions](https://github.com/okta/okta-developer-docs#contributing)
 
 ### Release-Related Content
-Use these steps to add your changes to a release branch.
+
+Use these steps to add your changes related to a scheduled Monolith release.
 
 #### Create a Release Branch
 > Note: These steps assume that a release branch has not already been created. If it has, skip to step [Create a Working Branch off of the Release Branch](#create-a-working-branch-off-of-the-release-branch). 
@@ -73,14 +73,13 @@ In GitHub, create a PR against the release branch.
 4. Click **Create PR**.
 5. Confirm that you only see the expected changes and that all the tests pass. 
 
-### Not Release-Related Content
-Content not related to a release are merged in to the `master` branch. About fifteen minutes after it's merged, it's live on developer.okta.com (deployed via CI).
-
-#### Contributor
+### All Other Content
+Content not related to a release is merged in to the `master` branch. About fifteen minutes after it's merged, it's live on developer.okta.com (deployed via CI).
 
 1. Fetch latest from origin and create a new topic branch off of `master`:
 
     ```bash
+    [okta-developer-docs branch]$ git checkout master
     [okta-developer-docs master]$ git fetch origin
     [okta-developer-docs master]$ git merge origin/master
     [okta-developer-docs master]$ git checkout -b my-branch
@@ -92,10 +91,6 @@ Content not related to a release are merged in to the `master` branch. About fif
 4. After you are happy with your changes, commit them, push the branch, and create a new Pull Request. Leave the base branch as `master`.
 
 5. Get it reviewed. When it passes the Travis test and is approved, it can be merged.
-
-#### Reviewer
-
-Verify that the only changed files are the files in `packages/@okta/vuepress-site/`, and the files that have been copied to root as a result of the `packages/@okta/vuepress-site/` changes.
 
 ## In case of problems with publication
 
