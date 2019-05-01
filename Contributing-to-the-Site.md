@@ -6,7 +6,8 @@ Changes are automatically deployed when they are merged into the `master` branch
 > Note: All changes must be merged into the `master` branch to be published.
 
 ## Prerequisites
-*  Follow [the Contributing instructions](https://github.com/okta/okta-developer-docs#contributing)
+
+The following instructions assume that you have already [installed all of the required software](https://github.com/okta/okta-developer-docs#getting-started).
 
 ### Release-Related Content
 
