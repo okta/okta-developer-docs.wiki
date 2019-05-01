@@ -9,7 +9,7 @@ Changes are automatically deployed when they are merged into the `master` branch
 
 The following instructions assume that you have already [installed all of the required software](https://github.com/okta/okta-developer-docs#getting-started).
 
-### Release-Related Content
+## Release-Related Content
 
 Use these steps to add your changes related to a scheduled Monolith release.
 
@@ -74,7 +74,7 @@ In GitHub, create a PR against the release branch.
 4. Click **Create PR**.
 5. Confirm that you only see the expected changes and that all the tests pass. 
 
-### All Other Content
+## All Other Content
 Content not related to a release is merged in to the `master` branch. About fifteen minutes after it's merged, it's live on developer.okta.com (deployed via CI).
 
 1. Fetch latest from origin and create a new topic branch off of `master`:
