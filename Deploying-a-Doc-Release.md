@@ -29,7 +29,7 @@ Before you start, you should have already gotten approved Release Note text via 
     ```
    [okta-developer-docs rn-entry-20xx.xx.x]$ git add .
    [okta-developer-docs rn-entry-20xx.xx.x]$ git commit -m "Adding new rn entry"
-   [okta-developer-docs rn-entry-20xx.xx.x]$ git push -u origin release-20xx.xx.x
+   [okta-developer-docs rn-entry-20xx.xx.x]$ git push -u origin rn-entry-20xx.xx.x
    ```
 
 1. Make a screenshot of the entry and send it for Security approval.
@@ -40,11 +40,46 @@ Before you start, you should have already gotten approved Release Note text via 
     - Click **Create PR**
     - Assign a developer docs writer as a reviewer
     - Confirm that you only see the expected changes and that all the tests pass
-    - After the PR is approved and all tests pass, merge the PR into the release branch
+
+1. After the PR is approved and all tests pass, **Squash and merge** the PR into the release branch
 
 ### Merge All Relevant Pre-Existing PRs
 
-### Update the Event Types Catalogue
+You should now have the Release Notes entry merged into the release branch. The next step should be to merge all other relevant PRs into the release branch. 
 
-### Confirm Your Updates
+If applicable, you should now add any links from the Release Notes out to the updated documentation. To do this, you should pull down the updated release branch and build a preview of the site:
 
+   ```
+   [okta-developer-docs rn-entry-20xx.xx.x]$ git checkout release-20xx.xx.x
+   [okta-developer-docs release-20xx.xx.x]$ git pull
+   [okta-developer-docs release-20xx.xx.x]$ yarn dev
+   ```
+
+Once the site is built, you should be able to navigate to any sections of new documentation and copy the required URLs and anchors for your links. Once you are down, add and commit your changes.
+
+   ```
+   [okta-developer-docs release-20xx.xx.x]$ git commit -am "Adding links"
+   ```
+
+### (Monthly only) Update the Event Types Catalogue
+
+If (and only if) this is a Monthly release, you should update the Event Types Catalogue JSON. 
+
+> Before you can run this script, make sure you are connected to the VPN.
+
+   ```
+   [okta-developer-docs release-20xx.xx.x]$ npm run update-event-types
+   ```
+
+If there are any updates (which you can confirm with a `git status`), make sure to add and commit them.
+
+   ```
+   [okta-developer-docs release-20xx.xx.x]$ git commit -am "Updated event types catalogue"
+   [okta-developer-docs release-20xx.xx.x]$ git push
+   ```
+
+At this point, you can create a PR for the release branch into the `master` branch, ask a fellow dev doc writer for approval, and wait for the Monolith deploy email.
+
+### Deploy the Doc Release
+
+Once you get the Monolith deployment notification, you can **Squash and merge** the PR into the Master branch. The documentation update(s) should be live within 20-30 minutes.
