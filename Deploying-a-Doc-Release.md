@@ -1,5 +1,3 @@
-> **Work In Progress** <img src="https://thumbs.gfycat.com/JoyfulAfraidAltiplanochinchillamouse.webp" align="right" width="256px">
-
 This page is intended for Developer Documentation writers looking to deploy documentation updates related to a numbered release. Put differently, it shows you how to get `release-20xx.xx.x` into `master` cleanly, with all required documentation updates for that release.
 
 ### Prerequisites
