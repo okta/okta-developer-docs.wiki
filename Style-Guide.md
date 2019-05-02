@@ -1,8 +1,4 @@
-## How We Write Things
-
-This style guide should be used for all documentation on the
-developer.okta.com site. It can also be used as guidance for writing
-developer blog posts.
+This style guide should be used for all documentation on the developer.okta.com site. It can also be used as guidance for writing developer blog posts.
 
 > For any topic not covered here, we use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/). If you don't find it in either this guide or in Microsoft's, refer to the Chicago Manual of Style.
 
