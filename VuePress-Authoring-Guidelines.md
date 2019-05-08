@@ -33,6 +33,14 @@ All `h2`s in the content will be rendered as a link in the table of contents tha
 
 > Note: Anchor tags for headings will only render alphanumeric characters, along with `-` (dash) and `_` (underscore). All other characters will be removed.
 
+### Okta URLs
+
+Any generic Okta URL should be added with the following format:
+
+`https://{yourOktaDomain}/further/path/goes/here`
+
+If the reader has an active session, the `{yourOktaDomain}` placeholder text will be replaced by their actual Okta Org URL.
+
 ### API CRUD Tags
 
 CRUD operation graphics are rendered using the following code:
