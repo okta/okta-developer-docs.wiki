@@ -18,7 +18,7 @@ Before you start, you should have already gotten approved Release Note text via 
    [okta-developer-docs release-20xx.xx.x]$ git checkout -b rn-entry-20xx.xx.x
    ```
 
-1. Create a new directory and file under `/docs/change-log`, following the naming pattern. Copy the contents of a previous entry and update the text accordingly.
+1. Create a new directory and file under `/docs/release-notes`, following the naming pattern. Copy the contents of a previous entry and update the text accordingly.
 
 1. You should confirm that every entry in the Release Notes either (1) has a corresponding [open doc PR](https://github.com/okta/okta-developer-docs/pulls), or (2) does not require a documentation update (bugs, for example).
 
@@ -43,17 +43,18 @@ Before you start, you should have already gotten approved Release Note text via 
 
 ### Merge All Relevant Pre-Existing PRs
 
-You should now have the Release Notes entry merged into the release branch. The next step should be to merge all other relevant PRs into the release branch. 
+You should now have the Release Notes entry merged into the release branch. The next step should be to merge all other relevant PRs into the release branch. PRs targeting a specific release should have a "docs release" label, though this is not guaranteed.
 
-If applicable, you should now add any links from the Release Notes out to the updated documentation. To do this, you should pull down the updated release branch and build a preview of the site:
+If applicable, you should now add any links from the Release Notes out to the updated documentation. To do this, you should pull down the updated release branch, update your dependencies, and build a preview of the site:
 
    ```
    [okta-developer-docs rn-entry-20xx.xx.x]$ git checkout release-20xx.xx.x
    [okta-developer-docs release-20xx.xx.x]$ git pull
+   [okta-developer-docs release-20xx.xx.x]$ yarn
    [okta-developer-docs release-20xx.xx.x]$ yarn dev
    ```
 
-Once the site is built, you should be able to navigate to any sections of new documentation and copy the required URLs and anchors for your links. Once you are down, add and commit your changes.
+Once the site is built, you should be able to navigate to any sections of new documentation and copy the required URLs and anchors for your links. You should also confirm that the new Release Notes entry looks and behaves as expected by navigating to `http://localhost:8080/docs/release-log/` Once you are done, confirm that everything works as expected by add and commit your changes.
 
    ```
    [okta-developer-docs release-20xx.xx.x]$ git commit -am "Adding links"
@@ -61,23 +62,43 @@ Once the site is built, you should be able to navigate to any sections of new do
 
 ### (Monthly only) Update the Event Types Catalogue
 
-If (and only if) this is a Monthly release, you should update the Event Types Catalogue JSON. 
+If (and **only** if) this is a Monthly release, you should update the Event Types Catalogue JSON. 
 
 > Before you can run this script, make sure you are connected to the VPN.
 
    ```
    [okta-developer-docs release-20xx.xx.x]$ npm run update-event-types
    ```
+> If you get a "Could not download file" error, try reconnecting to the VPN.
 
-If there are any updates (which you can confirm with a `git status`), make sure to add and commit them.
+If there are any updates (which you can confirm with a `git status`, the only file that should change is `/vuepress-site/data/event-types.json`), make sure to add and commit them.
 
    ```
    [okta-developer-docs release-20xx.xx.x]$ git commit -am "Updated event types catalogue"
    [okta-developer-docs release-20xx.xx.x]$ git push
    ```
 
-At this point, you can create a PR for the release branch into the `master` branch, ask a fellow dev doc writer for approval, and wait for the Monolith deploy email.
+At this point, you can create a PR for the release branch into the `master` branch (using the UI, as above), ask a fellow dev doc writer for approval, and wait for the Monolith deploy email sent from Ops.
 
 ### Deploy the Doc Release
 
 Once you get the Monolith deployment notification, you can **Squash and merge** the PR into the Master branch. The documentation update(s) should be live within 20-30 minutes.
+
+After you have merged the branch, there are a few final steps:
+
+1. Delete the release branch you just merged by clicking the "Delete branch" button at the bottom of the PR.
+
+1. You should also delete your local copy of that branch:
+
+  ```
+  [okta-developer-docs release-20xx.xx.x]$ git checkout master
+  [okta-developer-docs master]$ git branch -D release-20xx.xx.x
+  ```
+
+1. Finally, if a branch does not already exist for the next Monolith release, you should create it now:
+
+  ```
+  [okta-developer-docs master]$ git branch -b release-20xx.yy.y
+  [okta-developer-docs release-20xx.yy.y]$ git push -u origin release-20xx.yy.y
+  ```
+  
