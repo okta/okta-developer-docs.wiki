@@ -34,7 +34,7 @@ Before you start, you should have already gotten approved Release Note text via 
 
 1. After Security approves, create a doc PR against the Release Branch in GitHub:
     - Click **New Pull Request**
-    - Select base: release-20xx.xx.x and then compare: release-20xx.xx.x
+    - Select base: release-20xx.xx.x and then compare: rn-entry-20xx.xx.x
     - Click **Create PR**
     - Assign a developer docs writer as a reviewer
     - Confirm that you only see the expected changes and that all the tests pass
