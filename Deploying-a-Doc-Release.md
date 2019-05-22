@@ -99,7 +99,7 @@ After you have merged the branch, there are a few final steps:
 
   ```
   [okta-developer-docs master]$ git pull
-  [okta-developer-docs master]$ git branch -b release-20xx.yy.y
+  [okta-developer-docs master]$ git checkout -b release-20xx.yy.y
   [okta-developer-docs release-20xx.yy.y]$ git push -u origin release-20xx.yy.y
   ```
   
