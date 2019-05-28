@@ -3,6 +3,7 @@ This most often happens if you branch off of one branch, but then create a PR in
 
 To fix this, you will rebase the release branch against `master`, and then rebase your branch against the release branch.
 
+0. `git fetch origin`
 1. `git checkout master`
 2. `git pull`
 3. `git checkout release-20xx.x.x`
