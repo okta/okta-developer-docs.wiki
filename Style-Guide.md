@@ -131,7 +131,7 @@ overlap the right-nav by adding this immediately after the table:
 
 ### JSON Examples
 
-Examples should be actual JSON requests to, and responses from, our server. You should _not_ ever be creating examples by hand. 
+Examples should be actual JSON requests to, and responses from, our server. You should _not_ ever be creating examples by hand. If you have any doubts about security/privacy you are free to modify the JSON examples once you have copied them, but they should always resemble real examples as much as possible.
 
 ### Dates
 
