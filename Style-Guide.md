@@ -129,6 +129,10 @@ overlap the right-nav by adding this immediately after the table:
 
 `{:.table .table-word-break}`
 
+### JSON Examples
+
+Examples should be actual JSON requests to, and responses from, our server. You should _not_ ever be creating examples by hand. 
+
 ### Dates
 
 Use Microsoft Style if you have to mention a date. This is written "Month Day, Year": May 3, 2017.
