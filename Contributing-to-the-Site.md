@@ -87,7 +87,7 @@ Content not related to a release is merged in to the `master` branch. About fift
     ```
 2. Make your changes inside the `packages/@okta/vuepress-site/` directory.
 
-3. Confirm that VuePress builds a local version of the site by running `yarn dev` and then navigating to http://localhost:8080/documentation/. Check your changes.
+3. Confirm that VuePress builds a local version of the site by running `yarn dev` and then navigating to http://localhost:8080/docs/. Check your changes.
 
 4. After you are happy with your changes, commit them, push the branch, and create a new Pull Request. Leave the base branch as `master`.
 
