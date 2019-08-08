@@ -49,7 +49,7 @@ Next you need to create your working branch for the changes that you want includ
 
 3. Make your changes inside the `packages/@okta/vuepress-site/` directory.
 
-4. Confirm that VuePress builds a local version of the site by running `yarn dev` and then navigating to http://localhost:8080/documentation/. Check your changes.
+4. Confirm that VuePress builds a local version of the site by running `yarn dev` and then navigating to http://localhost:8080/docs/. Check your changes.
 
 ```bash
    [okta-developer-docs branch]$ yarn dev
