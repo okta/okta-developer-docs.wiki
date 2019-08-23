@@ -182,6 +182,7 @@ Some best practices for writing alt text:
    - Location
    - Orientation
    - Texture
+
 To specify alt text for an image in a markdown file, place the alt text in between quotes after the path:
 
 `![Hook Call Steps Diagram](/img/hook-call-steps.png "Displays the sequence of steps in the Inline Hook flow.")`
