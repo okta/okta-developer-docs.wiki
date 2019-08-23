@@ -171,6 +171,17 @@ Some best practices for writing alt text:
 - Describe the image and be specific - use both the image’s subject and context
 - Keep text to less than 125 characters.
 - Don’t start with “picture of” or “image of”
-
+- Describe the image and be specific - use both the image’s subject and context
+- Be clear that it's a diagram
+- Be clear about what it's showing
+- Don't repeat other text that already describes details of the change or UI
+- Avoid describing items using words that indicate:
+   - Size or relative sizes
+   - Shapes
+   - Colors
+   - Location
+   - Orientation
+   - Texture
 To specify alt text for an image in a markdown file, place the alt text in between quotes after the path:
+
 `![Hook Call Steps Diagram](/img/hook-call-steps.png "Displays the sequence of steps in the Inline Hook flow.")`
