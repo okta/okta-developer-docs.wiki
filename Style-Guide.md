@@ -162,3 +162,15 @@ Follow these best practices when possible:
 
     -   Preferred: "If you typed "Malfoyle" in the username box, the
         Sign-In Widget turned black.
+
+### Define alt text for images/diagrams
+
+Alt text is the written copy that appears in place of an image on a web page if the image fails to load on a user’s screen. This text helps screen-reading tools describe images to visually impaired readers and allows search engines to better crawl and rank a web site. Every image must have the img alt tag, per accessibility standards.
+
+Some best practices for writing alt text:
+- Describe the image and be specific - use both the image’s subject and context
+- Keep text to less than 125 characters.
+- Don’t start with “picture of” or “image of”
+
+To specify alt text for an image in a markdown file, place the alt text in between quotes after the path:
+`![Hook Call Steps Diagram](/img/hook-call-steps.png "Displays the sequence of steps in the Inline Hook flow.")`
