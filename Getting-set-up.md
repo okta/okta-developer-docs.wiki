@@ -44,3 +44,13 @@ This starts a preview server on your machine, and watches all files for changes.
 The preview server supports hot reloading: after the server is running on your machine, any changes you make to Markdown content appear automatically in your browser within a few seconds. Note that any changes to the page frontmatter or site configuration require you to stop and start the preview server.
 
 Stop the preview server by pressing `CTRL+c`.
+
+### Running tests
+Running the tests before committing should be done and can be accomplished by running `yarn test` from the terminal. This will run a series of tests to make sure that everything is working as expected and that your changes did not affect anything that was not planned.
+
+> Note: If you're already running the preview server locally, you can run `yarn test-only` instead. This skips starting up the preview server.
+
+If your test run fails unexpectedly, try executing `yarn stop` and running the tests again.
+
+### What About Building the Site Before Committing?
+There is no need to build the rendered site before committing and submitting a PR. This will all happen on the CI side to test and build the rendered site.
