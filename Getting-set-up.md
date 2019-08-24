@@ -27,7 +27,7 @@ cd okta-developer-docs
 yarn install
 ```
 
-This will install everything you need to build the documentation on your machine.
+This installs everything you need to build the documentation on your machine.
 
 ### Previewing the site
 
@@ -41,6 +41,6 @@ This starts a preview server on your machine, and watches all files for changes.
 
  > Note: if you try to visit the root, you will get a 404 page.  You must visit a path corresponding to a [directory under `vuepress-site`](https://github.com/okta/okta-developer-docs/tree/master/packages/%40okta/vuepress-site), like `/docs/`.
 
-The preview server supports hot reloading. Once the server is running on your machine, any changes you make to Markdown content will appear automatically in your browser within a few seconds. Note that changes to page frontmatter or site configuration require you to stop and start the preview server.
+The preview server supports hot reloading: after the server is running on your machine, any changes you make to Markdown content appear automatically in your browser within a few seconds. Note that any changes to the page frontmatter or site configuration require you to stop and start the preview server.
 
-Stop the preview server by pressing CTRL+c
+Stop the preview server by pressing `CTRL+c`.
