@@ -12,28 +12,18 @@ More information about writing content for VuePress can be found in our [VuePres
 
 ## Directory Structure
 
-### Summary
+Every guide is based in a subdirectory under `packages/@okta/vuepress-site/docs/guides/`.  The subdirectory name is used in the url for the guide, so follow best practices for URLs (human-readable, lowercase, no spaces, no special characters other than '-'). For example:
+`packages/@okta/vuepress-site/docs/guides/name-of-guide/name-of-framework/name-of-section`
 
-Each guide URL is organized as:
-* `/guides/NAME-OF-GUIDE/NAME-OF-FRAMEWORK/NAME-OF-SECTION`
-Maps to a directory tree:
-* `guides/NAME-OF-GUIDE/NAME-OF-SECTION/index.md`
-Framework-specific text/code bits are in separate files named 'snippets' that are referenced in the content by their snippet name.  Their content is found in:
-* `guides/NAME-OF-GUIDE/NAME-OF-SECTION/NAME-OF-FRAMEWORK/SNIPPET-NAME.md`
+The `docs/guides/index.md` file contains the overall meta-data for all the guides in the [front matter](https://github.com/vuejs/vuepress/blob/master/packages/docs/docs/guide/frontmatter.md). This file contains the ordered list of guides offered and the ordered list of "featured" guides for the main Guides page. (TODO: Move content from GuidesOverview to this index.md file) If a guide is not listed in this file, it IS on the site but is NOT linked to.
 
-#### Details
-
-Every guide is based in a subdirectory under `docs/guides/` in `packages/@okta/vuepress-site/`.  This subdirectory name is used in the url of the guide, so follow best practices for URLs (human-readable, lowercase, no spaces, no special characters other than '-').
-
-The file `docs/guides/index.md` contains the meta-data for the guides overall in the [front matter](https://github.com/vuejs/vuepress/blob/master/packages/docs/docs/guide/frontmatter.md), notably, the ordered list of guides to offer and the ordered list of "featured" guides for the main Guides page. (TODO: Move content from GuidesOverview to this index.md file) If a guide is not listed here, it IS on the site but is NOT linked to.
-
-Each guide directory will have a number of section subdirectories.  These are used in the urls for each section of the guide, so follow best practices for URLs in naming these directories.  Each guide directory has an `index.md` file that holds meta-data for the guide, notably the ordered list of section directories.  Any section directory not listed can be accessed on the site but will not be linked to.  Each section directory has an `index.md` file that holds the Markdown content for that section.
+Each guide directory will have a number of section subdirectories.  These are used in the urls for each section of the guide, so follow best practices for URLs in naming these directories.  Each guide directory has an `index.md` file that holds meta-data for the guide, notably the ordered list of section directories. Any section directory not listed can be accessed on the site but will not be linked to.  Each section directory has an `index.md` file that holds the Markdown content for that section. For example: `docs/guides/name-of-guide/name-of-section/index.md` 
 
 If a guide section has framework-specific content, you can use `<StackSelector snippet="SNIPPET-NAME"/>` where `SNIPPET-NAME` is a section-specific indicator of your choice.  This does NOT appear in a url, but please follow common filename conventions.
 
-Content for the StackSelector snippets are found in `docs/guides/NAME-OF-GUIDE/NAME-OF-SECTION/NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files.
+Content for the StackSelector snippets are found in `docs/guides/NAME-OF-GUIDE/NAME-OF-SECTION/NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files. 
 
-### Writing a guide
+## Writing a guide
 
 1. Create the guide directory
 2. Create the guide index.md
@@ -46,13 +36,13 @@ Content for the StackSelector snippets are found in `docs/guides/NAME-OF-GUIDE/N
 
 ### Using the "Stack Selector"
 
-Many guide sections will have one or more areas of framework-specific content.  This can be code, instructions, or a mix of the two.  When a guide section has need of such content, simply use `<StackSelector snippet="SNIPPET-NAME"/>` in your section `index.md` content where you want some framework-specific content to appear.  The create the relevant content in `NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files for every relevant framework.
+Many guide sections will have one or more areas of framework-specific content.  This can be code, instructions, or a mix of the two.  When a guide section has need of such content, simply use `<StackSelector snippet="SNIPPET-NAME"/>` in your section `index.md` content where you want some framework-specific content to appear.  Then create the relevant content in `NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files for every relevant framework.
 
 ### Writing framework-specific content
 
-Each guide should have the same list of frameworks for all StackSelectors in all sections of that guide, however each individual guide can have a distinct list of frameworks that does not have to be the same as different guides. For example, a mobile guide might have `ios`, `android`, and `reactnative` frameworks, while a front-end web guide might have `react`, `angular`, and `vue` options.
+Each guide should have the same list of frameworks for all StackSelectors in all sections of that guide; however, each individual guide can have a distinct list of frameworks that does not have to be the same as other guides. For example, a mobile guide might have `ios`, `android`, and `reactnative` frameworks, while a front-end web guide might have `react`, `angular`, and `vue` options.
 
-The framework names in the directories should be lowercased and without special characters.  The list of frameworks supported with icons and human names are:
+The framework names in the directories should be entered using lower case and without special characters.  The list of frameworks supported with icons and human-readable names are:
 * android
 * ios
 * reactnative
