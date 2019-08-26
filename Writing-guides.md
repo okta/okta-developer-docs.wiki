@@ -23,12 +23,13 @@ If a guide section has framework-specific content, you can use `<StackSelector s
 
 Content for the StackSelector snippets are found in `docs/guides/NAME-OF-GUIDE/NAME-OF-SECTION/NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files. 
 
-## Writing a guide
+## Constructing a new guide
 
+### Steps
 1. Create the guide directory
 2. Create the guide index.md
 3. Create a subdirectory for every section
-4. Put your content into the `index.md` file for each section subdirectory
+4. Put your Markdown content into the `index.md` file for each section subdirectory
 5. For any snippets you declare, create the `NAME-OF-FRAMEWORK/NAME-OF-SNIPPET.md` files in the section subdirectory
 6. Make sure the `index.md` file for the section includes the title of the section
 7. Make sure the `index.md` file for the guide includes the title for the guide and the list of all section subdirectories (in order)
