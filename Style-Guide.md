@@ -163,6 +163,10 @@ Follow these best practices when possible:
     -   Preferred: "If you typed "Malfoyle" in the username box, the
         Sign-In Widget turned black.
 
+### Headings
+
+To ensure that the heading levels are consistent, set **Request Parameters**, **Response Parameters**, **Request Example**, and **Response Example** headings to the H5 level.
+
 ### Define alt text for images/diagrams
 
 Alt text is the written copy that appears in place of an image on a web page if the image fails to load on a user’s screen. This text helps screen-reading tools describe images to visually impaired readers and allows search engines to better crawl and rank a web site. Every image must have the img alt tag, per accessibility standards.
