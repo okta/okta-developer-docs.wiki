@@ -95,3 +95,6 @@ Links and Guides have some complications because of the "magic" nature of the se
   - `<NextSectionLink/>` - Provides a "button" link to the next section
   - `<NextSectionLink>Some Example Text</NextSectionLink>` - Provides the "button" with different text
   - `<NextSectionLink name="next-steps"/>` - Provides the "button" to link to the named section of the guide (doesn't have to be the "next" section)
+
+## Theme and Plugin Contribution
+The theme and plugins are in separate packages from content. All of the theme files live in `/packages/@okta/vuepress-theme-default` – see that package's readme for more info.
