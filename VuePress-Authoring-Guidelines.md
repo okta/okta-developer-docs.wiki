@@ -86,7 +86,7 @@ this would render as:
 
 Include images in your page using this:
 
-`![Image Name](/path/to/image "Your Alt Text")`
+`![Image Name](/img/filename.png "Your Alt Text")`
 
 The image files (we prefer `.png`) should be added to the `packages/@okta/vuepress-site/.vuepress/public/img` directory. Subdirectories are supported.
 
