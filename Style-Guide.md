@@ -190,3 +190,14 @@ Some best practices for writing alt text:
 To specify alt text for an image in a markdown file, place the alt text in between quotes after the path:
 
 `![Hook Call Steps Diagram](/img/hook-call-steps.png "Displays the sequence of steps in the Inline Hook flow.")`
+
+### cURL Snippets
+
+cURL snippets should resemble the following (which matches the type of output in Postman when you access Code > Generate Code Snippet > cURL):
+
+curl -L -X POST "https://{yourOktaDomain}/idp/idx"
+  -H "Content-Type: application/json"
+  -d "{
+    "stateHandle" : "{{stateHandle}}",
+    "identifier" : "{{username}}"
+}"
