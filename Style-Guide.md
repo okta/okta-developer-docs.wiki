@@ -195,9 +195,11 @@ To specify alt text for an image in a markdown file, place the alt text in betwe
 
 cURL snippets should resemble the following (which matches the type of output in Postman when you access Code > Generate Code Snippet > cURL):
 
+```curl
 curl -L -X POST "https://{yourOktaDomain}/idp/idx"
   -H "Content-Type: application/json"
   -d "{
     "stateHandle" : "{{stateHandle}}",
     "identifier" : "{{username}}"
 }"
+```
