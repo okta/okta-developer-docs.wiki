@@ -1,3 +1,5 @@
+Our [guides](https://developer.okta.com/docs/guides/) center around specific use cases, and describe the steps that you would take in order to fulfill those use cases. They are broken down by steps and usually can be displayed with embedded information that shows further information about performing that step in a particular language or framework.
+
 ## Adding and editing pages
 
 Documentation pages are stored as Markdown files in the `/packages/@okta/vuepress-site` directory.
