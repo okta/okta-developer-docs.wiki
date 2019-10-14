@@ -129,7 +129,7 @@ overlap the right-nav by adding this immediately after the table:
 
 `{:.table .table-word-break}`
 
-List the properties in the tables in alphabetical order. You can paste the table items into MS Word and then hit the Sort Alphabetically button. Or you can get this VS Code extension: 
+When listing properties in tables, list them in alphabetical order. You can paste the table items into MS Word and then hit the **Sort Alphabetically** button. Or you can get this VS Code extension: 
 
 https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines
 
