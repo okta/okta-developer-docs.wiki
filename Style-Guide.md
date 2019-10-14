@@ -129,6 +129,8 @@ overlap the right-nav by adding this immediately after the table:
 
 `{:.table .table-word-break}`
 
+List the properties in the tables in alphabetical order. You can paste the table items into MS Word and then hit the Sort Alphabetically button. Or you can get this VS Code extension: https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines
+
 ### JSON Examples
 
 Examples should be actual JSON requests to, and responses from, our server. You should _not_ ever be creating examples by hand. If you have any doubts about security/privacy you are free to modify the JSON examples once you have copied them, but they should always resemble real examples as much as possible.
