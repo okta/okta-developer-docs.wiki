@@ -1,7 +1,7 @@
 * [Home](https://github.com/okta/okta-developer-docs/wiki)
 * [Getting set up](https://github.com/okta/okta-developer-docs/wiki/Getting-set-up
 )
-* [Writing guides](https://github.com/okta/okta-developer-docs/wiki/Writing-guides)
+* [Creating a Guide](https://github.com/okta/okta-developer-docs/wiki/Creating-a-Guide)
 * [Contributing to the site](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site)
 * [VuePress authoring guidelines](https://github.com/okta/okta-developer-docs/wiki/VuePress-Authoring-Guidelines)
 * [Style guide](https://github.com/okta/okta-developer-docs/wiki/Style-Guide)
