@@ -6,21 +6,9 @@ This style guide should be used for all documentation on the developer.okta.com 
 
 When you're writing, be sure to use the correct terms!
 
--   "Resource": The objects our REST API returns. When you GET an Okta
-    User, you are requesting a Resource.
-
--   "Property": Resources contain properties.
-
-    -   Example: The User Resource has a `statusChanged` property.
-
--   "Sign in": Say "sign in" and "sign-in".
-
-    -   Don't use "Login, log in, log-in, signon, sign on, or sign-on"
-        > (If you spell out SSO, Single Sign-On is allowed)
-
-    -   Use a hyphen when it's an adjective: "sign-in page"
-
-    -   No hyphen when it's a verb: "sign in to the app"
+-   GET vs List - use List when you are talking about getting more than one thing.
+    **Incorrect:** Get all Factor Profiles
+    **Correct:** List all Factor Profiles 
 
 -   "OAuth 2.0": Use the full name and number, as opposed to "OAuth"
     (Unless you are referring to the endpoint `/oauth`).
@@ -30,6 +18,22 @@ When you're writing, be sure to use the correct terms!
     topic, you can introduce the abbreviation on first use in the topic
     (ex. "OpenID Connect (OIDC)"), then use OIDC from then on in the topic. Use
     the full name in headings and titles.
+
+-   "Property": Resources contain properties.
+
+    -   Example: The User Resource has a `statusChanged` property.
+
+-   "Resource": The objects our REST API returns. When you GET an Okta
+    User, you are requesting a Resource.
+
+-   "Sign in": Say "sign in" and "sign-in".
+
+    -   Don't use "Login, log in, log-in, signon, sign on, or sign-on"
+        > (If you spell out SSO, Single Sign-On is allowed)
+
+    -   Use a hyphen when it's an adjective: "sign-in page"
+
+    -   No hyphen when it's a verb: "sign in to the app"
 
 -   "Social login": Use instead of social authentication.
 
