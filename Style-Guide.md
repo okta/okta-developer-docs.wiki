@@ -6,8 +6,8 @@ This style guide should be used for all documentation on the developer.okta.com 
 
 When you're writing, be sure to use the correct terms!
 
--   GET vs List - use List when you are talking about getting more than one thing.
-    **Incorrect:** Get all Factor Profiles
+-   GET vs List - use List when you are talking about getting more than one thing.<br>
+    **Incorrect:** Get all Factor Profiles<br>
     **Correct:** List all Factor Profiles 
 
 -   "OAuth 2.0": Use the full name and number, as opposed to "OAuth"
