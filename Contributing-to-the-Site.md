@@ -89,9 +89,15 @@ Content not related to a release is merged in to the `master` branch. About fift
 
 3. Confirm that VuePress builds a local version of the site by running `yarn dev` and then navigating to http://localhost:8080/docs/. Check your changes.
 
-4. After you are happy with your changes, commit them, push the branch, and create a new Pull Request. Leave the base branch as `master`.
+4. After you are happy with your changes, commit them, push the branch.
 
-5. Get it reviewed. When it passes the Travis test and is approved, it can be merged.
+   ```bash
+   [okta-developer-docs branch]$ git push -u origin my-branch
+   ```
+
+5. Create a new Pull Request. Leave the base branch as `master`.
+
+6. Get it reviewed. When it passes the Travis test and is approved, it can be merged.
 
 ## In case of problems with publication
 
