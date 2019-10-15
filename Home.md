@@ -49,7 +49,7 @@ The updated [wiki pages](https://github.com/okta/okta-developer-docs/wiki) outli
 * Update the Event Types Catalog
 * Deploy the Doc Release
 
-### [Writing Guides](https://github.com/okta/okta-developer-docs/wiki/Writing-guides)
+### [Creating a Guide](https://github.com/okta/okta-developer-docs/wiki/Creating-a-Guide)
 * Prereqs - install software , create a working branch
 * Familiarize yourself with VuePress authoring guidelines and style guide
 * Adding and editing pages
