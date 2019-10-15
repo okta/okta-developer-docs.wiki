@@ -8,18 +8,6 @@ The updated [wiki pages](https://github.com/okta/okta-developer-docs/wiki) outli
 * Running tests (after writing)
 * What about building the site before committing? (after writing)
 
-### [Writing Guides](https://github.com/okta/okta-developer-docs/wiki/Writing-guides)
-* Prereqs - install software , create a working branch
-* Familiarize yourself with VuePress authoring guidelines and style guide
-* Adding and editing pages
-* Directory structure
-* Constructing a new guide
-  * Steps 
-  * Using the "Stack Selector"
-  * Writing framework-specific content
-  * Linking between sections and guides
-* Theme and Plugin Contribution
-
 ### [Committing changes](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site)
 * Prereqs - installed all the required software
 * Release-related content
@@ -60,5 +48,17 @@ The updated [wiki pages](https://github.com/okta/okta-developer-docs/wiki) outli
 * Merge all relevant pre-existing PRs
 * Update the Event Types Catalog
 * Deploy the Doc Release
+
+### [Writing Guides](https://github.com/okta/okta-developer-docs/wiki/Writing-guides)
+* Prereqs - install software , create a working branch
+* Familiarize yourself with VuePress authoring guidelines and style guide
+* Adding and editing pages
+* Directory structure
+* Constructing a new guide
+  * Steps 
+  * Using the "Stack Selector"
+  * Writing framework-specific content
+  * Linking between sections and guides
+* Theme and Plugin Contribution
 
 ### [Troubleshooting](https://github.com/okta/okta-developer-docs/wiki/Troubleshooting)
