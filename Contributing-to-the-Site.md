@@ -1,19 +1,45 @@
-Changes are automatically deployed when they are merged into the `master` branch. We use a release branch to collect doc PRs that can't be pushed until the next release. If you have changes that don't need to wait until the next release, use the All Other Content process.
-
-- [Release-Related Content](#release-related-content)
-- [All Other Content](#all-other-content)
-
-> Note: All changes must be merged into the `master` branch to be published.
+Changes are automatically deployed when they are merged into the `master` branch. We use a release branch to collect doc PRs that can't be pushed until the next release. 
 
 ## Prerequisites
 
 The following instructions assume that you have already [installed all of the required software](https://github.com/okta/okta-developer-docs#getting-started).
 
-## Release-Related Content
+## Regular Content
 
-Use these steps to add your changes related to a scheduled Monolith release.
+Content not related to a release is merged in to the `master` branch. About fifteen minutes after it's merged, it's live on developer.okta.com (deployed via CI).
+
+1. Fetch latest from origin and create a new topic branch off of `master`:
+
+    ```bash
+    [okta-developer-docs branch]$ git checkout master
+    [okta-developer-docs master]$ git fetch origin
+    [okta-developer-docs master]$ git merge origin/master
+    [okta-developer-docs master]$ git checkout -b my-branch
+    ```
+2. Make your changes inside the `packages/@okta/vuepress-site/` directory.
+
+3. Confirm that VuePress builds a local version of the site by running `yarn dev` and then navigating to http://localhost:8080/docs/. Check your changes.
+
+4. After you are happy with your changes, commit them, push the branch.
+
+   ```bash
+   [okta-developer-docs branch]$ git push -u origin my-branch
+   ```
+
+5. Create a new Pull Request. Leave the base branch as `master`. If your update is related to a monolith release (i.e. it should not go out until a specific version of Monolith is released) then mark it with the "docs release" Label in GitHub.
+
+6. Get your PR reviewed. If you are a developer updating an API Reference page, have someone else from your team approve your PR. All PRs should also tag the `okta/developerdocs` team as a Reviewer.
+
+## In case of problems with publication
+
+If anything goes awry with publication, contact DevEx EEP.
+
+## Release-Related Content (Dev Doc Team only)
+
+Use these steps to as part of a Monolith-related doc release.
 
 #### Create a Release Branch
+
 > Note: These steps assume that a release branch has not already been created. If it has, skip to step [Create a Working Branch off of the Release Branch](#create-a-working-branch-off-of-the-release-branch). 
 
 Create a new branch for the release using the [Monthly Release Plan Calendar](https://oktawiki.atlassian.net/wiki/spaces/eng/pages/79825358/Monthly+Release+Plan+Calendar) to name the release. For example, a monthly release branch might be named **release-2019.04.0** and a weekly release branch might be named **release-2019.04.1**.
@@ -73,35 +99,4 @@ In GitHub, create a PR against the release branch.
 4. Assign the `doc release` label.
 4. Click **Create PR**.
 5. Confirm that you only see the expected changes and that all the tests pass. 
-
-## All Other Content
-Content not related to a release is merged in to the `master` branch. About fifteen minutes after it's merged, it's live on developer.okta.com (deployed via CI).
-
-1. Fetch latest from origin and create a new topic branch off of `master`:
-
-    ```bash
-    [okta-developer-docs branch]$ git checkout master
-    [okta-developer-docs master]$ git fetch origin
-    [okta-developer-docs master]$ git merge origin/master
-    [okta-developer-docs master]$ git checkout -b my-branch
-    ```
-2. Make your changes inside the `packages/@okta/vuepress-site/` directory.
-
-3. Confirm that VuePress builds a local version of the site by running `yarn dev` and then navigating to http://localhost:8080/docs/. Check your changes.
-
-4. After you are happy with your changes, commit them, push the branch.
-
-   ```bash
-   [okta-developer-docs branch]$ git push -u origin my-branch
-   ```
-
-5. Create a new Pull Request. Leave the base branch as `master`.
-
-6. Get it reviewed. When it passes the Travis test and is approved, it can be merged.
-
-## In case of problems with publication
-
-If anything goes awry with publication, contact DevEx EEP.
-
-
 
