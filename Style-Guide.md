@@ -94,6 +94,10 @@ Authorization Server.\" To make the sentence read naturally, feel free
 to use articles, even though they aren\'t supposed to go with proper
 nouns. Let spoken language be your guide here.
 
+### Dates
+
+Use Microsoft Style if you have to mention a date. This is written "Month Day, Year": May 3, 2017.
+
 ### Formatting Text
 
 In Markdown, we have limited options for formatting text:
@@ -126,24 +130,29 @@ Can be used for emphasis, sparingly.
 
 _Never_ use underlining.
 
-### Tables
+### Headings
 
-If you have columns with unbroken text, you can ensure your table won't
-overlap the right-nav by adding this immediately after the table:
-
-`{:.table .table-word-break}`
-
-When listing properties in tables, list them in alphabetical order. You can paste the table items into MS Word and then hit the **Sort Alphabetically** button. Or you can get this VS Code extension: 
-
-https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines
+To ensure that the heading levels are consistent, set **Request Parameters**, **Response Parameters**, **Request Example**, and **Response Example** headings to the H5 level.
 
 ### JSON Examples
 
 Examples should be actual JSON requests to, and responses from, our server. You should _not_ ever be creating examples by hand. If you have any doubts about security/privacy you are free to modify the JSON examples once you have copied them, but they should always resemble real examples as much as possible.
 
-### Dates
+### Markdown filename and folder format
 
-Use Microsoft Style if you have to mention a date. This is written "Month Day, Year": May 3, 2017.
+Folder names and filenames should be all lower case and words separated by dashes.
+
+### Order of Elements
+
+Follow these best practices when possible:
+
+-   List the condition before the action.
+
+    -   Instead of: The Sign-In Widget turned black if you typed
+        "Malfoyle" in the username box.
+
+    -   Preferred: "If you typed "Malfoyle" in the username box, the
+        Sign-In Widget turned black.
 
 ### Punctuation
 
@@ -159,21 +168,16 @@ Use Microsoft Style if you have to mention a date. This is written "Month Day, Y
 -   To form the plural of a numeral, add "s" but no apostrophe: "Type
     three 2s."
 
-### Order of Elements
+### Tables
 
-Follow these best practices when possible:
+If you have columns with unbroken text, you can ensure your table won't
+overlap the right-nav by adding this immediately after the table:
 
--   List the condition before the action.
+`{:.table .table-word-break}`
 
-    -   Instead of: The Sign-In Widget turned black if you typed
-        "Malfoyle" in the username box.
+When listing properties in tables, list them in alphabetical order. You can paste the table items into MS Word and then hit the **Sort Alphabetically** button. Or you can get this VS Code extension: 
 
-    -   Preferred: "If you typed "Malfoyle" in the username box, the
-        Sign-In Widget turned black.
-
-### Headings
-
-To ensure that the heading levels are consistent, set **Request Parameters**, **Response Parameters**, **Request Example**, and **Response Example** headings to the H5 level.
+https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines
 
 ### Define alt text for images/diagrams
 
