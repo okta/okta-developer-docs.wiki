@@ -6,10 +6,11 @@ Before you start, you should have already gotten approved Release Note text via 
 
 ### Create an API Release Notes Entry
 
-1. Create the release branch: 
+1. Create the release branch and push it origin: 
    
    ```
    [okta-developer-docs branch]$ git checkout -b release-20xx.xx.x
+   [okta-developer-docs branch]$ git push -u origin release-20xx.xx.x
    ```
 
 1. Create a branch for your release notes entry:
