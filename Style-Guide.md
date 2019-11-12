@@ -109,7 +109,7 @@ Connect app and press the **Assign to People** button."
 
 #### Italics
 
-Can be used for emphasis, sparingly.
+Do not use.
 
 #### Monospace
 
