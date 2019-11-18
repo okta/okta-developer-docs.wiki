@@ -6,7 +6,7 @@ The following instructions assume that you have already [installed all of the re
 
 ## Regular Content
 
-Content not related to a release is merged in to the `master` branch. About fifteen minutes after it's merged, it's live on developer.okta.com (deployed via CI).
+Content goes live when it is merged into the `master` branch. About fifteen minutes after it's merged, it's live on developer.okta.com (deployed via CI).
 
 1. Fetch latest from origin and create a new topic branch off of `master`:
 
