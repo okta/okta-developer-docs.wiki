@@ -36,10 +36,12 @@ All `h2`s in the content will be rendered as a link in the table of contents tha
 ### Linking 
 
 Links to external websites should follow standard markup rules:
+
 `[link text here](https://link.to.external/doc)`
 
 Links to docs inside our developer.okta.com domain should specify the full relative paths:
-`[link to okta doc]9/docs/doctype/subfolder/)`
+
+`[link to okta doc](/docs/doctype/subfolder/)`
 
 ### Okta URLs
 
