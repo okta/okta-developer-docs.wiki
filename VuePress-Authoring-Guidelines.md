@@ -37,9 +37,7 @@ All `h2`s in the content will be rendered as a link in the table of contents tha
 
 Any generic Okta URL should be added with the following format:
 
-`https://{yourOktaDomain}/further/path/goes/here`
-
-If the reader has an active session, the `{yourOktaDomain}` placeholder text will be replaced by their actual Okta Org URL.
+`https://${yourOktaDomain}/further/path/goes/here`
 
 ### API CRUD Tags
 
