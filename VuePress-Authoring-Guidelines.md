@@ -33,6 +33,14 @@ All `h2`s in the content will be rendered as a link in the table of contents tha
 
 > Note: Anchor tags for headings will only render alphanumeric characters, along with `-` (dash) and `_` (underscore). All other characters will be removed.
 
+### Linking 
+
+Links to external websites should follow standard markup rules:
+`[link text here](https://link.to.external/doc)`
+
+Links to docs inside our developer.okta.com domain should specify the full relative paths:
+`[link to okta doc]9/docs/doctype/subfolder/)`
+
 ### Okta URLs
 
 Any generic Okta URL should be added with the following format:
