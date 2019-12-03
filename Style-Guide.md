@@ -21,10 +21,18 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Monospace](#monospace)
   - [JSON examples](#json-examples)
   - [Markdown filename and folder format](#markdown-filename-and-folder-format)
+  - [Tables](#tables)
+  - [Images](#images)
   - [Define alt text for images and diagrams](#define-alt-text-for-images-and-diagrams)
-  - [cURL snippets](#curl-snippets)
+  - [Linking](#linking)
+  - [Okta URLs](#okta-urls)
   - [URL redirects](#url-redirects)
   - [Reusable text snippets](#reusable-text-snippets)
+  - [API CRUD tags](#api-crud-tags)
+  - [Lifecycle tags](#lifecycle-tags)
+  - [cURL snippets](#curl-snippets)
+  - [Left side navigation](#left-side-navigation)
+  - [Category links](#category-links)
 
 > **Note**: For any topic not covered here, we use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/). If you don't find it in either this guide or in Microsoft's, refer to the Chicago Manual of Style.
 
@@ -162,7 +170,7 @@ Examples should be actual JSON requests to, and responses from, our server. **Ne
 
 ### Markdown filename and folder format
 
-Folder names and filenames should be all lower case and words separated by dashes.
+Folder names and filenames should be all lower case and words separated by hypens.
 
 ### Tables
 
@@ -171,6 +179,14 @@ If you have columns with unbroken text, you can ensure your table won't overlap 
 `{:.table .table-word-break}`
 
 When listing properties in tables, list them in alphabetical order. You can paste the table items into MS Word and then hit the **Sort Alphabetically** button, or you can install and use the [Sort lines](https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines) VS Code extension.
+
+### Images
+
+Include images in your page using this:
+
+`![Image Name](/img/filename.png "Your Alt Text")`
+
+The image files (we prefer `.png`) should be added to the `packages/@okta/vuepress-site/.vuepress/public/img` directory. Subdirectories are supported.
 
 ### Define alt text for images and diagrams
 
@@ -199,20 +215,21 @@ To specify alt text for an image in a markdown file, place the alt text between 
 
 `![Hook Call Steps Diagram](/img/hook-call-steps.png "Displays the sequence of steps in the Inline Hook flow.")`
 
-### cURL snippets
+### Linking
 
-cURL snippets should resemble the following:
+Links to external websites should follow standard markup rules:
 
-```curl
-curl -L -X POST "https://{yourOktaDomain}/idp/idx"
-  -H "Content-Type: application/json"
-  -d "{
-    "stateHandle" : "{{stateHandle}}",
-    "identifier" : "{{username}}"
-}"
-```
+`[link text here](https://link.to.external/doc)`
 
-You can generate this type of output in Postman by navigating to **Code > Generate Code Snippet > cURL**.
+Links to docs inside the developer.okta.com domain should specify the full relative paths:
+
+`[link to okta doc](/docs/doctype/subfolder/)`
+
+### Okta URLs
+
+Any generic Okta URL should use the following format:
+
+`https://${yourOktaDomain}/further/path/goes/here`
 
 ### URL redirects
 
@@ -230,3 +247,93 @@ Ensure that all legacy links point to the latest version of the page in question
 Some documents on the site contain references to reusable text snippets. These references are replaced with the matching content from files located in the `packages/@okta/vuepress-theme-default/global-components` directory. For example, the `<DomainAdminWarning />` tag in the [Get Started with the Okta REST APIs](https://developer.okta.com/code/rest/) source file is replaced with the content from the `DomainAdminWarning.vue` file.
 
 > **Note**: Reach out to the developer documentation team if you want to create a new text snippet.
+
+### API CRUD tags
+
+CRUD operation graphics are rendered using the following code:
+
+`<ApiOperation method="CRUDOperationHere" url="/api/v1/path/goes/here" />`
+
+Available operations are:
+
+- `post`
+- `get`
+- `put`
+- `delete`
+
+For example, this Markdown:
+
+```html
+<ApiOperation method="delete" url="/api/v1/apps" />
+```
+
+would render as:
+
+![](https://github.com/okta/okta-developer-docs/blob/master/.github/images/api-operations-rendered.png)
+
+### Lifecycle tags
+
+We have special markdown tags and a custom plugin which enables you to mark content as **Early Access** and **Deprecated** in the API docs.
+
+> **Note**: Apply the tag to the top of the file after the title if the whole API is affected by the status. Otherwise, apply it to the most appropriate section, or next to the property name in a table.
+
+- **Early Access content**: `<ApiLifecycle access="ea" />`
+- **Deprecated content**: `<ApiLifecycle access="deprecated" />`
+
+For example, if you add:
+
+```html
+<ApiLifecycle access="beta" />
+```
+
+it would render as:
+
+![](https://github.com/okta/okta-developer-docs/blob/master/.github/images/api-lifecycle-rendered.png)
+
+### cURL snippets
+
+cURL snippets should resemble the following:
+
+```curl
+curl -L -X POST "https://{yourOktaDomain}/idp/idx"
+  -H "Content-Type: application/json"
+  -d "{
+    "stateHandle" : "{{stateHandle}}",
+    "identifier" : "{{username}}"
+}"
+```
+
+You can generate this type of output in Postman by navigating to **Code > Generate Code Snippet > cURL**.
+
+### Left side navigation
+
+If you want to add something to the navigation bar, edit the following file:
+
+`packages/@okta/vuepress-site/.vuepress/nav/main.js`
+
+### Category links
+
+If you need to include a list of links for a category group which was defined in the frontmatter, you can use the `CategoryLinks` component.
+
+As long as you have the category defined in your markdowns frontmatter, such as:
+
+```
+---
+category: myCategory
+---
+```
+
+You can then use the `<CategoryLinks>` tag:
+
+```html
+<CategoryLinks category="myCategory" />
+```
+
+A few options are provided to allow for customization:
+
+| Property    | Description                                                                                   |
+|-------------|-----------------------------------------------------------------------------------------------|
+| category    | The category you want to display for the links. This is based on your markdown frontmatter    |
+| linkPrefix  | [ADVANCED] This property allows you to include links based on the path, instead of a category |
+| sort        | Allows you to sort based on the defined property                                              |
+| showExcerpt | This property defaults to `true` and will display the frontmatter excerpt                     |
