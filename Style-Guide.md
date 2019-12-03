@@ -1,211 +1,207 @@
-This style guide should be used for all documentation on the developer.okta.com site. It can also be used as guidance for writing developer blog posts.
+# Style Guide
 
-> For any topic not covered here, we use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/). If you don't find it in either this guide or in Microsoft's, refer to the Chicago Manual of Style.
+This style guide should be used for all documentation on the [developer.okta.com](https://developer.okta.com/) site. It can also be used as guidance for writing developer blog posts.
 
-### Terms
+## Contents
+
+- Text and wording
+  - [Terminology](#terminology)
+  - [Acronyms and abbreviations](#acronyms-and-abbreviations)
+  - [Capitalization](#capitalization)
+  - [Usage of articles (a, an, & the)](#usage-of-articles-a-an--the)
+  - [Dates](#dates)
+  - [Punctuation](#punctuation)
+
+- General formatting and VuePress authoring
+  - [Front matter](#front-matter)
+  - [Headings](#headings)
+  - [Bold](#Bold)
+  - [Italics](#italics)
+  - [Underline](#underline)
+  - [Monospace](#monospace)
+  - [JSON examples](#json-examples)
+  - [Markdown filename and folder format](#markdown-filename-and-folder-format)
+  - [Define alt text for images and diagrams](#define-alt-text-for-images-and-diagrams)
+  - [cURL snippets](#curl-snippets)
+  - [URL redirects](#url-redirects)
+  - [Reusable text snippets](#reusable-text-snippets)
+
+> **Note**: For any topic not covered here, we use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/). If you don't find it in either this guide or in Microsoft's, refer to the Chicago Manual of Style.
+
+## Text and wording
+
+### Terminology
 
 When you're writing, be sure to use the correct terms!
 
--   GET vs List - use List when you are talking about getting more than one thing.<br>
-    **Incorrect:** Get all Factor Profiles<br>
-    **Correct:** List all Factor Profiles 
+- **Get** vs **List**: Use "List" when you are talking about getting more than one thing.
+  - **Incorrect**: "Get all Factor Profiles."
+  - **Correct**: "List all Factor Profiles."
 
--   "OAuth 2.0": Use the full name and number, as opposed to "OAuth"
-    (Unless you are referring to the endpoint `/oauth`).
+- **OAuth 2.0**: Use the full name and number, as opposed to "OAuth" (Unless you are referring to the endpoint `/oauth`).
 
--   "OpenID Connect": Use the full name unless you are referring to
-    the endpoint `/oidc`. If using the full name becomes awkward in a
-    topic, you can introduce the abbreviation on first use in the topic
-    (ex. "OpenID Connect (OIDC)"), then use OIDC from then on in the topic. Use
-    the full name in headings and titles.
+- **OpenID Connect**: Use the full name unless you are referring to the endpoint `/oidc`. If using the full name becomes awkward in a topic, you can introduce the abbreviation on first use in the topic (for example, "OpenID Connect (OIDC)"), then use "OIDC" from then on in the topic. Use the full name in headings and titles.
 
--   "Property": Resources contain properties.
+- **Property**: Resources contain properties.
+  - For example, "The User Resource has a `statusChanged` property."
 
-    -   Example: The User Resource has a `statusChanged` property.
+- **Resource**: The objects our REST API returns. When you `GET` an Okta User, you are requesting a Resource.
 
--   "Resource": The objects our REST API returns. When you GET an Okta
-    User, you are requesting a Resource.
+- **Sign in**: Use "sign in" and "sign-in".
 
--   "Sign in": Say "sign in" and "sign-in".
+  - Don't use "login", "log in", "log-in", "signon", "sign on", or "sign-on".
 
-    -   Don't use "Login, log in, log-in, signon, sign on, or sign-on"
-        > (If you spell out SSO, Single Sign-On is allowed)
+    > **Exception**: If you spell out SSO, "Single Sign-On" is allowed.
 
-    -   Use a hyphen when it's an adjective: "sign-in page"
+  - Use a hyphen when it's an adjective. For example, "sign-in page".
 
-    -   No hyphen when it's a verb: "sign in to the app"
+  - No hyphen when it's a verb. For example, "Sign in to the app".
 
--   "Social login": Use instead of social authentication.
+- **Social login**: Use "social login" instead of "social authentication".
 
--   "Style sheets": Don't use "stylesheets", it's definitely two
-    words. Hence why the abbreviation is "CSS", and not "CS".
+- **Style sheets**: Don't use "stylesheets"; it's definitely two words. This is why the abbreviation is "CSS", and not "CS".
 
-### Acronyms and Abbreviations
+### Acronyms and abbreviations
 
-If an acronym/abbreviation needs to be defined, spell it out on first
-use, then put the acronym or abbreviation in brackets after it: "Amazon
-Web Services (AWS)" or "JSON Web Token (JWT)".
+If you need to define an acronym or abbreviation, spell it out on first use, then put the acronym or abbreviation in brackets after it. For example, "Amazon Web Services (AWS)" or "JSON Web Token (JWT)".
 
-A lot of acronyms don't need to be defined though: JSON, HTTP, SAML,
-etc. Use your judgment!
+However, a lot of acronyms don't need to be defined like "JSON", "HTTP", and "SAML". Use your judgment!
 
-Solo file names should be capitalized: GIF, JPEG. But you shouldn't
-capitalize file extensions when you're giving the full name of the
-file: `example.js`
+Solo file types should be capitalized. For example, "GIF" and "JPEG". However, you shouldn't capitalize file extensions when you're giving the full name of the file. For example, use `example.js` not `example.JS`.
 
 Examples:
 
--   "Output is logged to the console as well as to a JSON log file."
-
--   "You can upload any JPEG, BMP, or PNG file."
-
--   "Download package.json"
+- "Output is logged to the console as well as to a JSON log file."
+- "You can upload any JPEG, BMP, or PNG file."
+- "Download the `package.json` file."
 
 ### Capitalization
 
-Do not use capitalization randomly. Use lowercase unless there is a
-specific reason for capitalizing.
+- Do not use capitalization randomly. Use lowercase unless there is a specific reason for capitalizing.
+- Use sentence case for headings. For example, use "This is a heading" and not "This Is A Heading".
+- Do capitalize:
+  - **Proper nouns**: For example, "Microsoft" and "San Francisco".
+  - **Protocols and standards**: For example, "OAuth 2.0" and "OpenID Connect".
+  - **Languages, libraries, and frameworks**: For example, "Express", "Spring", "Node", and "Python".
+  - **Okta objects**: You should capitalize the names of Okta objects, such as "User" and "Application". This helps when you're talking about modelling. For example, "The Okta User resource is used to model your application's users".
+- Don't capitalize:
+  - **Common nouns**: The common instance of something. For example, "A computer server" versus "A copy of Windows Server 2003".
+  - **Common technical terms**: For example, use "access token" and "refresh token". (The OAuth 2.0 spec doesn't capitalize these, so why should we?)
 
-#### Do Capitalize:
+### Usage of articles (a, an, & the)
 
--   Proper nouns: Microsoft, San Francisco
-
--   Protocols, standards: OAuth 2.0, OpenID Connect
-
--   Languages, libraries and frameworks: Express, Spring, Node, Python
-
--   Okta Objects: You should capitalize the names of Okta objects, such
-    as User, Application, etc. This helps when you're talking about
-    modelling: "The Okta User resource is used to model your
-    application's users."
-
-#### Don't Capitalize:
-
--   Common nouns: The common instance of something ("A computer server"
-    VS "A copy of Windows Server 2003")
-
--   Common technical terms: One example that comes up fairly often is
-    "access token" and "refresh token". The OAuth 2.0 spec doesn't
-    capitalize these, so why should we?
-
-Note: Some product or feature names are composed of, or mostly composed
-of, common nouns like \"Custom Authorization Server,\" or \"Okta
-Authorization Server.\" To make the sentence read naturally, feel free
-to use articles, even though they aren\'t supposed to go with proper
-nouns. Let spoken language be your guide here.
+Some product or feature names are composed of common nouns like "Custom Authorization Server" or "Okta Authorization Server". To make the sentence read naturally, feel free to use articles even though they aren't normally used with proper nouns. Let spoken language be your guide here.
 
 ### Dates
 
-Use Microsoft Style if you have to mention a date. This is written "Month Day, Year": May 3, 2017.
+Use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/) if you have to mention a date. Write dates using the "Month Day, Year" format. For example, "May 3, 2017".
 
-### Formatting Text
+### Punctuation
 
-In Markdown, we have limited options for formatting text:
+- **Spaces**: Use one space after periods, not two.
+- **Numerals**: To form the plural of a numeral, add "s" but no apostrophe. For example, "Type three 2s".
+- **Apostrophes**: Don't use apostrophes to form plurals of proper nouns, acronyms, and numerals. For example, the plural of "FAQ" is "FAQs", not "FAQ's". Don't pluralize single letters, symbols, or mathematical signs by adding an apostrophe and an "s".
+  - **Incorrect**: "Salesforce replaces unrecognizable characters with @'s."
+  - **Correct**: "Salesforce replaces unrecognizable characters with the at (@) sign."
 
-#### Bold
+## General formatting and VuePress authoring
 
-Only use for UI elements: "Select the **People** tab of your Okta OpenID
-Connect app and press the **Assign to People** button."
+### Front Matter
 
-#### Italics
+For a standard API reference page, use [front matter](https://v1.vuepress.vuejs.org/guide/markdown.html#front-matter) similar to this example:
 
-Do not use.
-
-#### Monospace
-
--   Use for:
-
-    -   Variable names and values
-
-    -   Methods and functions
-
-    -   Terminal commands
-
-        -   "Run `DemoApplication` or start it from the command line
-            using `./mvnw spring-boot:run.`"
-
-    -   Filenames: `example.js`
-
-#### Underline
-
-_Never_ use underlining.
+```
+---
+title: Your title
+excerpt: A short description
+---
+```
 
 ### Headings
 
-To ensure that the heading levels are consistent, set **Request Parameters**, **Response Parameters**, **Request Example**, and **Response Example** headings to the H5 level.
+We use the [atx style](https://daringfireball.net/projects/markdown/syntax#header) for our headers.
 
-### JSON Examples
+```
+# This is an H1
+## This is an H2
+### This is an H3
+```
 
-Examples should be actual JSON requests to, and responses from, our server. You should _not_ ever be creating examples by hand. If you have any doubts about security/privacy you are free to modify the JSON examples once you have copied them, but they should always resemble real examples as much as possible.
+The content under the front matter should not have any `h1` headers - this will be set by the `title` property. All `h2` headers in the content will be rendered as a link in the table of contents that renders on the right of the page.
+
+To ensure that the heading levels are consistent, set "Request Parameters", "Response Parameters", "Request Example", and "Response Example" headings to the `h5` level.
+
+> **Note**: Anchor tags for headings will only render as lower case alphanumeric characters, along with `-` (hyphen) and `_` (underscore), and spaces are replaced with `-` (hyphens). All other characters will be removed. For example, the anchor tag for a heading named "Bits & Bytes" becomes `#bits--bytes`.
+
+### Bold
+
+Only use for UI elements. For example, "Select the **People** tab of your Okta OpenID Connect app and press the **Assign to People** button."
+
+### Italics
+
+Do not use.
+
+### Underline
+
+_Never_ use underlining.
+
+### Monospace
+
+Use for:
+
+- Variable names and values
+- Methods and functions
+- Terminal commands
+  - "Run `DemoApplication` or start it from the command line using `./mvnw spring-boot:run`"
+- Filenames
+  - "`example.js`"
+
+### JSON examples
+
+Examples should be actual JSON requests to, and responses from, our server. **Never create examples by hand.** If you have any doubts about security/privacy, you are free to modify the JSON examples once you have copied them, but they should always resemble real examples as closely as possible.
 
 ### Markdown filename and folder format
 
 Folder names and filenames should be all lower case and words separated by dashes.
 
-### Order of Elements
-
-Follow these best practices when possible:
-
--   List the condition before the action.
-
-    -   Instead of: The Sign-In Widget turned black if you typed
-        "Malfoyle" in the username box.
-
-    -   Preferred: "If you typed "Malfoyle" in the username box, the
-        Sign-In Widget turned black.
-
-### Punctuation
-
--   Spaces: Use one space after periods, not two.
-
--   Apostrophes: Don't use apostrophes to form plurals of proper nouns, acronyms, and numerals. For example, the plural of FAQ is FAQs, not FAQ's. Don't pluralize single letters, symbols, or mathematical
-    signs by adding an apostrophe and an "s".
-
-    -   Incorrect: "Salesforce replaces unrecognizable characters with @'s."
-
-    -   Correct: "Salesforce replaces unrecognizable characters with the at (@) sign."
-
--   To form the plural of a numeral, add "s" but no apostrophe: "Type
-    three 2s."
-
 ### Tables
 
-If you have columns with unbroken text, you can ensure your table won't
-overlap the right-nav by adding this immediately after the table:
+If you have columns with unbroken text, you can ensure your table won't overlap the right-nav by adding this immediately after the table:
 
 `{:.table .table-word-break}`
 
-When listing properties in tables, list them in alphabetical order. You can paste the table items into MS Word and then hit the **Sort Alphabetically** button. Or you can get this VS Code extension: 
+When listing properties in tables, list them in alphabetical order. You can paste the table items into MS Word and then hit the **Sort Alphabetically** button, or you can install and use the [Sort lines](https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines) VS Code extension.
 
-https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines
-
-### Define alt text for images/diagrams
+### Define alt text for images and diagrams
 
 Alt text is the written copy that appears in place of an image on a web page if the image fails to load on a user’s screen. This text helps screen-reading tools describe images to visually impaired readers and allows search engines to better crawl and rank a web site. Every image must have the img alt tag, per accessibility standards.
 
 Some best practices for writing alt text:
-- Describe the image and be specific - use both the image’s subject and context
-- Keep text to less than 125 characters.
-- Don’t start with “picture of” or “image of”
-- Describe the image and be specific - use both the image’s subject and context
-- Be clear that it's a diagram
-- Be clear about what it's showing
-- Don't repeat other text that already describes details of the change or UI
-- Avoid describing items using words that indicate:
-   - Size or relative sizes
-   - Shapes
-   - Colors
-   - Location
-   - Orientation
-   - Texture
 
-To specify alt text for an image in a markdown file, place the alt text in between quotes after the path:
+- Describe the image and be specific - use both the image’s subject and context.
+- Keep text to less than 125 characters.
+- Don’t start with “picture of” or “image of”.
+- Describe the image and be specific - use both the image’s subject and context.
+- Be clear that it's a diagram.
+- Be clear about what it's showing.
+- Don't repeat other text that already describes details of the change or UI.
+
+Avoid describing items using words that indicate:
+
+- Size or relative sizes
+- Shapes
+- Colors
+- Location
+- Orientation
+- Texture
+
+To specify alt text for an image in a markdown file, place the alt text between quotes after the path. For example:
 
 `![Hook Call Steps Diagram](/img/hook-call-steps.png "Displays the sequence of steps in the Inline Hook flow.")`
 
-### cURL Snippets
+### cURL snippets
 
-cURL snippets should resemble the following (which matches the type of output in Postman when you access Code > Generate Code Snippet > cURL):
+cURL snippets should resemble the following:
 
 ```curl
 curl -L -X POST "https://{yourOktaDomain}/idp/idx"
@@ -215,3 +211,22 @@ curl -L -X POST "https://{yourOktaDomain}/idp/idx"
     "identifier" : "{{username}}"
 }"
 ```
+
+You can generate this type of output in Postman by navigating to **Code > Generate Code Snippet > cURL**.
+
+### URL redirects
+
+Redirect links are maintained for legacy bookmark support. They are listed in the `conductor.yml` file, which is located in the `packages/@okta/vuepress-site` directory.
+
+> **Note**: The redirects specified in the `conductor.yml` file file are only functional on the live documentation site and can't be tested when using `yarn dev` to build the site locally. For more information on locally building the site, see [Getting set up](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site) and [Contributing to the Site](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site).
+
+Ensure that all legacy links point to the latest version of the page in question. If a page has been renamed more than once, make sure there are redirects for all versions of the page. For example:
+
+- `old/path/1 -> new/path/3`
+- `old/path/2 -> new/path/3`
+
+### Reusable text snippets
+
+Some documents on the site contain references to reusable text snippets. These references are replaced with the matching content from files located in the `packages/@okta/vuepress-theme-default/global-components` directory. For example, the `<DomainAdminWarning />` tag in the [Get Started with the Okta REST APIs](https://developer.okta.com/code/rest/) source file is replaced with the content from the `DomainAdminWarning.vue` file.
+
+> **Note**: Reach out to the developer documentation team if you want to create a new text snippet.
