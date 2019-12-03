@@ -1,5 +1,3 @@
-# Style Guide
-
 This style guide should be used for all documentation on the [developer.okta.com](https://developer.okta.com/) site. It can also be used as guidance for writing developer blog posts.
 
 ## Contents
