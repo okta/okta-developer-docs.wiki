@@ -233,7 +233,7 @@ Any generic Okta URL should use the following format:
 
 Redirect links are maintained for legacy bookmark support. They are listed in the `conductor.yml` file, which is located in the `packages/@okta/vuepress-site` directory.
 
-> **Note**: The redirects specified in the `conductor.yml` file file are only functional on the live documentation site and can't be tested when using `yarn dev` to build the site locally. For more information on locally building the site, see [Getting set up](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site) and [Contributing to the Site](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site).
+> **Note**: The redirects specified in the `conductor.yml` file are only functional on the live documentation site and can't be tested when using `yarn dev` to build the site locally. For more information on locally building the site, see [Getting set up](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site) and [Contributing to the Site](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site).
 
 Ensure that all legacy links point to the latest version of the page in question. If a page has been renamed more than once, make sure there are redirects for all versions of the page. For example:
 
