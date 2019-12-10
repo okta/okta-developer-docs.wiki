@@ -240,6 +240,17 @@ Ensure that all legacy links point to the latest version of the page in question
 - `old/path/1 -> new/path/3`
 - `old/path/2 -> new/path/3`
 
+**Guide Redirects**
+After you create a guide, if that guide is then renamed, in addition to the redirects for the guide's new name, you must add redirects for the guide path that includes `/-/`:
+
+- from: /docs/guides/guide-old-name/-/section1/
+  to: /docs/guides/guide-new-name/section1/
+- from: /docs/guides/guide-old-name/-/section2/
+  to: /docs/guides/guide-new-name/section2/
+and so on....
+
+The /-/ portion of the URL is always there as a placeholder for language selection (stack selectors), even if the guide doesn't have stack selectors. 
+
 ### Reusable text snippets
 
 Some documents on the site contain references to reusable text snippets. These references are replaced with the matching content from files located in the `packages/@okta/vuepress-theme-default/global-components` directory. For example, the `<DomainAdminWarning />` tag in the [Get Started with the Okta REST APIs](https://developer.okta.com/code/rest/) source file is replaced with the content from the `DomainAdminWarning.vue` file.
