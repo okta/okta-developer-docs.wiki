@@ -249,7 +249,7 @@ After you create a guide, if that guide is then renamed, in addition to the redi
   to: /docs/guides/guide-new-name/section2/<br>
 and so on....
 
-The /-/ portion of the URL is always there as a placeholder for language selection (stack selectors), even if the guide doesn't have stack selectors. 
+The `/-/` portion of the URL is always there as a placeholder for language selection (stack selectors), even if the guide doesn't have stack selectors. 
 
 ### Reusable text snippets
 
