@@ -240,13 +240,13 @@ Ensure that all legacy links point to the latest version of the page in question
 - `old/path/1 -> new/path/3`
 - `old/path/2 -> new/path/3`
 
-**Guide Redirects**
+**Guide Redirects**<br>
 After you create a guide, if that guide is then renamed, in addition to the redirects for the guide's new name, you must add redirects for the guide path that includes `/-/`:
 
-- from: /docs/guides/guide-old-name/-/section1/
-  to: /docs/guides/guide-new-name/section1/
-- from: /docs/guides/guide-old-name/-/section2/
-  to: /docs/guides/guide-new-name/section2/
+- from: /docs/guides/guide-old-name/-/section1/<br>
+  to: /docs/guides/guide-new-name/section1/<br>
+- from: /docs/guides/guide-old-name/-/section2/<br>
+  to: /docs/guides/guide-new-name/section2/<br>
 and so on....
 
 The /-/ portion of the URL is always there as a placeholder for language selection (stack selectors), even if the guide doesn't have stack selectors. 
