@@ -143,9 +143,9 @@ Use sentence case in all headings (only the initial word is uppercase and any "p
 
 **For example**
 
-End-user Notifications Actions
-Okta-hosted flows
-Requests sent by Okta
+End-user Notifications Actions<br>
+Okta-hosted flows<br>
+Requests sent by Okta<br>
 
 Avoid using gerunds in titles and headings. Titles and headings should answer the question: What are you trying to do? For example, if a user decides, "I want to "Enroll in OMM", the heading of the related article should be "Enroll in OMM".
 
