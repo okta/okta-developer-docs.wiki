@@ -139,6 +139,16 @@ To ensure that the heading levels are consistent, set "Request Parameters", "Res
 
 > **Note**: Anchor tags for headings will only render as lower case alphanumeric characters, along with `-` (hyphen) and `_` (underscore), and spaces are replaced with `-` (hyphens). All other characters will be removed. For example, the anchor tag for a heading named "Bits & Bytes" becomes `#bits--bytes`.
 
+Use sentence case in all headings (only the initial word is uppercase and any "proper nouns"). See the [Use sentence-style capitalization](https://docs.microsoft.com/en-us/style-guide/text-formatting/using-type/use-sentence-style-capitalization) section in the Microsoft Manual of Style.
+
+**For example**
+
+End-user Notifications Actions
+Okta-hosted flows
+Requests sent by Okta
+
+Avoid using gerunds in titles and headings. Titles and headings should answer the question: What are you trying to do? For example, if a user decides, "I want to "Enroll in OMM", the heading of the related article should be "Enroll in OMM".
+
 ### Bold
 
 Only use for UI elements. For example, "Select the **People** tab of your Okta OpenID Connect app and press the **Assign to People** button."
