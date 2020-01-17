@@ -63,8 +63,8 @@ When you're writing, be sure to use the correct terms!
 
   - No hyphen when it's a verb. For example, "Sign in to the app".
   
-  - Avoid the use of sign-in as a noun, for example:
-    **Incorrect:** ".....can initiate the sign-in."
+  - Avoid the use of sign-in as a noun, for example:<br>
+    **Incorrect:** ".....can initiate the sign-in."<br>
     **Better:** "...can initiate the sign-in request."
 
   Caveat: There are UI elements that use something other than what is defined here. We must use what is in the UI to not confuse the reader.
