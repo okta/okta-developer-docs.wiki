@@ -67,7 +67,7 @@ When you're writing, be sure to use the correct terms!
     **Incorrect:** ".....can initiate the sign-in."<br>
     **Better:** "...can initiate the sign-in request."
 
-  Caveat: There are UI elements that use something other than what is defined here. We must use what is in the UI to not confuse the reader.
+  **Caveat:** There are UI elements that use something other than what is defined here. We must use what is in the UI to not confuse the reader.
 
 - **Social login**: Use "social login" instead of "social authentication".
 
