@@ -194,6 +194,8 @@ If you have columns with unbroken text, you can ensure your table won't overlap 
 
 When listing properties in tables, list them in alphabetical order. You can paste the table items into MS Word and then hit the **Sort Alphabetically** button, or you can install and use the [Sort lines](https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines) VS Code extension.
 
+Use periods in table text only if the cells contain complete sentences or if they contain a mixture of fragments and sentences. Don't put a period at the end of a fragment.
+
 ### Images
 
 Include images in your page using this:
