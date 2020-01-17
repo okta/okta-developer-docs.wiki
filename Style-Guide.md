@@ -61,9 +61,11 @@ When you're writing, be sure to use the correct terms!
 
   - Use a hyphen when it's an adjective. For example, "sign-in page" or "sign-out URI".
 
-  - No hyphen when it's a verb. For example, "Sign in to the app" or "Sign out of the app".
+  - No hyphen when it's a verb. For example, "Sign in to the app".
   
-  - Avoid the use of sign-in as a noun, for example: Incorrect: ".....can initiate the sign-in." Better: "...can initiate the sign-in request."
+  - Avoid the use of sign-in as a noun, for example:
+    **Incorrect:** ".....can initiate the sign-in."
+    **Better:** "...can initiate the sign-in request."
 
   Caveat: There are UI elements that use something other than what is defined here. We must use what is in the UI to not confuse the reader.
 
