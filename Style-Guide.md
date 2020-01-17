@@ -151,7 +151,7 @@ Avoid using gerunds in titles and headings. Titles and headings should answer th
 
 ### Bold
 
-Only use for UI elements, such as dialog box titles and UI element labels. For example, "Select the **People** tab of your Okta OpenID Connect app and press the **Assign to People** button."
+Only use for UI elements, such as dialog box titles and UI element labels. For example, "Select the **People** tab of your Okta OpenID Connect app and click **Assign to People**."
 
 ### Italics
 
