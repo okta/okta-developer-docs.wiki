@@ -122,9 +122,9 @@ Use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/wel
 ### API Endpoint Intros
 When there is only one line for an endpoint introduction, it should be a sentence fragment without a period. When there is more information, give the first fragment a period and follow it with the additional sentences.
 
-**Examples:**
-Adds a new application to your Okta organization
-Adds a SWA application. This application is only available to the org that creates it.
+**Examples:**<br>
+Adds a new application to your Okta organization<br>
+Adds a SWA application. This application is only available to the org that creates it.<br>
 
 ### Front Matter
 
