@@ -120,7 +120,7 @@ Use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/wel
 ## General formatting and VuePress authoring
 
 ### API Endpoint Intros
-Endpoint introductions should be sentence fragments without periods. When there is more information, give the fragment a period and follow it with additional sentences.
+When there is only one line for an endpoint introduction, it should be a sentence fragment without a period. When there is more information, give the first fragment a period and follow it with the additional sentences.
 
 **Examples:**
 Adds a new application to your Okta organization
