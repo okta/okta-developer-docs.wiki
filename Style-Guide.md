@@ -11,6 +11,7 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Punctuation](#punctuation)
 
 - General formatting and VuePress authoring
+  - [API Endpoint Intros](#api-endpoint-intros)
   - [Front matter](#front-matter)
   - [Headings](#headings)
   - [Bold](#Bold)
@@ -117,6 +118,13 @@ Use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/wel
   - **Correct**: "Salesforce replaces unrecognizable characters with the at (@) sign."
 
 ## General formatting and VuePress authoring
+
+### API Endpoint Intros
+Endpoint introductions should be sentence fragments without periods. When there is more information, give the fragment a period and follow it with additional sentences.
+
+**Examples:**
+Adds a new application to your Okta organization
+Adds a SWA application. This application is only available to the org that creates it.
 
 ### Front Matter
 
