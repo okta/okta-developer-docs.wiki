@@ -67,6 +67,8 @@ If (and **only** if) this is a Monthly release, you should update the Event Type
 
 > Before you can run this script, make sure you are connected to the VPN.
 
+> You need to be in the directory `okta-developer-docs/packages/@okta/`, or above, when invoking the script.
+
    ```
    [okta-developer-docs release-20xx.xx.x]$ npm run update-event-types
    ```
