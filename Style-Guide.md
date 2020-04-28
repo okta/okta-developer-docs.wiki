@@ -221,7 +221,6 @@ Some best practices for writing alt text:
 - Describe the image and be specific - use both the image’s subject and context.
 - Keep text to less than 125 characters.
 - Don’t start with “picture of” or “image of”.
-- Describe the image and be specific - use both the image’s subject and context.
 - Be clear that it's a diagram.
 - Be clear about what it's showing.
 - Don't repeat other text that already describes details of the change or UI.
