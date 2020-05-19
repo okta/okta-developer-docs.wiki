@@ -61,20 +61,21 @@ Once the site is built, you should be able to navigate to any sections of new do
    [okta-developer-docs release-20xx.xx.x]$ git commit -am "Adding links"
    ```
 
-### (Monthly only) Update the Event Types Catalogue
+### (Monthly only) Update the Event Types Catalogue & Error Codes Page
 
-If (and **only** if) this is a Monthly release, you should update the Event Types Catalogue JSON. 
+If (and **only** if) this is a Monthly release, you should update the Event Types Catalogue and Error Codes JSON files. 
 
-> Before you can run this script, make sure you are connected to the VPN.
+> Before you can run these scripts, make sure you are connected to the VPN.
 
 > You need to be in the directory `okta-developer-docs/packages/@okta/`, or above, when invoking the script.
 
    ```
    [okta-developer-docs release-20xx.xx.x]$ npm run update-event-types
+   [okta-developer-docs release-20xx.xx.x]$ npm run update-error-codes
    ```
 > If you get a "Could not download file" error, try reconnecting to the VPN.
 
-If there are any updates (which you can confirm with a `git status`, the only file that should change is `/vuepress-site/data/event-types.json`), make sure to add and commit them.
+If there are any updates (which you can confirm with a `git status`, the only files that should change are `/vuepress-site/data/event-types.json` and ``/vuepress-site/data/error-codes.json``), make sure to add and commit them.
 
    ```
    [okta-developer-docs release-20xx.xx.x]$ git commit -am "Updated event types catalogue"
