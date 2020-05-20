@@ -77,7 +77,7 @@ If (and **only** if) this is a Monthly release, you should update the Event Type
 If there are any updates (which you can confirm with a `git status`, the only files that should change are `/vuepress-site/data/event-types.json` and ``/vuepress-site/data/error-codes.json``), make sure to add and commit them.
 
    ```
-   [okta-developer-docs release-20xx.xx.x]$ git commit -am "Updated event types catalogue"
+   [okta-developer-docs release-20xx.xx.x]$ git commit -am "Updated event types catalogue and api errors page"
    [okta-developer-docs release-20xx.xx.x]$ git push
    ```
 
