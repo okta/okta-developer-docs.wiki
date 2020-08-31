@@ -190,6 +190,8 @@ Use for:
 
 Examples should be actual JSON requests to, and responses from, our server. **Never create examples by hand.** If you have any doubts about security/privacy, you are free to modify the JSON examples once you have copied them, but they should always resemble real examples as closely as possible.
 
+Domain names used in examples must either be domains owned by Okta, TLDs, or domains set aside for this precise purpose. See [RFC 2606](https://tools.ietf.org/html/rfc2606#page-2).
+
 ### Markdown filename and folder format
 
 Folder names and filenames should be all lower case and words separated by hypens.
