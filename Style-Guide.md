@@ -342,6 +342,7 @@ Also, when referencing an endpoint in any content, always be sure to provide a l
 When referencing .well-known endpoints, include the full path after the Okta base URL:
 
 For example:
+
 `/.well-known/openid-configuration`
 
 `/.well-known/oauth-authorization-server`
