@@ -326,6 +326,23 @@ it would render as:
 
 ![](https://github.com/okta/okta-developer-docs/blob/master/.github/images/api-lifecycle-rendered.png)
 
+### Endpoint URLs
+
+When you mention an endpoint in any Developer Doc content (including both bugs, features, and enhancements in the API Release Notes), always include the full path that follows `/api/v1/` for all endpoints except OAuth endpoints. For OAuth endpoints, always include the full path that follows `/v1/`. 
+
+**Good:** If a user was converted to use an external Federated IdP instead of Okta, any subsequent attempt to convert the user with a call to the `/users/${userId}/lifecycle/reset_password endpoint` returned an HTTP 501 error instead of an HTTP 400 error.
+**Bad:** When attempting to reset a user's password using the `lifecycle/reset_password` endpoint, admins received an HTTP 500 error code rather than a valid error message if the user's email address was invalid. 
+
+**Good OAuth Example:** When an OAuth service client called the `/authorize` endpoint, the returned error description was inaccurate.
+
+When referencing .well-known endpoints, include the full path after the Okta base URL:
+
+For example:
+`/.well-known/openid-configuration`
+`/.well-known/oauth-authorization-server`
+`/oauth2/{authorizationServerId}/.well-known/openid-configuration`
+`/oauth2/{authorizationServerId}/.well-known/oauth-authorization-server`
+
 ### cURL snippets
 
 cURL snippets should resemble the following:
