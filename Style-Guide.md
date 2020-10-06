@@ -343,9 +343,13 @@ When referencing .well-known endpoints, include the full path after the Okta bas
 
 For example:
 `/.well-known/openid-configuration`
+
 `/.well-known/oauth-authorization-server`
+
 `/oauth2/{authorizationServerId}/.well-known/openid-configuration`
+
 `/oauth2/{authorizationServerId}/.well-known/oauth-authorization-server`
+
 
 ### cURL snippets
 
