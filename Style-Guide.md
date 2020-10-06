@@ -29,6 +29,7 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Reusable text snippets](#reusable-text-snippets)
   - [API CRUD tags](#api-crud-tags)
   - [Lifecycle tags](#lifecycle-tags)
+  - [Endpoint URLs](#endpoint-urls)
   - [cURL snippets](#curl-snippets)
   - [Left side navigation](#left-side-navigation)
   - [Category links](#category-links)
@@ -330,7 +331,10 @@ it would render as:
 
 When you mention an endpoint in any Developer Doc content (including both bugs, features, and enhancements in the API Release Notes), always include the full path that follows `/api/v1/` for all endpoints except OAuth endpoints. For OAuth endpoints, always include the full path that follows `/v1/`. 
 
+Also, when referencing an endpoint in any content, always be sure to provide a link to the endpoint API Reference page.
+
 **Good:** If a user was converted to use an external Federated IdP instead of Okta, any subsequent attempt to convert the user with a call to the `/users/${userId}/lifecycle/reset_password endpoint` returned an HTTP 501 error instead of an HTTP 400 error.
+
 **Bad:** When attempting to reset a user's password using the `lifecycle/reset_password` endpoint, admins received an HTTP 500 error code rather than a valid error message if the user's email address was invalid. 
 
 **Good OAuth Example:** When an OAuth service client called the `/authorize` endpoint, the returned error description was inaccurate.
