@@ -52,5 +52,5 @@ Running the tests before committing should be done and can be accomplished by ru
 
 If your test run fails unexpectedly, try executing `yarn stop` and running the tests again.
 
-### What About Building the Site Before Committing?
+### Does the site need to be built before it can be committed?
 There is no need to build the rendered site before committing and submitting a PR. This will all happen on the CI side to test and build the rendered site.
