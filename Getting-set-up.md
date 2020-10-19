@@ -17,9 +17,8 @@ yarn --version
 ```
 
 ### Local setup
-1. Fork this repository
-2. Clone (use the **Clone or download** button on the [main repo page](https://github.com/okta/okta-developer-docs))
-3. Install the dependencies with `yarn`:
+1. If you have a Okta GitHub account, clone the repo (use the **Clone or download** button on the [main repo page](https://github.com/okta/okta-developer-docs)). Otherwise, fork the repo and be sure to [Allow edits from maintainers](https://help.github.com/en/articles/allowing-changes-to-a-pull-request-branch-created-from-a-fork)).
+2. Install the dependencies with `yarn`:
 
 ```sh
 cd okta-developer-docs
