@@ -14,7 +14,7 @@ To fix this, you will rebase the release branch against `master`, and then rebas
 8. `git rebase origin/release-20xx.x.x`
 9. `git push --force-with-lease`
 
-## Troubleshooting issues on Windows platform
+## Windows platform issues
 
 If you are on a Microsoft Windows platform, you might experience the following issues.
 
