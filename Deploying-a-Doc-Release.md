@@ -97,12 +97,3 @@ After you have merged the branch, there are a few final steps:
   [okta-developer-docs release-20xx.xx.x]$ git checkout master
   [okta-developer-docs master]$ git branch -D release-20xx.xx.x
   ```
-
-1. Finally, if a branch does not already exist for the next Monolith release, you should create it now:
-
-  ```
-  [okta-developer-docs master]$ git pull
-  [okta-developer-docs master]$ git checkout -b release-20xx.yy.y
-  [okta-developer-docs release-20xx.yy.y]$ git push -u origin release-20xx.yy.y
-  ```
-  
