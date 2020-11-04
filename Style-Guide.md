@@ -369,9 +369,9 @@ You can generate this type of output in Postman by navigating to **Code > Genera
 
 ### Left side navigation
 
-If you want to add something to the navigation bar, edit the following file:
+If you want to add something to the navigation bar, edit the appropriate file found under:
 
-`packages/@okta/vuepress-site/.vuepress/nav/main.js`
+`packages/@okta/vuepress-site/.vuepress/nav/`
 
 ### Category links
 
