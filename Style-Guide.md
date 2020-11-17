@@ -50,10 +50,10 @@ When you're writing, be sure to use the correct terms!
 
 - **OpenID Connect**: Use the full name unless you are referring to the endpoint `/oidc`. If using the full name becomes awkward in a topic, you can introduce the abbreviation on first use in the topic (for example, "OpenID Connect (OIDC)"), then use "OIDC" from then on in the topic. Use the full name in headings and titles.
 
-- **Property**: Resources contain properties.
-  - For example, "The User Resource has a `statusChanged` property."
+- **Property**: Objects contain properties.
+  - For example, "The User object has a `statusChanged` property."
 
-- **Resource**: The objects our REST API returns. When you `GET` an Okta User, you are requesting a Resource.
+- **Object**: The objects our REST API returns. When you `GET` an Okta User, you are requesting an Object.
 
 - **Sign in**: Use "sign in" and "sign-in".
 
