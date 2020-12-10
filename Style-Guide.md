@@ -150,7 +150,7 @@ We use the [atx style](https://daringfireball.net/projects/markdown/syntax#heade
 
 The content under the front matter should not have any `h1` headers - this will be set by the `title` property. All `h2` headers in the content will be rendered as a link in the table of contents that renders on the right of the page.
 
-To ensure that the heading levels are consistent, set "Request Parameters", "Response Parameters", "Request Example", and "Response Example" headings to the `h5` level.
+To ensure that the heading levels are consistent, set "Request parameters", "Response parameters", "Request example", and "Response example" headings to the `h5` level.
 
 > **Note**: Anchor tags for headings will only render as lower case alphanumeric characters, along with `-` (hyphen) and `_` (underscore), and spaces are replaced with `-` (hyphens). All other characters will be removed. For example, the anchor tag for a heading named "Bits & Bytes" becomes `#bits--bytes`.
 
@@ -163,6 +163,8 @@ Okta-hosted flows<br>
 Requests sent by Okta<br>
 
 Avoid using gerunds in titles and headings. Titles and headings should answer the question: What are you trying to do? For example, if a user decides, "I want to "Enroll in OMM", the heading of the related article should be "Enroll in OMM".
+
+Don't use monospace `code formatting` in headings.
 
 ### Bold
 
