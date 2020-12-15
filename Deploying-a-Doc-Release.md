@@ -37,7 +37,6 @@ Before you start, you should have already gotten approved Release Note text via 
     - Click **New Pull Request**
     - Select base: release-20xx.xx.x and then compare: rn-entry-20xx.xx.x
     - Click **Create PR**
-    - Assign a developer docs writer as a reviewer
     - Confirm that you only see the expected changes and that all the tests pass
 
 1. After the PR is approved and all tests pass, **Squash and merge** the PR into the release branch
