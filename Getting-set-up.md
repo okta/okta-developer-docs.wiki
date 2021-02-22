@@ -36,9 +36,9 @@ With the above steps completed, you can start a preview server by running this c
 yarn dev
 ```
 
-This starts a preview server on your machine, and watches all files for changes. Open http://localhost:8080/docs/ to view the documentation.
+This starts a preview server on your machine, and watches all files for changes. Open http://localhost:8080/ to view the site.
 
- > Note: if you try to visit the root, you will get a 404 page.  You must visit a path corresponding to a [directory under `vuepress-site`](https://github.com/okta/okta-developer-docs/tree/master/packages/%40okta/vuepress-site), like `/docs/`.
+ > Note: if the root page is blank, stop the server and run `yarn install` before running `yarn dev`.  You should only have to re-run `yarn install` when you've pulled in changes to the underlying server configuration.
 
 The preview server supports hot reloading: after the server is running on your machine, any changes you make to Markdown content appear automatically in your browser within a few seconds. Note that any changes to the page frontmatter or site configuration require you to stop and start the preview server.
 
