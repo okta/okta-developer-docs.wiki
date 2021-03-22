@@ -19,7 +19,7 @@ Before you start, you should have already gotten approved Release Note text via 
    [okta-developer-docs release-20xx.xx.x]$ git checkout -b rn-entry-20xx.xx.x
    ```
 
-1. Create a new directory and file under `/docs/release-notes`, following the naming pattern. Copy the contents of a previous entry and update the text accordingly.
+1. Open the index.md file under `/docs/release-notes/<year>`, and copy the contents of a previous entry and update the text accordingly.
 
 1. You should confirm that every entry in the Release Notes either (1) has a corresponding [open doc PR](https://github.com/okta/okta-developer-docs/pulls), or (2) does not require a documentation update (bugs, for example).
 
@@ -31,9 +31,9 @@ Before you start, you should have already gotten approved Release Note text via 
    [okta-developer-docs rn-entry-20xx.xx.x]$ git push -u origin rn-entry-20xx.xx.x
    ```
 
-1. Make a PDF of the entry and send it the Infodev RN team for inclusion in the Security approval.
+~1. Make a PDF of the entry and send it the Infodev RN team for inclusion in the Security approval.~
 
-1. After Security approves, create a doc PR against the Release Branch in GitHub:
+1. Create a doc PR against the Release Branch in GitHub:
     - Click **New Pull Request**
     - Select base: release-20xx.xx.x and then compare: rn-entry-20xx.xx.x
     - Click **Create PR**
