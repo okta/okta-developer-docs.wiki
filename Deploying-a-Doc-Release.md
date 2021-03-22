@@ -31,8 +31,6 @@ Before you start, you should have already gotten approved Release Note text via 
    [okta-developer-docs rn-entry-20xx.xx.x]$ git push -u origin rn-entry-20xx.xx.x
    ```
 
-~1. Make a PDF of the entry and send it the Infodev RN team for inclusion in the Security approval.~
-
 1. Create a doc PR against the Release Branch in GitHub:
     - Click **New Pull Request**
     - Select base: release-20xx.xx.x and then compare: rn-entry-20xx.xx.x
