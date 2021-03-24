@@ -32,4 +32,4 @@ Content goes live when it is merged into the `master` branch. About fifteen minu
 
 ## In case of problems with publication
 
-If anything goes awry with publication, contact DevEx EEP.
+If anything goes awry with publication, contact Developer Platform EEP.
