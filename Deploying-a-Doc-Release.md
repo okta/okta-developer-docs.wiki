@@ -19,7 +19,7 @@ Before you start, you should have already gotten approved Release Note text via 
    [okta-developer-docs release-20xx.xx.x]$ git checkout -b rn-entry-20xx.xx.x
    ```
 
-1. Open the index.md file under `/docs/release-notes/<year>`, and copy the contents of a previous entry and update the text accordingly.
+1. Open the index.md file under `/docs/release-notes/<year>`, and copy the contents of a previous entry and update the text accordingly. Use the date when the release goes to OP1 - sometimes there is a delay of a day or two if the process gets hung in release management. For weekly entries with just a single bug, use the singular "Bug fixed" in the title and jump list, and leave out the bullet before the bug entry.
 
 1. You should confirm that every entry in the Release Notes either (1) has a corresponding [open doc PR](https://github.com/okta/okta-developer-docs/pulls), or (2) does not require a documentation update (bugs, for example).
 
