@@ -4,6 +4,5 @@
 * [Contributing to the site](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site)
 * [Style guide](https://github.com/okta/okta-developer-docs/wiki/Style-Guide)
 * [VuePress authoring guidelines (deprecated)](https://github.com/okta/okta-developer-docs/wiki/VuePress-Authoring-Guidelines)
-* [Deploying a doc release](https://github.com/okta/okta-developer-docs/wiki/Deploying-a-Doc-Release)
 * [Creating a Guide](https://github.com/okta/okta-developer-docs/wiki/Creating-a-Guide)
 * [Troubleshooting](https://github.com/okta/okta-developer-docs/wiki/Troubleshooting)
