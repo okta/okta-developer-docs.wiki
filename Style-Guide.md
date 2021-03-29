@@ -34,7 +34,7 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Left side navigation](#left-side-navigation)
   - [Category links](#category-links)
 
-> **Note**: For any topic not covered here, we use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/). If you don't find it in either this guide or in Microsoft's, refer to the Chicago Manual of Style.
+> **Note**: For any topic not covered here, we use the [Okta InfoDev Style Guide](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/722929640/InfoDev+Style+Guide) and the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/). If you don't find it in either this guide or in Microsoft's, refer to the Chicago Manual of Style.
 
 ## Text and wording
 
