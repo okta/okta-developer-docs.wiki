@@ -44,6 +44,14 @@ The preview server supports hot reloading: after the server is running on your m
 
 Stop the preview server by pressing `CTRL+c`.
 
+### Preview Deploy a Pull Request
+
+> Note: This is only available to authors with push access to this repository and so will not work on pull requests from external (fork) branches.
+
+If you do not have a local development environment or simply wish to easily share a live preview of your changes, it's possible to do so using preview deployments that the continuous integration (CI) environment provides.
+
+Once you have a pull request open, push a commit that contains the text `NFDEPLOY` in the commit message. We recommend pushing a special, singular commit for this purpose that contains no changes using the `git --allow-empty` command. The CI build for this commit will perform a Netlify deployment after the tests have run and then return a unique deployment URL at the end of the logs. Look for a logs section named `netlify deploy`, expand it, and find the "Website Draft URL:" ending in `.netlify.app/`. Open this link and share as needed.
+
 ### Running tests
 Running the tests before committing should be done and can be accomplished by running `yarn test` from the terminal. This will run a series of tests to make sure that everything is working as expected and that your changes did not affect anything that was not planned.
 
