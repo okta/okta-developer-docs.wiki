@@ -52,7 +52,7 @@ If you do not have a local development environment or simply wish to easily shar
 
 Once you have a pull request open, push a commit that contains the text `NFDEPLOY` in the commit message. We recommend pushing a special, singular commit for this purpose that contains no changes using the `git commit --allow-empty` command (for example: `git commit --allow-empty -m 'NFDEPLOY'`). The CI build for this commit will perform a Netlify deployment after the tests have run and then return a unique deployment URL at the end of the logs. Look for a logs section named `netlify deploy`, expand it, and find the "Website Draft URL:" ending in `.netlify.app/`. Open this link and share as needed.
 
-If you make subsequent changes, you will need to trigger another preview deployment by pushing a new commit with `NFDEPLOY` in the commit message (i.e. the deployed site is not "live" updated with the pull request contents)/
+If you make subsequent changes, you will need to trigger another preview deployment by pushing a new commit with `NFDEPLOY` in the commit message (i.e. the deployed site is not "live" updated with the pull request contents).
 
 ### Running tests
 Running the tests before committing should be done and can be accomplished by running `yarn test` from the terminal. This will run a series of tests to make sure that everything is working as expected and that your changes did not affect anything that was not planned.
