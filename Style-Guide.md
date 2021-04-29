@@ -265,6 +265,18 @@ Redirect links are maintained for legacy bookmark support. They are listed in th
 
 > **Note**: The redirects specified in the `conductor.yml` file are only functional on the live documentation site and can't be tested when using `yarn dev` to build the site locally. For more information on locally building the site, see [Getting set up](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site) and [Contributing to the Site](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site).
 
+**Page Redirects**<br>
+You must create two redirect links for each legacy link you want to update, which ensures that URLs of the following format resolve: `old/path/1` and `old/path/1/` to the new path. 
+
+To create a redirect from `old/path/1` to `new/path/1`, you need to add the following redirects:
+
+`- from: /old/path/1/index.html`
+`    to: /new/path/2/`
+`- from: /old/path/1`	*NOTE:* Make sure NOT to include a forward slash on this `from` redirect.
+`    to: /new/path/2/`
+
+The two redirect links ensure that anyone who has a bookmark, or types in, the URLs `/old/path/1/`, `/old/path/1`, or `old/path/1/index.html` resolve correctly to the new URL (`/new/path/2/`).
+
 Ensure that all legacy links point to the latest version of the page in question. If a page has been renamed more than once, make sure there are redirects for all versions of the page. For example:
 
 - `old/path/1 -> new/path/3`
@@ -279,7 +291,11 @@ After you create a guide, if that guide is then renamed, in addition to the redi
   to: /docs/guides/guide-new-name/section2/<br>
 and so on....
 
-The `/-/` portion of the URL is always there as a placeholder for language selection (stack selectors), even if the guide doesn't have stack selectors. 
+The `/-/` portion of the URL is always there as a placeholder for language selection (stack selectors), even if the guide doesn't have stack selectors.
+
+**Troubleshooting**<br>
+* Ensure there is one non-blank line at the end of the `conductor.yml` file, otherwise an error is thrown during tests.
+* Ensure that formatting, tabbing, and spacing are exact as existing redirects.
 
 ### Reusable text snippets
 
