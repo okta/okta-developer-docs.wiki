@@ -1,3 +1,7 @@
+## Problem: Error during `yarn install`: "unable to get local issuer certificate"
+
+If you also work on the monolith, strap configures npm and yarn to use Okta's CA signing certificate. To temporarily disable this, rename `~/.npmrc` and `~/.yarnrc` before trying `yarn install` again.
+
 ## Problem: Your PR has unrelated changes
 This most often happens if you branch off of one branch, but then create a PR into a different branch. For example, you branch off of `master` but then target your PR at a `release-20xx.x.x` branch. It happens because `master` and the release branch have different commits in them.
 
