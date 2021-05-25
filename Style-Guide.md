@@ -268,7 +268,7 @@ Redirect links are maintained for legacy bookmark support. They are listed in th
 **Page Redirects**<br>
 You must create two redirect links for each legacy link you want to update, which ensures that multiple URL variations of the legacy link resolve to the new path. 
 
-To create a redirect from `old/path/1` to `new/path/1`, you need to add the following redirects:<br>
+To create a redirect from `old/path/1` to `new/path/2`, you need to add the following redirects:<br>
 
 - `- from: /old/path/1/index.html`
 - `    to: /new/path/2/`
