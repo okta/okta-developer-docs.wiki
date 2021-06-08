@@ -95,6 +95,7 @@ Examples:
 - Use sentence case for headings. For example, use "This is a heading" and not "This Is A Heading".
 - Do capitalize:
   - **Proper nouns**: For example, "Microsoft" and "San Francisco".
+  - **Services**: For example, "Identity Provider" and "Service Provider".
   - **Protocols and standards**: For example, "OAuth 2.0", "OpenID Connect"
   - **Languages, libraries, and frameworks**: For example, "Express", "Spring", "Node", and "Python".
   - **Okta objects**: You should capitalize the names of Okta objects, such as "User" and "Application". This helps when you're talking about modelling. For example, "The Okta User resource is used to model your application's users".
