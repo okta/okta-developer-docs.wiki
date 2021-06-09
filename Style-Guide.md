@@ -391,7 +391,7 @@ You can generate this type of output in Postman by navigating to **Code > Genera
 
 If you want to add something to the navigation bar, edit the following file:
 
-`packages/@okta/vuepress-theme-prose/const/navbar/navbar.const.js`
+`packages/@okta/vuepress-theme-prose/const/navbar.const.js`
 
 ### Category links
 
