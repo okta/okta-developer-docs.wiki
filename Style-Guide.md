@@ -218,6 +218,8 @@ Include images in your page using this:
 
 The image files (we prefer `.png`) should be added to the `packages/@okta/vuepress-site/.vuepress/public/img` directory. Subdirectories are supported.
 
+Avoid adding an image title if it does not add value or repeats of part of the alt-text.
+
 ### Define alt text for images and diagrams
 
 Alt text is the written copy that appears in place of an image on a web page if the image fails to load on a user’s screen. This text helps screen-reading tools describe images to visually impaired readers and allows search engines to better crawl and rank a web site. Every image must have the img alt tag, per accessibility standards.
