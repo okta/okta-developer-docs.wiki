@@ -214,7 +214,7 @@ Use periods in table text only if the cells contain complete sentences or if the
 
 Include images in your page using this:
 
-`![Image Name](/img/filename.png "Your Alt Text")`
+`![Your Alt Text](/img/filename.png "Image title")`
 
 The image files (we prefer `.png`) should be added to the `packages/@okta/vuepress-site/.vuepress/public/img` directory. Subdirectories are supported.
 
