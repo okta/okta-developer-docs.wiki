@@ -244,7 +244,7 @@ Avoid describing items using words that indicate:
 
 To specify alt text for an image in a markdown file, place the alt text between quotes after the path. For example:
 
-`![Hook Call Steps Diagram](/img/hook-call-steps.png "Displays the sequence of steps in the Inline Hook flow.")`
+`![Displays the sequence of steps in the Inline Hook flow.](/img/hook-call-steps.png "Hook Call Steps Diagram")`
 
 ### Linking
 
