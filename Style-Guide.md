@@ -24,6 +24,7 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Images](#images)
   - [Define alt text for images and diagrams](#define-alt-text-for-images-and-diagrams)
   - [Linking](#linking)
+  - [Product Doc Links](#product-doc-links)
   - [Okta URLs](#okta-urls)
   - [URL redirects](#url-redirects)
   - [Reusable text snippets](#reusable-text-snippets)
@@ -255,6 +256,12 @@ Links to external websites should follow standard markup rules:
 Links to docs inside the developer.okta.com domain should specify the full relative paths:
 
 `[link to okta doc](/docs/doctype/subfolder/)`
+
+### Product Doc Links
+
+Links to Okta product docs should use aliases instead of exact URLS. See [Alias for H.O.C. documentation](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/233849798/Aliases+for+H.O.C.+documentation). 
+
+Example: `[Customization variables for email and SMS templates](https://help.okta.com/en/prod/okta_help_CSH.htm#ext_ref_email_variables)` 
 
 ### Okta URLs
 
