@@ -80,7 +80,9 @@ When you're writing, be sure to use the correct terms!
 
 If you need to define an acronym or abbreviation, spell it out on first use, then put the acronym or abbreviation in brackets after it. For example, "Amazon Web Services (AWS)" or "JSON Web Token (JWT)".
 
-However, a lot of acronyms don't need to be defined like "JSON", "HTTP", and "SAML". Use your judgment!
+However, a lot of acronyms don't need to be defined like "JSON", "HTTP", and "SAML". You can use common industry acronyms (such as "SSO", "SWA"), as long as they are defined in the [Okta glossary](https://help.okta.com/en/prod/okta_help_CSH.htm#ext_glossary).
+
+If you need to add a term to the glossary, create an SRB Jira for glossary additions. See [Glossary guidelines](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/898763967/Glossary+guidelines) and clone the [SRB Jira template](https://oktainc.atlassian.net/browse/OKTA-385476).
 
 Solo file types should be capitalized. For example, "GIF" and "JPEG". However, you shouldn't capitalize file extensions when you're giving the full name of the file. For example, use `example.js` not `example.JS`.
 
