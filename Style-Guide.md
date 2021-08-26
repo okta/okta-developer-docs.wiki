@@ -221,7 +221,7 @@ Include images in your page using this:
 
 The image files (we prefer `.png`) should be added to the `packages/@okta/vuepress-site/.vuepress/public/img` directory. Subdirectories are supported.
 
-Avoid adding an image title if it does not add value or repeats of part of the alt-text.
+**Note:** Avoid adding an image title if it doesn't add value or repeats part of the alt text. See the next section for more information on writing alt text for images.
 
 ### Define alt text for images and diagrams
 
@@ -248,6 +248,8 @@ Avoid describing items using words that indicate:
 To specify alt text for an image in a markdown file, place the alt text between quotes after the path. For example:
 
 `![Displays the sequence of steps in the Inline Hook flow.](/img/hook-call-steps.png "Hook Call Steps Diagram")`
+
+**Note:** Avoid adding an image title if it doesn't add value or repeats part of the alt text.
 
 ### Linking
 
