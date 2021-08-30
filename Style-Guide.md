@@ -266,6 +266,7 @@ Links to docs inside the developer.okta.com domain should specify the full relat
 Links to Okta product docs should use aliases instead of exact URLs. See [Alias for H.O.C. documentation](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/233849798/Aliases+for+H.O.C.+documentation). 
 
 Classic Example: `[Customization variables for email and SMS templates](https://help.okta.com/en/prod/okta_help_CSH.htm#ext_ref_email_variables)` 
+
 OIE Example: `[Manage Profile Enrollment policies
 ](https://help.okta.com/en/oie/okta_help_CSH.htm#ext-create-profile-enrollment)`
 
