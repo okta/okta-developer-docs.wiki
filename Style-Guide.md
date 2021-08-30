@@ -272,9 +272,17 @@ OIE Example: `[Manage Profile Enrollment policies
 
 ### Okta URLs
 
-Any generic Okta URL should use the following format:
+Any generic Okta URL should be prefaced with `$` and use the following format:
 
 `https://${yourOktaDomain}/further/path/goes/here`
+
+Examples of different use cases in the Developer Docs content:
+- `https://${yourOktaDomain}/api/v1/domains/`
+- `${yourOktaDomain}.customdomains.okta1.com`
+- `/oauth2/${authorizationServerId}/v1`
+- Replace `${clientId}` with your actual Client ID.
+- <value type="java.lang.String">${metadataUrl}</value>
+- redirectUri: '{{https://${yourAppRedirectUri} configured in your OIDC app}}',
 
 ### URL redirects
 
