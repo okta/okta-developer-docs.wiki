@@ -116,8 +116,8 @@ Examples:
 
 Some product or feature names are composed of common nouns like "Custom Authorization Server" or "Okta Authorization Server". To make the sentence read naturally, feel free to use articles even though they aren't normally used with proper nouns. Let spoken language be your guide here.
 
-When using the terms "Okta Identity Engine" or "Okta Classic Engine", don't use articles. For example, "Enhanced mail macros are supported in Okta Identity Engine." 
-When using the terms "Identity Engine" or "Classic Engine", use articles. For example, "Enhanced mail macros are supported in the Identity Engine." See [Terminology](#terminology).
+- When using the terms "Okta Identity Engine" or "Okta Classic Engine", don't use articles. For example, "Enhanced mail macros are supported in Okta Identity Engine." See [Terminology](#terminology).
+- When using the terms "Identity Engine" or "Classic Engine", use articles. For example, "Enhanced mail macros are supported in the Identity Engine." See [Terminology](#terminology).
 
 ### Dates
 
