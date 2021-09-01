@@ -51,6 +51,12 @@ When you're writing, be sure to use the correct terms!
 
 - **OpenID Connect**: Use the full name unless you are referring to the endpoint `/oidc`. If using the full name becomes awkward in a topic, you can introduce the abbreviation on first use in the topic (for example, "OpenID Connect (OIDC)"), then use "OIDC" from then on in the topic. Use the full name in headings and titles.
 
+- **Okta Identity Engine** and **Okta Classic Engine**: Use the full name for the first use of the term on a page (not including front matter). Don't use articles.
+  - For example, "Enhanced mail macros are supported in Okta Identity Engine."
+
+- **Identity Engine* and *Classic Engine*: After the first use of the full name, use the truncated name for all subsequent mentions on a page. Use articles.
+  - For example, "Enhanced mail macros are supported in the Identity Engine."
+
 - **Property**: Objects contain properties.
   - For example, "The User object has a `statusChanged` property."
 
