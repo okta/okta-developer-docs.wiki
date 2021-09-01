@@ -54,7 +54,7 @@ When you're writing, be sure to use the correct terms!
 - **Okta Identity Engine** and **Okta Classic Engine**: Use the full name for the first use of the term on a page (not including front matter). Don't use articles.
   - For example, "Enhanced mail macros are supported in Okta Identity Engine."
 
-- **Identity Engine* and *Classic Engine*: After the first use of the full name, use the truncated name for all subsequent mentions on a page. Use articles.
+- **Identity Engine** and **Classic Engine**: After the first use of the full name, use the truncated name for all subsequent mentions on a page. Use articles.
   - For example, "Enhanced mail macros are supported in the Identity Engine."
 
 - **Property**: Objects contain properties.
