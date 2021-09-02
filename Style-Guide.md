@@ -287,7 +287,7 @@ Any generic Okta URL should be prefaced with `$`. Okta URLs should use the follo
 
 Examples:
 - `https://${yourOktaDomain}/api/v1/domains/`
-- `https://${yourAppRedirectUri}'
+- `https://${yourAppRedirectUri}`
 - `${clientId}`
 - `${authorizationServerId}`
 
