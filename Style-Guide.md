@@ -209,7 +209,7 @@ Examples should be actual JSON requests to, and responses from, our server. **Ne
 
 Domain names used in examples must either be domains owned by Okta, TLDs, or domains set aside for this precise purpose. See [RFC 2606](https://tools.ietf.org/html/rfc2606#page-2).
 
-### Variables in Examples
+### Variables in examples
 
 Refer to variables using the appropriate parameter format, place in curly braces, and preface with `$`.
 
