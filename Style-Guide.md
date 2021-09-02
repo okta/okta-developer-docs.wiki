@@ -19,13 +19,14 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Underline](#underline)
   - [Monospace](#monospace)
   - [JSON examples](#json-examples)
+  - [Variables in examples](#variables-in-examples)
+  - [Okta URLs](#okta-urls)
   - [Markdown filename and folder format](#markdown-filename-and-folder-format)
   - [Tables](#tables)
   - [Images](#images)
   - [Define alt text for images and diagrams](#define-alt-text-for-images-and-diagrams)
   - [Linking](#linking)
   - [Product Doc Links](#product-doc-links)
-  - [Okta URLs](#okta-urls)
   - [URL redirects](#url-redirects)
   - [Reusable text snippets](#reusable-text-snippets)
   - [API CRUD tags](#api-crud-tags)
@@ -208,6 +209,24 @@ Examples should be actual JSON requests to, and responses from, our server. **Ne
 
 Domain names used in examples must either be domains owned by Okta, TLDs, or domains set aside for this precise purpose. See [RFC 2606](https://tools.ietf.org/html/rfc2606#page-2).
 
+### Variables in Examples
+
+Refer to variables using the appropriate parameter format, place in curly braces, and preface with `$`.
+
+Examples:
+- `${clientId}`
+- `${authorizationServerId}`
+
+### Okta URLs
+
+Okta URLs should be replaced with `{yourOktaDomain}` and prefaced with `$`:
+
+`https://${yourOktaDomain}/further/path/goes/here`
+
+Examples:
+- `https://${yourOktaDomain}/api/v1/domains/`
+- `https://${yourAppRedirectUri}`
+
 ### Markdown filename and folder format
 
 Folder names and filenames should be all lower case and words separated by hypens.
@@ -278,18 +297,6 @@ Classic Example: `[Customization variables for email and SMS templates](https://
 
 OIE Example: `[Manage Profile Enrollment policies
 ](https://help.okta.com/en/oie/okta_help_CSH.htm#ext-create-profile-enrollment)`
-
-### Okta URLs
-
-Any generic Okta URL should be prefaced with `$`. Okta URLs should use the following format:
-
-`https://${yourOktaDomain}/further/path/goes/here`
-
-Examples:
-- `https://${yourOktaDomain}/api/v1/domains/`
-- `https://${yourAppRedirectUri}`
-- `${clientId}`
-- `${authorizationServerId}`
 
 ### URL redirects
 
