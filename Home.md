@@ -42,12 +42,9 @@ The updated [wiki pages](https://github.com/okta/okta-developer-docs/wiki) outli
 * Headings [new]
 * Define alt text for images/diagrams
 
-### [Deploying a Doc Release](https://github.com/okta/okta-developer-docs/wiki/Deploying-a-Doc-Release)
-* Prereqs
-* Create an API RN entry
-* Merge all relevant pre-existing PRs
-* Update the Event Types Catalog
-* Deploy the Doc Release
+### [Deploying a Doc Release](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/1707806413/How+to+work+on+weekly+and+monthly+API+Release+Notes#Blurb-Templates)
+
+See the wiki page for a detailed look at how to deploy a doc release for weekly and monthly releases.
 
 ### [Creating a Guide](https://github.com/okta/okta-developer-docs/wiki/Creating-a-Guide)
 * Prereqs - install software , create a working branch
