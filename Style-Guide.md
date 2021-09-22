@@ -298,7 +298,7 @@ Classic Example: `[Customization variables for email and SMS templates](https://
 Identity Engine Example: `[Manage Profile Enrollment policies
 ](https://help.okta.com/okta_help.htm?type=oie&id=ext-create-profile-enrollment)`
 
-> **Note**: As of September 2021, the base URL has now changed for both classic and Identity Engine URLS. The alias documentation link will be updated soon. The links above are accurate, namely use `https://help.okta.com/okta_help.htm?id=` for a classic URL (no #) and `https://help.okta.com/okta_help.htm?type=oie&id=` for an Identity Engine URL. Always check to make sure your alias URL renders.
+> **Note**: As of September 2021, the base URL has now changed for both classic and Identity Engine alias URLs. The alias documentation link will be updated soon. The links above are accurate, namely use `https://help.okta.com/okta_help.htm?id=` for a classic base URL (no #) and `https://help.okta.com/okta_help.htm?type=oie&id=` for an Identity Engine URL. Always check to make sure your alias URL renders.
 
 ### URL redirects
 
