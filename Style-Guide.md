@@ -295,10 +295,10 @@ Links to Okta product docs should use aliases instead of exact URLs. See [Alias 
 
 Classic Example: `[Customization variables for email and SMS templates](https://help.okta.com/okta_help.htm?id=ext_ref_email_variables)` 
 
-OIE Example: `[Manage Profile Enrollment policies
+Identity Engine Example: `[Manage Profile Enrollment policies
 ](https://help.okta.com/okta_help.htm?type=oie&id=ext-create-profile-enrollment)`
 
-> **Note**: The base URL has now changed for both classic and Identity Engine URLS. The alias documentation link will be updated soon. The links above are accurate, namely `https://help.okta.com/okta_help.htm?id=` for classic and `https://help.okta.com/okta_help.htm?type=oie&id=` for Identity Engine. Always check to make sure your alias URL renders.
+> **Note**: As of September 2021, the base URL has now changed for both classic and Identity Engine URLS. The alias documentation link will be updated soon. The links above are accurate, namely use `https://help.okta.com/okta_help.htm?id=` for a classic URL (no #) and `https://help.okta.com/okta_help.htm?type=oie&id=` for an Identity Engine URL. Always check to make sure your alias URL renders.
 
 ### URL redirects
 
