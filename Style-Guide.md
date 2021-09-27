@@ -219,13 +219,15 @@ Examples:
 
 ### Okta URLs
 
-Okta URLs should be replaced with `{yourOktaDomain}` and prefaced with `$`:
+In request samples, replace Okta URLs with `{yourOktaDomain}` and preface them with `$`:
 
 `https://${yourOktaDomain}/further/path/goes/here`
 
 Examples:
 - `https://${yourOktaDomain}/api/v1/domains/`
 - `https://${yourAppRedirectUri}`
+
+> **Note**: Only Okta URLs in sample requests need to be prefaced with `$`. `$` implies a variable that a dev inputs and could be confusing when included in sample responses.
 
 ### Markdown filename and folder format
 
