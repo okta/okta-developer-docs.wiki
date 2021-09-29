@@ -217,7 +217,7 @@ Examples:
 - `${clientId}`
 - `${authorizationServerId}`
 
-> **Note**: Only variables in request examples need to be prefaced with `$`. The `$` symbol means that a dev must input a variable so it makes sense to include it in a request example. To include the symbol in a response example could be confusing.
+> **Note**: Request examples need variables with `$`, but response examples do not. The `$` symbol means that a dev must input a variable. To include the symbol in a response example could be confusing.
 
 ### Okta URLs
 
@@ -229,7 +229,7 @@ Examples:
 - `https://${yourOktaDomain}/api/v1/domains/`
 - `https://${yourAppRedirectUri}`
 
-> **Note**: Only Okta URLs in request examples need to be prefaced with `$`. The `$` symbol means that a dev must input an Okta URL so it makes sense to include it in a request example. To include the symbol in a response example could be confusing.
+> **Note**: Request examples need Okta URLs with `$`, but response examples do not. The `$` symbol means that a dev must input an Okta URL. To include the symbol in a response example could be confusing.
 
 ### Markdown filename and folder format
 
