@@ -345,7 +345,7 @@ The `/-/` portion of the URL is always there as a placeholder for language selec
 
 ### Reusable text snippets
 
-Some documents on the site contain references to reusable text snippets. These references are replaced with the matching content from files located in the `packages/@okta/vuepress-theme-default/global-components` directory. For example, the `<DomainAdminWarning />` tag in the [Get Started with the Okta REST APIs](https://developer.okta.com/code/rest/) source file is replaced with the content from the `DomainAdminWarning.vue` file.
+Some documents on the site contain references to reusable text snippets. These references are replaced with the matching content from files located in the `packages/@okta/vuepress-theme-prose/global-components` directory. For example, the `<ApiLifecycle access="ea" />` tag in the [Customize email templates](https://developer.okta.com/docs/guides/email-customization/customize-email-templates/) source file is replaced with the content from the `ApiLifecycle.vue` file, customized with the `access` prop passed into the component.
 
 > **Note**: Reach out to the developer documentation team if you want to create a new text snippet.
 
