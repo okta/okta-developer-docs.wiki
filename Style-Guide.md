@@ -293,6 +293,10 @@ Links to docs inside the developer.okta.com domain should specify the full relat
 
 `[link to okta doc](/docs/doctype/subfolder/)`
 
+Links to headers within the same doc should use anchor tags (see [Headings](#headings) for anchor format) :
+
+`[link to doc header](#the-heading-label)`
+
 ### Product Doc Links
 
 Links to Okta product docs should use aliases instead of exact URLs. See [Alias for H.O.C. documentation](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/233849798/Aliases+for+H.O.C.+documentation). 
