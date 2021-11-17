@@ -108,7 +108,7 @@ Examples:
   - **Services**: For example, "Identity Provider" and "Service Provider".
   - **Protocols and standards**: For example, "OAuth 2.0", "OpenID Connect"
   - **Languages, libraries, and frameworks**: For example, "Express", "Spring", "Node", and "Python".
-  - **Okta objects**: You should capitalize the names of Okta objects, such as "User" and "Application". This helps when you're talking about modelling. For example, "The Okta User resource is used to model your application's users".
+  - **Okta objects**: You should capitalize the names of Okta objects, such as "User" and "Application". This helps when you're talking about modeling. For example, "The Okta User resource is used to model your application's users". **Note:** This doesn't mean to capitalize all instances of the word, only when you are talking about an Okta object.
 - Don't capitalize:
   - **Common nouns**: The common instance of something. For example, "A computer server" versus "A copy of Windows Server 2003".
   - **Common technical terms**: For example, use "access token" and "refresh token". (The OAuth 2.0 spec doesn't capitalize these, so why should we?)
