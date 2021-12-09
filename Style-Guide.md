@@ -16,6 +16,7 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Headings](#headings)
   - [Bold](#Bold)
   - [Italics](#italics)
+  - [Lists](#lists)
   - [Underline](#underline)
   - [Monospace](#monospace)
   - [JSON examples](#json-examples)
@@ -187,6 +188,17 @@ Only use for UI elements, such as dialog box titles and UI element labels. For e
 ### Italics
 
 Do not use.
+
+### Lists
+
+When providing a list of properties/parameters or any type of list of items and a description, use a colon after the item, a space, and then capitalize the first letter of the first word in the description, whether it is a fragment or a complete sentence.
+
+For example:
+
+* **Name**: Enter a name for the Identity Provider configuration.
+* **Client Id**: Paste the app ID or client ID that you obtained when you configured the Identity Provider in the previous section.
+* **Client Secret**: Paste the secret that you obtained in the previous section.
+* **Scopes**: Leave the defaults. These scopes are included when Okta makes an OpenID Connect request to the Identity Provider.
 
 ### Underline
 
