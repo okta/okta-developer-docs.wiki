@@ -58,12 +58,16 @@ Guidename
 
 index.md file example:
 
+***
+
 `<StackSelector />`<br>
 <br>
 Blah blah block snippet here:<br>
 `<StackSnippet snippet="snippetName" />`<br>
 <br>
 Blah inline snippet is here `<StackSnippet snippet="snippetName2" inline />` blah blah blah<br>
+
+***
 
 #### StackSelector tags
 Use the `StackSelector` tag when you want the Stack Selector drop-down to appear. Use this tag at the top of the index.md page.
@@ -109,7 +113,7 @@ To add a selector item, go to the following file: /packages/@okta/vuepress-theme
 Edit the const COMMON_NAME_TO_FANCY_NAME array to contain your subfolder name ↔︎ display name mapping.<br>
 Edit the const COMMON_NAME_TO_ICON_NAME array to contain your subfolder name ↔︎ display icon mapping.<br>
 
-**Note**: Talk to a person from design, such as Alex Dahl, to get an icon created if there isn’t currently an icon that you need.
+> **Note**: Talk to a person from design, such as Alex Dahl, to get an icon created if there isn’t currently an icon that you need.
 
 ### Writing framework-specific content
 
