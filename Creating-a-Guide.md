@@ -70,6 +70,7 @@ The following are the current StackSelector tags:
 
 `<StackSelector />` - displays the stack selector with a drop-down.
 
+
 AVOID. `<StackSelector snippet="nameofmdfile" noSelector/>`: Displays block-level snippet text and no selector drop-down. Use `<StackSnippet snippet="nameofsnippet" />` instead (see the `StackSnippet` section below).
 
 The idea is to no longer use `StackSelector` with `noSelector` or `inline`, but rather use a `StackSnippet` tag so that it's clear what we're trying to accomplish, which is to display a snippet of text (either block-level or inline), not keep a stack selector drop-down from appearing.
