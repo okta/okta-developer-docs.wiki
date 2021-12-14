@@ -86,24 +86,24 @@ AVOID. `<StackSelector class="cleaner-selector"/>`: There is no CSS for this cla
 
 #### StackSelector tag values 
 
-`snippet` - string (not required)
-`noSelector` - boolean (default is false)
-`inline` - boolean (default is false)
+* `snippet` - string (not required)
+* `noSelector` - boolean (default is false)
+* `inline` - boolean (default is false)
 
 #### StackSnippet tags
 Use `StackSnippet` tags when you want to display a snippet of text (either block-level or inline). `StackSnippet` is `StackSelector` with `noSelector=true`. 
 
 The following are the current StackSnippet tags: 
 
-`<StackSnippet snippet="nameofmdfile" />` - displays block-level text with no block border.
-`<StackSnippet snippet="inlineSnippet" inline />` - displays inline text.
+* `<StackSnippet snippet="nameofmdfile" />` - displays block-level text with no block border.
+* `<StackSnippet snippet="inlineSnippet" inline />` - displays inline text.
 
 Examples of inline text and block-level text:
 
 #### StackSnippet tag values
 
-`snippet` - string (not required)
-`inline` - boolean (default is `false`)
+* `snippet` - string (not required)
+* `inline` - boolean (default is `false`)
 
 #### List of selectors or frameworks
 The list of selectors doesn’t necessarily have to be frameworks. They could be a list of other categories, such as [Website, CLI] or [Authorization Code, Authorization Code with PKCE, Client Credentials, and so on.].
