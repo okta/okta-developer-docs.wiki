@@ -59,6 +59,7 @@ Guidename
 index.md file example:
 
 `<StackSelector />`<br>
+<br>
 Blah blah block snippet here:<br>
 `<StackSnippet snippet="snippetName" />`<br>
 <br>
@@ -95,7 +96,6 @@ Use `StackSnippet` tags when you want to display a snippet of text (either block
 The following are the current StackSnippet tags: 
 
 `<StackSnippet snippet="nameofmdfile" />` - displays block-level text with no block border.
-
 `<StackSnippet snippet="inlineSnippet" inline />` - displays inline text.
 
 Examples of inline text and block-level text:
