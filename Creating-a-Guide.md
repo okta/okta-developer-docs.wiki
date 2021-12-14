@@ -37,15 +37,88 @@ Content for the StackSelector snippets are found in `docs/guides/NAME-OF-GUIDE/N
 7. Make sure the `index.md` file for the guide includes the title for the guide and the list of all section subdirectories (in order)
 8. Make sure the main guides `index.md` file lists your guide in the desired position in the order
 
-### Using the "Stack Selector"
+### Using the StackSelector or StackSnippet tags
 
-Many guide sections will have one or more areas of framework-specific content.  This can be code, instructions, or a mix of the two.  When a guide section has need of such content, simply use `<StackSelector snippet="SNIPPET-NAME"/>` in your section `index.md` content where you want some framework-specific content to appear.  Then create the relevant content in `NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files for every relevant framework.
+Many guide sections have one or more areas of framework-specific content. This can be code, instructions, or a mix of the two. When a guide section has a need for such content, there are several types of StackSelector or StackSnippet tags that you can use to display framework-specific text. 
+
+The Stack tag is simply added to the `index.md` content where you want some framework-specific content to appear. Then create the relevant content in `NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files for every relevant framework.
+
+File structure example:
+
+Guidename
+    |__main
+            >aspnet
+            |___snippetName.md
+            |___snippetName2.md
+            >go
+            |___snippetName.md
+            |___snippetName2.md
+            index.md
+        index.md
+
+index.md file example:
+
+<StackSelector />
+Blah blah block snippet here:
+<StackSnippet snippet="snippetName" />
+Blah inline snippet is here <StackSnippet snippet="snippetName2" inline />
+
+#### StackSelector tags
+Use the `StackSelector` tag when you want the Stack Selector drop-down to appear. Use this tag at the top of the index.md page.
+
+The following are the current StackSelector tags: 
+
+`<StackSelector />` - displays the stack selector with a drop-down.
+
+AVOID. `<StackSelector snippet="nameofmdfile" noSelector/>`: Displays block-level snippet text and no selector drop-down. Use `<StackSnippet snippet="nameofsnippet" />` instead (see the `StackSnippet` section below).
+
+The idea is to no longer use `StackSelector` with `noSelector` or `inline`, but rather use a `StackSnippet` tag so that it's clear what we're trying to accomplish, which is to display a snippet of text (either block-level or inline), not keep a stack selector drop-down from appearing.
+
+AVOID. `<StackSelector snippet="nameofmdfile" />`: Displays block-level snippet text and a selector drop-down.
+ 
+AVOID. `<StackSelector snippet="nameofmdfile" inline />`: Displays block-level snippet text with a selector drop-down.
+ 
+AVOID. `<StackSelector snippet="nameofmdfile" noSelector inline />`: Displays text inline with no stack selector drop-down. Use `<StackSnippet snippet="nameofmdfile" inline />` instead.
+
+AVOID. `<StackSelector class="cleaner-selector"/>`: There is no CSS for this class. Don't use it. It does the same as `<StackSelector />` mentioned above.
+
+#### StackSelector tag values 
+
+`snippet` - string (not required)
+`noSelector` - boolean (default is false)
+`inline` - boolean (default is false)
+
+#### StackSnippet tags
+Use `StackSnippet` tags when you want to display a snippet of text (either block-level or inline). `StackSnippet` is `StackSelector` with `noSelector=true`. 
+
+The following are the current StackSnippet tags: 
+
+`<StackSnippet snippet="nameofmdfile" />` - displays block-level text with no block border.
+
+`<StackSnippet snippet="inlineSnippet" inline />` - displays inline text.
+
+Examples of inline text and block-level text:
+
+#### StackSnippet tag values
+
+`snippet` - string (not required)
+`inline` - boolean (default is `false`)
+
+#### List of selectors or frameworks
+The list of selectors doesn’t necessarily have to be frameworks. They could be a list of other categories, such as [Website, CLI] or [Authorization Code, Authorization Code with PKCE, Client Credentials, and so on.].
+
+To add a selector item, go to the following file: /packages/@okta/vuepress-theme-prose/util/frameworks.js
+Edit the const COMMON_NAME_TO_FANCY_NAME array to contain your subfolder name ↔︎ display name mapping.
+Edit the const COMMON_NAME_TO_ICON_NAME array to contain your subfolder name ↔︎ display icon mapping.
+
+**Note**: Talk to a person from design, such as Alex Dahl, to get an icon created if there isn’t currently an icon that you need.
 
 ### Writing framework-specific content
 
 Each guide should have the same list of frameworks for all StackSelectors in all sections of that guide; however, each individual guide can have a distinct list of frameworks that does not have to be the same as other guides. For example, a mobile guide might have `ios`, `android`, and `reactnative` frameworks, while a front-end web guide might have `react`, `angular`, and `vue` options.
 
 The framework names in the directories should be entered using lower case and without special characters.  The list of frameworks supported with icons and human-readable names are:
+
 * android
 * ios
 * reactnative
