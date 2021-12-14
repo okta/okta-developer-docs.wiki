@@ -44,7 +44,7 @@ Many guide sections have one or more areas of framework-specific content. This c
 The Stack tag is simply added to the `index.md` content where you want some framework-specific content to appear. Then create the relevant content in `NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files for every relevant framework.
 
 File structure example:
-
+file:///Users/susanharper/Documents/Filestructure.png
 Guidename
     |__main
             >aspnet
