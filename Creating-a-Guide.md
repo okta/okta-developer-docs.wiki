@@ -56,9 +56,7 @@ Guidename
             index.md
         index.md
 
-index.md file example:
-
-***
+`index.md` file example:
 
 `<StackSelector />`<br>
 <br>
@@ -66,8 +64,6 @@ Blah blah block snippet here:<br>
 `<StackSnippet snippet="snippetName" />`<br>
 <br>
 Blah inline snippet is here `<StackSnippet snippet="snippetName2" inline />` blah blah blah<br>
-
-***
 
 #### StackSelector tags
 Use the `StackSelector` tag when you want the Stack Selector drop-down to appear. Use this tag at the top of the index.md page.
@@ -110,14 +106,14 @@ Examples of inline text and block-level text:
 The list of selectors doesn’t necessarily have to be frameworks. They could be a list of other categories, such as [Website, CLI] or [Authorization Code, Authorization Code with PKCE, Client Credentials, and so on.].
 
 To add a selector item, go to the following file: /packages/@okta/vuepress-theme-prose/util/frameworks.js<br>
-* Edit the const COMMON_NAME_TO_FANCY_NAME array to contain your subfolder name ↔︎ display name mapping.<br>
-* Edit the const COMMON_NAME_TO_ICON_NAME array to contain your subfolder name ↔︎ display icon mapping.<br>
+* Edit the `const COMMON_NAME_TO_FANCY_NAME` array to contain your subfolder name ↔︎ display name mapping.<br>
+* Edit the `const COMMON_NAME_TO_ICON_NAME` array to contain your subfolder name ↔︎ display icon mapping.<br>
 
 > **Note**: Talk to a person from design, such as Alex Dahl, to get an icon created if there isn’t currently an icon that you need.
 
 ### Writing framework-specific content
 
-Each guide should have the same list of frameworks for all StackSelectors in all sections of that guide; however, each individual guide can have a distinct list of frameworks that does not have to be the same as other guides. For example, a mobile guide might have `ios`, `android`, and `reactnative` frameworks, while a front-end web guide might have `react`, `angular`, and `vue` options.
+Each guide should have the same list of frameworks for all StackSelectors in all sections of that guide. However, each individual guide can have a distinct list of frameworks that does not have to be the same as other guides. For example, a mobile guide might have `ios`, `android`, and `reactnative` frameworks, while a front-end web guide might have `react`, `angular`, and `vue` options.
 
 The framework names in the directories should be entered using lower case and without special characters.  The list of frameworks supported with icons and human-readable names are:
 
