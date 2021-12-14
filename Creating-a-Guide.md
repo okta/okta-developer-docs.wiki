@@ -110,8 +110,8 @@ Examples of inline text and block-level text:
 The list of selectors doesn’t necessarily have to be frameworks. They could be a list of other categories, such as [Website, CLI] or [Authorization Code, Authorization Code with PKCE, Client Credentials, and so on.].
 
 To add a selector item, go to the following file: /packages/@okta/vuepress-theme-prose/util/frameworks.js<br>
-Edit the const COMMON_NAME_TO_FANCY_NAME array to contain your subfolder name ↔︎ display name mapping.<br>
-Edit the const COMMON_NAME_TO_ICON_NAME array to contain your subfolder name ↔︎ display icon mapping.<br>
+* Edit the const COMMON_NAME_TO_FANCY_NAME array to contain your subfolder name ↔︎ display name mapping.<br>
+* Edit the const COMMON_NAME_TO_ICON_NAME array to contain your subfolder name ↔︎ display icon mapping.<br>
 
 > **Note**: Talk to a person from design, such as Alex Dahl, to get an icon created if there isn’t currently an icon that you need.
 
