@@ -58,10 +58,10 @@ Guidename
 
 index.md file example:
 
-`<StackSelector />`
-Blah blah block snippet here:
-`<StackSnippet snippet="snippetName" />`
-Blah inline snippet is here `<StackSnippet snippet="snippetName2" inline />`
+`<StackSelector />`<br>
+Blah blah block snippet here:<br>
+`<StackSnippet snippet="snippetName" />`<br>
+Blah inline snippet is here `<StackSnippet snippet="snippetName2" inline />`<br>
 
 #### StackSelector tags
 Use the `StackSelector` tag when you want the Stack Selector drop-down to appear. Use this tag at the top of the index.md page.
