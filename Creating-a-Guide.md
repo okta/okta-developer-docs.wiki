@@ -72,17 +72,14 @@ The following are the current StackSelector tags:
 
 `<StackSelector />` - displays the stack selector with a drop-down.
 
-AVOID. `<StackSelector snippet="nameofmdfile" noSelector/>`: Displays block-level snippet text and no selector drop-down. Use `<StackSnippet snippet="nameofsnippet" />` instead (see the `StackSnippet` section below).
+* AVOID. `<StackSelector snippet="nameofmdfile" noSelector/>`: Displays block-level snippet text and no selector drop-down. Use `<StackSnippet snippet="nameofsnippet" />` instead (see the `StackSnippet` section below).
 
-The idea is to no longer use `StackSelector` with `noSelector` or `inline`, but rather use a `StackSnippet` tag so that it's clear what we're trying to accomplish, which is to display a snippet of text (either block-level or inline), not keep a stack selector drop-down from appearing.
+> The idea is to no longer use `StackSelector` with `noSelector` or `inline`, but rather use a `StackSnippet` tag so that it's clear what we're trying to accomplish, which is to display a snippet of text (either block-level or inline), not keep a stack selector drop-down from appearing.
 
-AVOID. `<StackSelector snippet="nameofmdfile" />`: Displays block-level snippet text and a selector drop-down.
- 
-AVOID. `<StackSelector snippet="nameofmdfile" inline />`: Displays block-level snippet text with a selector drop-down.
- 
-AVOID. `<StackSelector snippet="nameofmdfile" noSelector inline />`: Displays text inline with no stack selector drop-down. Use `<StackSnippet snippet="nameofmdfile" inline />` instead.
-
-AVOID. `<StackSelector class="cleaner-selector"/>`: There is no CSS for this class. Don't use it. It does the same as `<StackSelector />` mentioned above.
+* AVOID. `<StackSelector snippet="nameofmdfile" />`: Displays block-level snippet text and a selector drop-down.
+* AVOID. `<StackSelector snippet="nameofmdfile" inline />`: Displays block-level snippet text with a selector drop-down.
+* AVOID. `<StackSelector snippet="nameofmdfile" noSelector inline />`: Displays text inline with no stack selector drop-down. Use `<StackSnippet snippet="nameofmdfile" inline />` instead.
+* AVOID. `<StackSelector class="cleaner-selector"/>`: There is no CSS for this class. Don't use it. It does the same as `<StackSelector />` mentioned above.
 
 #### StackSelector tag values 
 
@@ -108,9 +105,9 @@ Examples of inline text and block-level text:
 #### List of selectors or frameworks
 The list of selectors doesn’t necessarily have to be frameworks. They could be a list of other categories, such as [Website, CLI] or [Authorization Code, Authorization Code with PKCE, Client Credentials, and so on.].
 
-To add a selector item, go to the following file: /packages/@okta/vuepress-theme-prose/util/frameworks.js
-Edit the const COMMON_NAME_TO_FANCY_NAME array to contain your subfolder name ↔︎ display name mapping.
-Edit the const COMMON_NAME_TO_ICON_NAME array to contain your subfolder name ↔︎ display icon mapping.
+To add a selector item, go to the following file: /packages/@okta/vuepress-theme-prose/util/frameworks.js<br>
+Edit the const COMMON_NAME_TO_FANCY_NAME array to contain your subfolder name ↔︎ display name mapping.<br>
+Edit the const COMMON_NAME_TO_ICON_NAME array to contain your subfolder name ↔︎ display icon mapping.<br>
 
 **Note**: Talk to a person from design, such as Alex Dahl, to get an icon created if there isn’t currently an icon that you need.
 
