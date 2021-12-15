@@ -128,29 +128,5 @@ The framework names in the directories should be entered using lower case and wi
 * aspnet
 * aspnetcore
 
-### Linking between sections and guides
-
-**Always** have a trailing slash at the end of your guides link.  (Example: `/guides/NAME-OF-GUIDE/-/NAME-OF-SECTION/`)
-
-Links and Guides have some complications because of the "magic" nature of the selected framework.  For links within or between guides, follow these examples:
-
-- Linking to a different section of the same guide: 
-  - Use `<GuideLink>` and always go "up" one directory
-  - `<GuideLink link="../NAME-OF-SECTION">Text to show</GuideLink>`
-  - This will maintain the selected framework
-- Linking to a different guide: 
-  - Normal markdown links work
-  - `[Text to Show](/guides/NAME-OF-GUIDE/)`
-  - This will select the first framework and first section and update the url to match.
-- Linking to a specific section of a different guide:
-  - Normal markdown links work
-  - use `-` in place of a framework if you aren't linking to a specific framework
-  - `[Text to Show](/guides/NAME-OF-GUIDE/-/NAME-OF-SECTION/)`
-  - This will select the first framework and update the url to match
-- Linking to another section as part of the guide navigation
-  - `<NextSectionLink/>` - Provides a "button" link to the next section
-  - `<NextSectionLink>Some Example Text</NextSectionLink>` - Provides the "button" with different text
-  - `<NextSectionLink name="next-steps"/>` - Provides the "button" to link to the named section of the guide (doesn't have to be the "next" section)
-
 ## Theme and Plugin Contribution
-The theme and plugins are in separate packages from content. All of the theme files live in `/packages/@okta/vuepress-theme-default` – see that package's readme for more info.
+The theme and plugins are in separate packages from content. All of the theme files live in `/packages/@okta/vuepress-theme-default`. See that package's readme for more info.
