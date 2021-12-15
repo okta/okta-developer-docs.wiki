@@ -19,15 +19,16 @@ Every guide is based in a subdirectory under `packages/@okta/vuepress-site/docs/
 
 The `docs/guides/index.md` file contains the overall meta-data for all the guides in the [front matter](https://github.com/vuejs/vuepress/blob/master/packages/docs/docs/guide/frontmatter.md). This file contains the ordered list of guides offered and the ordered list of "featured" guides for the main Guides page. (TODO: Move content from GuidesOverview to this index.md file) If a guide is not listed in this file, it IS on the site but is NOT linked to.
 
-Each guide directory will have a number of section subdirectories.  These are used in the urls for each section of the guide, so follow best practices for URLs in naming these directories.  Each guide directory has an `index.md` file that holds meta-data for the guide, notably the ordered list of section directories. Any section directory not listed can be accessed on the site but will not be linked to.  Each section directory has an `index.md` file that holds the Markdown content for that section. For example: `docs/guides/name-of-guide/name-of-section/index.md` 
+Each guide directory will have a number of section subdirectories.  These are used in the urls for each section of the guide, so follow best practices for URLs in naming these directories.  Each guide directory has an `index.md` file that holds meta-data for the guide, notably the ordered list of section directories. Any section directory not listed can be accessed on the site but will not be linked to.  Each section directory has an `index.md` file that holds the Markdown content for that section. For example: `docs/guides/name-of-guide/name-of-section/index.md`
 
 If a guide section has framework-specific content, you can use `<StackSelector snippet="SNIPPET-NAME"/>` where `SNIPPET-NAME` is a section-specific indicator of your choice.  This does NOT appear in a url, but please follow common filename conventions.
 
-Content for the StackSelector snippets are found in `docs/guides/NAME-OF-GUIDE/NAME-OF-SECTION/NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files. 
+Content for the StackSelector snippets are found in `docs/guides/NAME-OF-GUIDE/NAME-OF-SECTION/NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files.
 
 ## Constructing a new guide
 
 ### Steps
+
 1. Create the guide directory
 2. Create the guide index.md
 3. Create a subdirectory for every section
@@ -39,7 +40,7 @@ Content for the StackSelector snippets are found in `docs/guides/NAME-OF-GUIDE/N
 
 ### Using the StackSelector or StackSnippet tags
 
-Many guide sections have one or more areas of framework-specific content. This can be code, instructions, or a mix of the two. When a guide section has a need for such content, there are several types of StackSelector or StackSnippet tags that you can use to display framework-specific text. 
+Many guide sections have one or more areas of framework-specific content. This can be code, instructions, or a mix of the two. When a guide section has a need for such content, there are several types of StackSelector or StackSnippet tags that you can use to display framework-specific text.
 
 The Stack tag is simply added to the `index.md` content where you want some framework-specific content to appear. Then create the relevant content in `NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files for every relevant framework.
 
@@ -59,11 +60,15 @@ Blah inline snippet is here `<StackSnippet snippet="snippetName2" inline />` bla
 ***
 
 #### StackSelector tags
+
 Use the `StackSelector` tag when you want the Stack Selector drop-down to appear. Use this tag at the top of the index.md page.
 
-The following are the current StackSelector tags: 
+The following are the current StackSelector tags:
 
 `<StackSelector />` - displays the stack selector with a drop-down.
+
+[[images/selector.png]]
+[[images/selectordrop.png]]
 
 * AVOID. `<StackSelector snippet="nameofmdfile" noSelector/>`: Displays block-level snippet text and no selector drop-down. Use `<StackSnippet snippet="nameofsnippet" />` instead (see the `StackSnippet` section below).
 
@@ -74,31 +79,25 @@ The following are the current StackSelector tags:
 * AVOID. `<StackSelector snippet="nameofmdfile" noSelector inline />`: Displays text inline with no stack selector drop-down. Use `<StackSnippet snippet="nameofmdfile" inline />` instead.
 * AVOID. `<StackSelector class="cleaner-selector"/>`: There is no CSS for this class. Don't use it. It does the same as `<StackSelector />` mentioned above.
 
-#### StackSelector tag values 
-
-* `snippet` - string (not required)
-* `noSelector` - boolean (default is false)
-* `inline` - boolean (default is false)
-
 #### StackSnippet tags
-Use `StackSnippet` tags when you want to display a snippet of text (either block-level or inline). `StackSnippet` is `StackSelector` with `noSelector=true`. 
 
-The following are the current StackSnippet tags: 
+Use `StackSnippet` tags when you want to display a snippet of text (either block-level or inline). `StackSnippet` is `StackSelector` with `noSelector=true`.
+
+The following are the current StackSnippet tags:
 
 * `<StackSnippet snippet="nameofmdfile" />` - displays block-level text with no block border.
 * `<StackSnippet snippet="inlineSnippet" inline />` - displays inline text.
 
 Examples of inline text and block-level text:
 
-#### StackSnippet tag values
-
-* `snippet` - string (not required)
-* `inline` - boolean (default is `false`)
+[[images/Stacksnippetex.png]]
 
 #### List of selectors or frameworks
+
 The list of selectors doesn’t necessarily have to be frameworks. They could be a list of other categories, such as [Website, CLI] or [Authorization Code, Authorization Code with PKCE, Client Credentials, and so on.].
 
 To add a selector item, go to the following file: /packages/@okta/vuepress-theme-prose/util/frameworks.js<br>
+
 * Edit the `const COMMON_NAME_TO_FANCY_NAME` array to contain your subfolder name ↔︎ display name mapping.<br>
 * Edit the `const COMMON_NAME_TO_ICON_NAME` array to contain your subfolder name ↔︎ display icon mapping.<br>
 
