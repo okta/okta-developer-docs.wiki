@@ -49,7 +49,7 @@ File structure example:
 [[images/Filestructure.png]]
 
 ***
-Example Stack sections in the `index.md` file beneath the guides folders that contains the shared content:
+Example Stack sections in the `index.md` file that is within the `main` folder with the language folders. This file contains the shared content for the guide:
 
 `<StackSelector />`<br>
 <br>
