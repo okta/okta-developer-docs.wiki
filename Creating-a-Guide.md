@@ -45,17 +45,7 @@ The Stack tag is simply added to the `index.md` content where you want some fram
 
 File structure example:
 
-Guidename
-    |__main
-            >aspnet
-            |___snippetName.md
-            |___snippetName2.md
-            >go
-            |___snippetName.md
-            |___snippetName2.md
-            index.md
-        index.md
-
+[[images/filestructure.png]]
 
 ***
 `index.md` file example:
