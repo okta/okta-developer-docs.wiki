@@ -480,4 +480,4 @@ A few options are provided to allow for customization:
 | sort        | Allows you to sort based on the defined property                                              |
 | showExcerpt | This property defaults to `true` and will display the frontmatter excerpt                     |
 
-! [test image](/images/grammar-crackers.jpeg)
+![test image](/images/grammar-crackers.jpeg)
