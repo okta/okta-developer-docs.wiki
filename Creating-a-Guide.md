@@ -49,7 +49,7 @@ File structure example:
 [[images/Filestructure.png]]
 
 ***
-`index.md` file example:
+Example Stack sections in the `index.md` file beneath the guides folders that contains the shared content:
 
 `<StackSelector />`<br>
 <br>
