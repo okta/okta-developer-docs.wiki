@@ -46,7 +46,7 @@ The Stack tag is simply added to the `index.md` content where you want some fram
 
 File structure example:
 
-[[images/filestructure.png]]
+[[images/Filestructure.png]]
 
 ***
 `index.md` file example:
