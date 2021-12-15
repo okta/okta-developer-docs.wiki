@@ -479,3 +479,5 @@ A few options are provided to allow for customization:
 | linkPrefix  | [ADVANCED] This property allows you to include links based on the path, instead of a category |
 | sort        | Allows you to sort based on the defined property                                              |
 | showExcerpt | This property defaults to `true` and will display the frontmatter excerpt                     |
+
+![test image](/img/grammar-crackers.jpeg)
