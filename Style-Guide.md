@@ -259,6 +259,8 @@ Use periods in table text only if the cells contain complete sentences or if the
 
 ### Images
 
+Minimize the use of images. If you do use images, refer to them as images rather than screenshots. 
+
 Include images in your page using this:
 
 `![Your Alt Text](/img/filename.png "Image title")`
