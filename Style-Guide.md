@@ -245,7 +245,7 @@ Examples:
 
 ### Markdown filename and folder format
 
-Folder names and filenames should be all lower case and words separated by hypens.
+Folder names and filenames should be all lower case and words separated by hyphens.
 
 ### Tables
 
