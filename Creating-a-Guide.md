@@ -42,7 +42,7 @@ Content for the StackSelector snippets are found in `docs/guides/NAME-OF-GUIDE/N
 
 Many guide sections have one or more areas of framework-specific content. This can be code, instructions, or a mix of the two. When a guide section has a need for such content, there are several types of StackSelector or StackSnippet tags that you can use to display framework-specific text.
 
-The Stack tag is simply added to the `index.md` content where you want some framework-specific content to appear. Then create the relevant content in `NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files for every relevant framework.
+The StackSnippet tag is simply added to the `index.md` content where you want some framework-specific content to appear. Then create the relevant content in `NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files for every relevant framework.
 
 File structure example:
 
