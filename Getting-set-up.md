@@ -28,6 +28,8 @@ yarn install
 
 This installs everything you need to build the documentation on your machine.
 
+> **Note**: If you get errors installing the dependencies, then check your Node version. Node version greater than 14.x is not supported. Downgrade your Node version to at most v14.18.1.
+
 ### Previewing the site
 
 With the above steps completed, you can start a preview server by running this command inside the cloned directory:
