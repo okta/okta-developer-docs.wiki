@@ -421,7 +421,7 @@ Also, when referencing an endpoint in any content, always be sure to provide a l
 
 **Good OAuth Example:** When an OAuth service client called the `/authorize` endpoint, the returned error description was inaccurate.
 
-**Good Release Notes Example:** During user import, some POST requests to the /users [endpoint](/docs/reference/api/users/#create-user) incorrectly triggered Inline Hooks, resulting in higher latency. (OKTA-335769)
+**Good Release Notes Example:** During user import, some POST requests to the `/users` [endpoint](/docs/reference/api/users/#create-user) incorrectly triggered Inline Hooks, resulting in higher latency. (OKTA-335769)
 
 When referencing operations performed on an endpoint, mention the operation and link to that specific operation for the endpoint in the API Reference content. 
 
