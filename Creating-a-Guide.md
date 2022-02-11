@@ -61,7 +61,7 @@ Blah inline snippet is here `<StackSnippet snippet="snippetName2" inline />` bla
 
 #### StackSelector tags
 
-You should no longer use the `StackSelector` tag in your page content — this was previously used to select where to display the drop-down platform choice menu, but the site now uses this tag internally to automatically display the drop-down at the top of stack selector pages. Use StackSnippet instead to display your platform-specific snippets.
+You should no longer use the `StackSelector` tag in your page content — this was previously used to select where to display the drop-down platform choice menu, but the site now uses this tag internally to automatically display the drop-down at the top of stack selector pages. Use `StackSnippet` instead to display your platform-specific snippets.
 
 #### StackSnippet tags
 
@@ -78,9 +78,9 @@ Examples of inline text and block-level text:
 
 #### List of items to select
 
-The list of items inside the drop-down doesn’t necessarily have to be platforms or frameworks, although we recommend using stack snippets for this purpose, for consistency. There are a few exceptions to be found on the site, for example on [Implement authorization by grant type ](https://developer.okta.com/docs/guides/implement-grant-type/authcode/main/) you'll see Authorization Code, Authorization Code with PKCE, Client Credentials, and so on.
+The list of items inside the drop-down doesn’t necessarily have to be platforms or frameworks, although we recommend using stack snippets for this purpose, for consistency. There are a few exceptions to be found on the site, for example on [Implement authorization by grant type ](https://developer.okta.com/docs/guides/implement-grant-type/authcode/main/) you'll see "Authorization Code", "Authorization Code with PKCE", "Client Credentials", and so on.
 
-To add a selector item, go to the following file: /packages/@okta/vuepress-theme-prose/util/frameworks.js<br>
+To add a selector item, go to the following file: `/packages/@okta/vuepress-theme-prose/util/frameworks.js`<br>
 
 * Edit the `const COMMON_NAME_TO_FANCY_NAME` array to contain your subfolder name ↔︎ display name mapping.<br>
 * Edit the `const COMMON_NAME_TO_ICON_NAME` array to contain your subfolder name ↔︎ display icon mapping.<br>
@@ -91,7 +91,7 @@ To add a selector item, go to the following file: /packages/@okta/vuepress-theme
 
 There are occasions where you'll want to hide the stack selector drop-down. For example, our [external identity provider pages](https://developer.okta.com/docs/guides/identity-providers/) are created using stack snippets, but we wanted to show the options in the left-hand tree nav and not have them in a stack selector.
 
-To hide the drop-down, include the following property definition in the front-matter of the main index.md file that the StackSnippet tags are included in:
+To hide the drop-down, include the following property definition in the front-matter of the main `index.md` file that the `StackSnippet` tags are included in:
 
 ```
 showStackSelector: False
@@ -99,7 +99,7 @@ showStackSelector: False
 
 ### Writing framework-specific content
 
-Each guide should have the same list of frameworks for all StackSelectors in all sections of that guide. However, each individual guide can have a distinct list of frameworks that does not have to be the same as other guides. For example, a mobile guide might have `ios`, `android`, and `reactnative` frameworks, while a front-end web guide might have `react`, `angular`, and `vue` options.
+Each individual guide can have a distinct list of frameworks that does not have to be the same as other guides. For example, a mobile guide might have `ios`, `android`, and `reactnative` frameworks, while a front-end web guide might have `react`, `angular`, and `vue` options.
 
 The framework names in the directories should be entered using lower case and without special characters.  The list of frameworks supported with icons and human-readable names are:
 
