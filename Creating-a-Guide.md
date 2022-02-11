@@ -38,11 +38,13 @@ Content for the StackSelector snippets are found in `docs/guides/NAME-OF-GUIDE/N
 7. Make sure the `index.md` file for the guide includes the title for the guide and the list of all section subdirectories (in order)
 8. Make sure the main guides `index.md` file lists your guide in the desired position in the order
 
-### Using the StackSelector or StackSnippet tags
+### Using the StackSnippet tags
 
-Many guide sections have one or more areas of framework-specific content. This can be code, instructions, or a mix of the two. When a guide section has a need for such content, there are several types of StackSelector or StackSnippet tags that you can use to display framework-specific text.
+Many guide sections have one or more areas of framework-specific content. This can be code, instructions, or a mix of the two. When a guide section has a need for such content, there are several types of StackSnippet tags that you can use to display framework-specific text. When rendered, a drop-down menu appears at the top of the page to allow you to choose between the platform-specific instructions you want to show.
 
-The StackSnippet tag is simply added to the `index.md` content where you want some framework-specific content to appear. Then create the relevant content in `NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files for every relevant framework.
+![Screenshot 2022-02-11 at 18 52 04](https://user-images.githubusercontent.com/87396614/153652423-237e3268-63eb-42db-92f3-94e9d713807c.png)
+
+The StackSnippet tag is added to the `index.md` content where you want some framework-specific content to appear. Then create the relevant content in `NAME-OF-FRAMEWORK/SNIPPET-NAME.md` files for every relevant framework.
 
 File structure example:
 
@@ -51,8 +53,6 @@ File structure example:
 ***
 Example stack sections in the `index.md` file that is within the `main` folder that also contains the language folders. This index file contains the shared content for the guide.
 
-`<StackSelector />`<br>
-<br>
 Blah blah block snippet here:<br>
 `<StackSnippet snippet="snippetName" />`<br>
 <br>
@@ -61,27 +61,11 @@ Blah inline snippet is here `<StackSnippet snippet="snippetName2" inline />` bla
 
 #### StackSelector tags
 
-Use the `StackSelector` tag when you want the Stack Selector drop-down to appear. Use this tag at the top of the index.md page.
-
-The following are the current StackSelector tags:
-
-`<StackSelector />` - displays the stack selector with a drop-down.
-
-[[images/selector.png]]
-[[images/selectordrop.png]]
-
-* AVOID. `<StackSelector snippet="nameofmdfile" noSelector/>`: Displays block-level snippet text and no selector drop-down. Use `<StackSnippet snippet="nameofsnippet" />` instead (see the `StackSnippet` section below).
-
-> The idea is to no longer use `StackSelector` with `noSelector` or `inline`, but rather use a `StackSnippet` tag so that it's clear what we're trying to accomplish, which is to display a snippet of text (either block-level or inline), not keep a stack selector drop-down from appearing.
-
-* AVOID. `<StackSelector snippet="nameofmdfile" />`: Displays block-level snippet text and a selector drop-down.
-* AVOID. `<StackSelector snippet="nameofmdfile" inline />`: Displays block-level snippet text with a selector drop-down.
-* AVOID. `<StackSelector snippet="nameofmdfile" noSelector inline />`: Displays text inline with no stack selector drop-down. Use `<StackSnippet snippet="nameofmdfile" inline />` instead.
-* AVOID. `<StackSelector class="cleaner-selector"/>`: There is no CSS for this class. Don't use it. It does the same as `<StackSelector />` mentioned above.
+You should no longer use the `StackSelector` tag in your page content — this was previously used to select where to display the drop-down platform choice menu, but the site now uses this tag internally to automatically display the drop-down at the top of stack selector pages. Use StackSnippet instead to display your platform-specific snippets.
 
 #### StackSnippet tags
 
-Use `StackSnippet` tags when you want to display a snippet of text (either block-level or inline). `StackSnippet` is `StackSelector` with `noSelector=true`.
+Use `StackSnippet` tags when you want to display a snippet of text (either block-level or inline). 
 
 The following are the current StackSnippet tags:
 
@@ -92,16 +76,26 @@ Examples of inline text and block-level text:
 
 [[images/Stacksnippetex.png]]
 
-#### List of selectors or frameworks
+#### List of items to select
 
-The list of selectors doesn’t necessarily have to be frameworks. They could be a list of other categories, such as [Website, CLI] or [Authorization Code, Authorization Code with PKCE, Client Credentials, and so on.].
+The list of items inside the drop-down doesn’t necessarily have to be platforms or frameworks, although we recommend using stack snippets for this purpose, for consistency. There are a few exceptions to be found on the site, for example on [Implement authorization by grant type ](https://developer.okta.com/docs/guides/implement-grant-type/authcode/main/) you'll see Authorization Code, Authorization Code with PKCE, Client Credentials, and so on.
 
 To add a selector item, go to the following file: /packages/@okta/vuepress-theme-prose/util/frameworks.js<br>
 
 * Edit the `const COMMON_NAME_TO_FANCY_NAME` array to contain your subfolder name ↔︎ display name mapping.<br>
 * Edit the `const COMMON_NAME_TO_ICON_NAME` array to contain your subfolder name ↔︎ display icon mapping.<br>
 
-> **Note**: Talk to a person from design, such as Alex Dahl, to get an icon created if there isn’t currently an icon that you need.
+> **Note**: Talk to a person from design, such as Alex Cohen, to get an icon created if there isn’t currently an icon that you need.
+
+#### Hiding the stack selector
+
+There are occasions where you'll want to hide the stack selector drop-down. For example, our [external identity provider pages](https://developer.okta.com/docs/guides/identity-providers/) are created using stack snippets, but we wanted to show the options in the left-hand tree nav and not have them in a stack selector.
+
+To hide the drop-down, include the following property definition in the front-matter of the main index.md file that the StackSnippet tags are included in:
+
+```
+showStackSelector: False
+```
 
 ### Writing framework-specific content
 
