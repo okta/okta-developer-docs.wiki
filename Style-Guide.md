@@ -204,15 +204,19 @@ For example:
 
 Create definition lists using the following syntax in markdown:
 
+```
 First term
 : First definition
 Second term
 : Second definition
+```
 
 Note that while not suitable for creating multiple terms with a single definition (or vice versa), or embedding a complex series of items in a single definition, you can put multiple lines inside a single definition using HTML:
 
+```
 First term
 : <p>First definition para</p><p>Second definition para</p>
+```
 
 You are advised to keep it as simple as possible.
 
