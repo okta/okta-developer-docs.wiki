@@ -80,8 +80,6 @@ When you're writing, be sure to use the correct terms!
 
   **Caveat:** There are UI elements that use something other than what is defined here. We must use what is in the UI to not confuse the reader.
 
-- **Sign-In Widget**: Use "Sign-In Widget" as the official name. Don't use "SIW". You can use "Widget" as short form of "Sign-In Widget".
-
 - **Social login**: Use "social login" instead of "social authentication".
 
 - **Style sheets**: Don't use "stylesheets"; it's definitely two words. This is why the abbreviation is "CSS", and not "CS".
