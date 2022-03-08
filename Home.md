@@ -9,7 +9,7 @@ The updated [wiki pages](https://github.com/okta/okta-developer-docs/wiki) outli
 * What about building the site before committing? (after writing)
 
 ### [Committing changes](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site)
-* Prereqs - installed all the required software
+* Prereqs - install all the required software
 * Release-related content
   * Create a release branch
   * Create a working branch off of the release branch
