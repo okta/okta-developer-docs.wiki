@@ -41,7 +41,7 @@ yarn dev
 This starts a preview server on your machine, and watches all files for changes. Wait until the server is running and then open http://localhost:8080/ to view the site. Look for the line:
 
 ```sh
-> VuePress dev server listening at http://localhost:8080/
+success [19:05:24] Build 7c47ac finished in 1368 ms! ( http://localhost:8080/ )
 ```
 
  > Note: if the root page is blank, stop the server and run `yarn install` before running `yarn dev`.  You should only have to re-run `yarn install` when you've pulled in changes to the underlying server configuration.
