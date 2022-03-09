@@ -84,6 +84,23 @@ When you're writing, be sure to use the correct terms!
 
 - **Style sheets**: Don't use "stylesheets"; it's definitely two words. This is why the abbreviation is "CSS", and not "CS".
 
+- **Redirect and embedded deployment models**: When talking about the two broad categories of authentication deployment models that Okta makes available, we should use the following language as a guide.  See [redirect-vs-embedded](/docs/concepts/redirect-vs-embedded/) for more information on these concepts.
+  - When talking about the authentication methods as concepts in general, DO USE:
+    - Redirect authentication
+    - Embedded authentication
+  - When talking specifically about the deployment models used to achieve those authentication methods, DO USE:
+    - Redirect model / Redirect deployment model
+    - Embedded model / Embedded deployment model
+  - In cases where you think the reader may not have any previous knowledge of authentication, you could write the following longer form to make the purpose a bit clearer:
+    - Redirect authentication deployment model
+    - Embedded authentication deployment model
+  - DON'T USE:
+    - Okta-hosted authentication model
+    - Okta-hosted deployment model
+    - Redirect authentication model
+    - Embedded authentication model
+  - Only use "Okta-hosted" when talking about the widget, for example "Okta-hosted Sign-In Widget", or "redirect to the Okta-hosted Sign-In Widget".
+
 ### Acronyms and abbreviations
 
 If you need to define an acronym or abbreviation, spell it out on first use, then put the acronym or abbreviation in brackets after it. For example, "Amazon Web Services (AWS)" or "JSON Web Token (JWT)".
