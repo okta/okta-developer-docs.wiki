@@ -394,7 +394,7 @@ and so on....
 
 The `/-/` portion of the URL is always there as a placeholder for language selection (stack selectors), even if the guide doesn't have stack selectors.
 
-> **Note**: You can't use Help Okta Doc aliases in the `conductor.yml` file. The build fails when there is a `?` and `=` characters in the URL.
+> **Note**: You can't use Help Okta Doc aliases in the `conductor.yml` file. The build fails when a URL contains the `?` and `=` characters.
 
 **Troubleshooting**<br>
 * Ensure there is one non-blank line at the end of the `conductor.yml` file, otherwise an error is thrown during tests.
