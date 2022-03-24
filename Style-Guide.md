@@ -395,8 +395,8 @@ and so on....
 The `/-/` portion of the URL is always there as a placeholder for language selection (stack selectors), even if the guide doesn't have stack selectors.
 
 > **Note**: You can't use the regular convention for Help Okta Doc aliases in the `conductor.yml` file. The build fails when a URL contains the `?` and `=` characters. Instead, use the following convention until we can address this issue in our redirect process:
-> OIE: https://help.okta.com/oie/en-us/okta_help_CSH.htm#<alias-identifier>
-> Classic: https://help.okta.com/en-us/okta_help_CSH.htm#<alias-identifier>
+> * OIE: https://help.okta.com/oie/en-us/okta_help_CSH.htm#<alias-identifier>
+> * Classic: https://help.okta.com/en-us/okta_help_CSH.htm#<alias-identifier>
 
 **Troubleshooting**<br>
 * Ensure there is one non-blank line at the end of the `conductor.yml` file, otherwise an error is thrown during tests.
