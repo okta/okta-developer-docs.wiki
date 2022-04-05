@@ -18,6 +18,31 @@ To fix this, you will rebase the release branch against `master`, and then rebas
 8. `git rebase origin/release-20xx.x.x`
 9. `git push --force-with-lease`
 
+## Problem: You merged your PR, but it isn't showing live
+
+Sometimes Bacon doesn't pick up a commit (SHA), and you need to create a manual commit to help it along:
+
+1. In your PR, locate the final commit that merged your PR to the `master` branch. There are a number of ways to obtain that commit ID. The following is just one way:
+
+  * On the **Conversation** tab of your PR, near the bottom there is a line that states something such as:<br>
+  "Your-git-hub-user-name-okta" merged commit `1k303dd` into `master` 45 minutes ago. This is the commit that resulted in the PR's merge.
+
+  * Click the commit ID link.
+
+  * On the page that appears, near the top, the full commit ID appears. Copy this number. This is the `SHA` that you need to complete the manual commit in Bacon. 
+
+2. In Bacon, click the **Self Service** dropdown, and then click **Insert Missing Commit***.
+
+3. In the dialog that appears, fill in the following: 
+
+  * SHA - The commit ID, for example: `4a403dc2b5b51869544b013c40ae0a84bd53a388`
+  * Repo - `okta-developer-docs`
+  * Branch - The location that the commit belongs, which is `master`
+  * Org - `okta`
+
+4. Click **Insert**.
+
+
 ## Windows platform issues
 
 If you are on a Microsoft Windows platform, you might experience the following issues.
