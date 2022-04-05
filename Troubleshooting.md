@@ -24,7 +24,7 @@ Sometimes Bacon doesn't pick up a commit (SHA), and you need to create a manual 
 
 1. In your PR, locate the final commit that merged your PR to the `master` branch. There are a number of ways to obtain that commit ID. The following is just one way:
 
-    - On the **Conversation** tab of your PR, near the bottom there is a line that states something such as:<br>
+    - On the **Conversation** tab of your PR, near the bottom there is a line that states something like:<br>
     "Your-git-hub-user-name-okta" merged commit `1k303dd` into `master` 45 minutes ago. This is the commit that resulted in the PR's merge.
     - Click the commit ID link.
     - On the page that appears, near the top, the full commit ID appears. Copy this number. This is the `SHA` that you need to complete the manual commit in Bacon. 
