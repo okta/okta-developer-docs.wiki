@@ -27,7 +27,7 @@ Sometimes Bacon doesn't pick up a commit (SHA), and you need to create a manual 
     - On the **Conversation** tab of your PR, near the bottom there is a line that states something like:<br>
     "Your-git-hub-user-name-okta" merged commit `1k303dd` into `master` 45 minutes ago. This is the commit that resulted in the PR's merge.
     - Click the commit ID link.
-    - On the page that appears, near the top, the full commit ID appears. Copy this number. This is the `SHA` that you need to complete the manual commit in Bacon. 
+    - On the page that appears, near the top, the full commit ID appears. Copy this number. This is the value to include for `SHA` when you complete the manual commit in Bacon. 
 
 2. In Bacon, click the **Self Service** dropdown, and then click **Insert Missing Commit**.
 
