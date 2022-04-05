@@ -29,7 +29,7 @@ Sometimes Bacon doesn't pick up a commit (SHA), and you need to create a manual 
     - Click the commit ID link.
     - On the page that appears, near the top, the full commit ID appears. Copy this number. This is the `SHA` that you need to complete the manual commit in Bacon. 
 
-2. In Bacon, click the **Self Service** dropdown, and then click **Insert Missing Commit***.
+2. In Bacon, click the **Self Service** dropdown, and then click **Insert Missing Commit**.
 
 3. In the dialog that appears, fill in the following: 
 
