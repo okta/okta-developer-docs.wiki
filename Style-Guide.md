@@ -80,7 +80,7 @@ When you're writing, be sure to use the correct terms!
 
   **Caveat:** There are UI elements that use something other than what is defined here. We must use what is in the UI to not confuse the reader.
 
-- **Sign-In Widget**: On first reference it's "the Okta Sign-In Widget". Second references: "the Sign-In Widget" or "the widget". 
+- **Sign-In Widget**: First reference: "the Okta Sign-In Widget" Second reference: "the Sign-In Widget" or "the widget". 
 
 - **Social login**: Use "social login" instead of "social authentication".
 
