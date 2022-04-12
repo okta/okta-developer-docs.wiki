@@ -49,6 +49,8 @@ When you're writing, be sure to use the correct terms!
   - **Incorrect**: "Get all Factor Profiles."
   - **Correct**: "List all Factor Profiles."
 
+- **Okta Expression Language**: Use the full name. Don't use articles with it. For example, "This document details the features and syntax of Okta Expression Language used in the Identity Engine."
+
 - **OAuth 2.0**: Use the full name and number, as opposed to "OAuth" (Unless you are referring to the endpoint `/oauth`).
 
 - **OpenID Connect**: Use the full name unless you are referring to the endpoint `/oidc`. If using the full name becomes awkward in a topic, you can introduce the abbreviation on first use in the topic (for example, "OpenID Connect (OIDC)"), then use "OIDC" from then on in the topic. Use the full name in headings and titles.
@@ -139,6 +141,7 @@ Some product or feature names are composed of common nouns like "Custom Authoriz
 
 - When using the terms "Okta Identity Engine" or "Okta Classic Engine", don't use articles. For example, "Enhanced mail macros are supported in Okta Identity Engine." See [Terminology](#terminology).
 - When using the terms "Identity Engine" or "Classic Engine", use articles. For example, "Enhanced mail macros are supported in the Identity Engine." See [Terminology](#terminology).
+- When using the term "Okta Expression Language", don't use articles. For example, "This document details the features and syntax of Okta Expression Language used in the Identity Engine." See [Terminology](#terminology).
 
 ### Dates
 
