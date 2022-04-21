@@ -501,8 +501,6 @@ curl -L -X POST "https://{yourOktaDomain}/idp/idx"
 ```
 You can generate this type of output in Postman by navigating to **Code > Generate Code Snippet > cURL**.
 
-**Comments in code examples**: If the comments are a complete sentence, use a period.
-
 ### Left side navigation
 
 If you want to add something to the navigation bar, edit the following file:
