@@ -499,9 +499,9 @@ curl -L -X POST "https://{yourOktaDomain}/idp/idx"
     "identifier" : "{{username}}"
 }"
 ```
-**Comments in code examples**: If the comments are a complete sentence, use a period.
-
 You can generate this type of output in Postman by navigating to **Code > Generate Code Snippet > cURL**.
+
+**Comments in code examples**: If the comments are a complete sentence, use a period.
 
 ### Left side navigation
 
