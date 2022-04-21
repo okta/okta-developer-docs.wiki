@@ -154,6 +154,7 @@ Use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/wel
 - **Apostrophes**: Don't use apostrophes to form plurals of proper nouns, acronyms, and numerals. For example, the plural of "FAQ" is "FAQs", not "FAQ's". Don't pluralize single letters, symbols, or mathematical signs by adding an apostrophe and an "s".
   - **Incorrect**: "Salesforce replaces unrecognizable characters with @'s."
   - **Correct**: "Salesforce replaces unrecognizable characters with the at (@) sign."
+- **Comments in code examples**: If the comments are a complete sentence, use a period.
 
 ## General formatting and VuePress authoring
 
@@ -498,6 +499,7 @@ curl -L -X POST "https://{yourOktaDomain}/idp/idx"
     "identifier" : "{{username}}"
 }"
 ```
+**Comments in code examples**: If the comments are a complete sentence, use a period.
 
 You can generate this type of output in Postman by navigating to **Code > Generate Code Snippet > cURL**.
 
