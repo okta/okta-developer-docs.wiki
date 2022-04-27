@@ -223,7 +223,7 @@ For example:
 * **Client Secret**: Paste the secret that you obtained in the previous section.
 * **Scopes**: Leave the defaults. These scopes are included when Okta makes an OpenID Connect request to the Identity Provider.
 
-#### Indent text blocks in lists
+#### List indents
 
 If have a text, code, or note block that belongs under an ordered or unordered list item, add 3 spaces to indent the block.
 This Markdown convention aligns the block under the list item. For example:
