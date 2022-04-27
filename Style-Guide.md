@@ -225,7 +225,8 @@ For example:
 
 #### Indent text blocks in lists
 
-If have a text, code, or note block that belongs under an ordered or unordered list item, add 3 spaces to indent the block to align under the bullet item. For example:
+If have a text, code, or note block that belongs under an ordered or unordered list item, add 3 spaces to indent the block.
+This Markdown convention aligns the block under the list item. For example:
 
 ```
 1. A numbered item
@@ -233,10 +234,9 @@ If have a text, code, or note block that belongs under an ordered or unordered l
    The block appears indented and aligned under the numbered item.
    
    > **Note:** This note is indented and aligned under the numbered item. Add 3 spaces to indent code blocks as well as image tags.
-
 ```
 
-Result:
+**Result:**
 
 1. A numbered item
 
@@ -244,7 +244,11 @@ Result:
    
    > **Note:** This note is indented and aligned under the numbered item. Add 3 spaces to indent code blocks as well as image tags.
 
-> **Note:** 2 tabs or 4 spaces work as well for bullet indents, but use 3 spaces for consistency.
+   ```
+   extra code block example
+   ```
+
+> **Note:** 2 tabs or 4 spaces work as well for list indents, but use 3 spaces for consistency.
 
 #### Definition lists
 
