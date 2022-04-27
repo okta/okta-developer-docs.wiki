@@ -223,6 +223,29 @@ For example:
 * **Client Secret**: Paste the secret that you obtained in the previous section.
 * **Scopes**: Leave the defaults. These scopes are included when Okta makes an OpenID Connect request to the Identity Provider.
 
+#### Indent text blocks in lists
+
+If have a text, code, or note block that belongs under an ordered or unordered list item, add 3 spaces to indent the block to align under the bullet item. For example:
+
+```
+1. A numbered item
+
+   The block appears indented and aligned under the numbered item.
+   
+   > **Note:** This note is indented and aligned under the numbered item. Add 3 spaces to indent code blocks as well as image tags.
+
+```
+
+Result:
+
+1. A numbered item
+
+   The block appears indented and aligned under the numbered item.
+   
+   > **Note:** This note is indented and aligned under the numbered item. Add 3 spaces to indent code blocks as well as image tags.
+
+> **Note:** 2 tabs or 4 spaces work as well for bullet indents, but use 3 spaces for consistency.
+
 #### Definition lists
 
 Create definition lists using the following syntax in markdown:
