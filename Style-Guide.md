@@ -58,8 +58,8 @@ When you're writing, be sure to use the correct terms!
 - **Okta Identity Engine** and **Okta Classic Engine**: Use the full name for the first use of the term on a page (not including front matter). Don't use articles.
   - For example, "Enhanced mail macros are supported in Okta Identity Engine."
 
-- **Identity Engine** and **Classic Engine**: After the first use of the full name, use the truncated name for all subsequent mentions on a page. Use articles.
-  - For example, "Enhanced mail macros are supported in the Identity Engine."
+- **Identity Engine** and **Classic Engine**: After the first use of the full name, use the truncated name for all subsequent mentions on a page. Don't use articles.
+  - For example, "Enhanced mail macros are supported in Identity Engine."
 
 - **Property**: Objects contain properties.
   - For example, "The User object has a `statusChanged` property."
@@ -140,7 +140,7 @@ Examples:
 Some product or feature names are composed of common nouns like "Custom Authorization Server" or "Okta Authorization Server". To make the sentence read naturally, feel free to use articles even though they aren't normally used with proper nouns. Let spoken language be your guide here.
 
 - When using the terms "Okta Identity Engine" or "Okta Classic Engine", don't use articles. For example, "Enhanced mail macros are supported in Okta Identity Engine." See [Terminology](#terminology).
-- When using the terms "Identity Engine" or "Classic Engine", use articles. For example, "Enhanced mail macros are supported in the Identity Engine." See [Terminology](#terminology).
+- When using the terms "Identity Engine" or "Classic Engine", don't use articles. For example, "Enhanced mail macros are supported in Identity Engine." See [Terminology](#terminology).
 - When using the term "Okta Expression Language", don't use articles. For example, "This document details the features and syntax of Okta Expression Language used in the Identity Engine." See [Terminology](#terminology).
 
 ### Dates
