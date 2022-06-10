@@ -107,3 +107,7 @@ yarn link
 cd ../../../
 yarn link "@okta/vuepress-theme-prose"
 ```
+
+## Problem: Sign-In Widget variable (-=OKTA_REPLACE_WITH_WIDGET_VERRSION=-) not pulling in correct version
+
+Major version updates to the SIW need to be updated in the developer.okta.com site's `config.js` file (packages/@okta/vuepress-site/.vuepress/config.js). Update the `signInWidgetMajorVersion` constant. See this sample PR: https://github.com/okta/okta-developer-docs/pull/2996/files
