@@ -331,43 +331,7 @@ Use periods in table text only if the cells contain complete sentences or if the
 
 ### Images
 
-Minimize the use of images. If you do use images, refer to them as images rather than screenshots. 
-
-Include images in your page using this:
-
-`![Your Alt Text](/img/filename.png "Image title")`
-
-The image files (we prefer `.png`) should be added to the `packages/@okta/vuepress-site/.vuepress/public/img` directory. Subdirectories are supported.
-
-> **Note:** Avoid adding an image title if it doesn't add value or repeats part of the alt text. See the next section for more information on writing alt text for images.
-
-### Define alt text for images and diagrams
-
-Alt text is the written copy that appears in place of an image on a web page if the image fails to load on a user’s screen. This text helps screen-reading tools describe images to visually impaired readers and allows search engines to better crawl and rank a web site. Every image must have the img alt tag, per accessibility standards.
-
-Some best practices for writing alt text:
-
-- Describe the image and be specific - use both the image’s subject and context.
-- Keep text to less than 125 characters.
-- Don’t start with “picture of” or “image of”.
-- Be clear that it's a diagram.
-- Be clear about what it's showing.
-- Don't repeat other text that already describes details of the change or UI.
-
-Avoid describing items using words that indicate:
-
-- Size or relative sizes
-- Shapes
-- Colors
-- Location
-- Orientation
-- Texture
-
-To specify alt text for an image in a markdown file, place the alt text between quotes after the path. For example:
-
-`![Displays the sequence of steps in the Inline Hook flow.](/img/hook-call-steps.png "Hook Call Steps Diagram")`
-
-> **Note:** Avoid adding an image title if it doesn't add value or repeats part of the alt text.
+See [DevDoc Image Guidelines and Process](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2673517759/DevDoc+Image+Guidelines+and+Process). This content includes information on [alt image text](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2673517759/DevDoc+Image+Guidelines+and+Process#Define-alt-text-for-images-and-diagrams).
 
 ### Linking
 
