@@ -331,7 +331,7 @@ Use periods in table text only if the cells contain complete sentences or if the
 
 ### Images
 
-See [DevDoc Image Guidelines and Process](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2673517759/DevDoc+Image+Guidelines+and+Process). This content includes information on [alt image text](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2673517759/DevDoc+Image+Guidelines+and+Process#Define-alt-text-for-images-and-diagrams).
+See [DevDoc Image Guidelines and Process](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2673517759/DevDoc+Image+Guidelines+and+Process). This content includes information on alt image text.
 
 ### Linking
 
