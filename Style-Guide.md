@@ -66,7 +66,7 @@ When you're writing, be sure to use the correct terms!
 
 - **Object**: The objects our REST API returns. When you `GET` an Okta User, you are requesting an Object.
 
-- **Okta Support**: For links to Okta support, use `contact [Okta Support](https://support.okta.com/help/s/)`. Capitalize "Okta Support" and do not use the Okta support email. For example: `To enable these features, contact [Okta Support](https://support.okta.com/help/s/).`
+- **Okta Support**: To provide a CTA for those looking for support, use `contact your Okta account team or ask us on our [forum](https://devforum.okta.com/)`. Do not use the Okta support email.
 
 - **Sign in**: Use "sign in" and "sign-in".
 
