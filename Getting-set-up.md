@@ -28,7 +28,8 @@ yarn install
 
 This installs everything you need to build the documentation on your machine.
 
-> **Note**: If you get errors installing the dependencies, then check your Node version. Node version greater than 14.x is not supported. Downgrade your Node version to at most v14.18.1.
+> **Note**: If you get errors installing the dependencies, then check your Node version. A Node version greater than 14.x is not supported. Downgrade your Node version to 14.x. if required. Be sure to check the error message and the version dependency based on your version of Yarn. There are several Yarn/Node pairings that work, some of which include: Yarn 1.22.19 and node 14.18.1; Yarn 1.22.18 and node 14.18.1; and Yarn 1.22.17 and node 14.13.1.
+
 
 ### Previewing the site
 
