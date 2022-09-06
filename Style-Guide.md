@@ -502,7 +502,9 @@ The left side navigation (or tree nav) provides structured links to all the diff
 packages/@okta/vuepress-theme-prose/const/navbar.const.js
 ```
 
-Inside this file you'll find a separate exported object containing the tree nav data for each major docs section (Guides, Concepts, References, etc.). For example:
+Inside this file you'll find a separate exported object containing the tree nav data for each major docs section (Guides, Concepts, References, etc.).
+
+For example:
 
 ```
 export const concepts = [
@@ -514,32 +516,38 @@ export const concepts = [
 
 Add a new object to represent each linked article at an appropriate place in the hierarchy. This object should contain the title of the article, and a reference to the document to link to, for example:
 
+```
 {
   title: "Okta email",
   guideName: "authenticators-okta-email",
 },
+```
 
 The title is always contained inside a `title` property. Note that at the moment the title is always set equal to the `title` property contained in the linked article's `index.md` frontmatter — you currently can't override it by setting the tree nav `title` to something different. We are hoping to fix this in the future; for now, the best practice is to set it to a sensible shortened version of the article title, as appropriate.
 
 The reference to the document to link to can be set in one of two ways:
 
-   * Inside a `guideName` property, as shown above. This is the recommended way to set it for articles inside the `guides` tree nav data because you only have to specify the article's directory name, and the system sets up some useful features automatically when this is done. However, bear in mind that:
+   * Inside a `guideName` property, as shown above. This is the recommended way to set it for articles inside the `guides` tree nav data because you only have to specify the article's directory name, and the system sets up some useful features automatically when this is done. 
+     
+     However, bear in mind that:
       * To use `guideName` successfully, you also have to include the article's name inside the `guides` property of the `packages/@okta/vuepress-site/docs/guides/index.md` frontmatter.
       * As implied above, you can only use `guideName` for guides.
    * Inside a `path` property, as shown in the example below. When using `path` you have to specify the entire path to the article folder relative to the `vuepress-site` directory, for example `/code/react/` or `/docs/reference/api/authn/`.
 
-   ``` 
-   {
-      title: "Policies",
-      path: "/docs/concepts/policies/",
-   },
-   ```
+     ``` 
+     {
+        title: "Policies",
+        path: "/docs/concepts/policies/",
+     },
+     ```
 
-> '''Note''': You can only link to standard articles contained inside the dev.okta source code from the tree nav — you can't link to external URLs or non-standard/one-off pages.
+> **Note**: You can only link to standard articles contained inside the dev.okta source code from the tree nav — you can't link to external URLs or non-standard/one-off pages.
 
 #### Create a sub-landing page
 
-If you want to group a set of articles underneath a sub-landing page, you can do so by adding them into an array inside a `subLinks` property, inside the sub-landing page object. For example:
+If you want to group a set of articles underneath a sub-landing page, you can do so by adding them into an array inside a `subLinks` property, inside the sub-landing page object.
+
+For example:
 
 ```
 {
@@ -559,7 +567,7 @@ If you want to group a set of articles underneath a sub-landing page, you can do
 },
 ```
 
-> '''Note''': This structure works recursively — any article placed underneath a sub-landing page can itself be turned into a sub-landing page. However, best practice dictates that you should ideally use no more than three levels of nesting below each major docs section, to mitigate complexity.
+> **Note**: This structure works recursively — any article placed underneath a sub-landing page can itself be turned into a sub-landing page. However, best practice dictates that you should ideally use no more than three levels of nesting below each major docs section, to mitigate complexity.
 
 When rendered, a sub-landing page link is displayed with a small chevron next to it. Clicking the chevron opens the sub-directory to show the articles grouped underneath it. Clicking the link displays the sub-landing page link as well as opening the sub-directory.
 
@@ -600,7 +608,9 @@ When "Sign users in" is clicked in the tree nav, the page defined in the source 
 
 #### Specify a custom abstract for an article
 
-When an article link and abstract are shown on an auto-generated sub-landing page, the default abstract shown is the first regular paragraph contained in that article's `index.md` source. If you want to instead show a custom description, you include the custom text inside a "slot description", at the top of the `index.md` source. For example:
+When an article link and abstract are shown on an auto-generated sub-landing page, the default abstract shown is the first regular paragraph contained in that article's `index.md` source. If you want to instead show a custom description, you include the custom text inside a "slot description", at the top of the `index.md` source.
+
+For example:
 
 ```
 ::: slot description
