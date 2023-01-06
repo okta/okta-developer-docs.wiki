@@ -381,6 +381,8 @@ Ensure that all legacy links point to the latest version of the page in question
 - `old/path/1 -> new/path/3`
 - `old/path/2 -> new/path/3`
 
+> **Note**: You don't need a redirect from a specific page anchor (i.e. you don't need a `from:` line with an anchor `#` to a section heading). For example: `from: /docs/guides/submit-app/openidconnect/main/#prepare-a-customer-facing-configuration-guide`. Redirects don't work with `from:` lines that have anchors.
+
 **Guide Redirects**<br>
 After you create a guide, if that guide is then renamed, in addition to the redirects for the guide's new name, you must add redirects for the guide path that includes `/-/`:
 
