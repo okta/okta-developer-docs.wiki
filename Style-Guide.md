@@ -31,12 +31,9 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Endpoint URLs](#endpoint-urls)
   - [cURL snippets](#curl-snippets)
 
-
 - VuePress authoring
   - [API CRUD and lifecycle tags](#api-crud-and-lifecycle-tags)  
   - [Category links](#category-links)
-  - [Global components](#global-components)
-  - [Left side navigation](#left-side-navigation)
   - [Reusable text snippets](#reusable-text-snippets)
   - [URL redirects](#url-redirects)
   
@@ -438,134 +435,14 @@ A few options are provided to allow for customization:
 | sort        | This property allows you to sort based on the defined property                                |
 | showExcerpt | This property defaults to `true` and displays the front matter excerpt.                       |
 
-### Global components
+### Reusable text snippets
 
 Some documents on the site contain references to reusable text snippets. These references are replaced with the matching content from files located in the `packages/@okta/vuepress-theme-prose/global-components` directory. For example, the `<ApiLifecycle access="ea" />` tag in the [Customize email templates](https://developer.okta.com/docs/guides/email-customization/customize-email-templates/) source file is replaced with the content from the `ApiLifecycle.vue` file, customized with the `access` prop passed into the component.
 
 > **Note**: Reach out to the developer documentation team if you want to create a new text snippet.
 
-### Left side navigation
+### URL redirects
 
-The left side navigation (or tree nav) provides structured links to all the different articles available on the site. If you want to modify the tree nav, edit the following file:
-
-```
-packages/@okta/vuepress-theme-prose/const/navbar.const.js
-```
-
-Inside this file there is a separate exported object that contains the tree nav data for each major docs section (Guides, Concepts, References, etc.).
-
-For example:
-
-```
-export const concepts = [
-  …
-];
-```
-
-#### Create a link to an article
-
-Add a new object to represent each linked article at an appropriate place in the hierarchy. This object should contain the title of the article, and a reference to the document to link to, for example:
-
-```
-{
-  title: "Okta email",
-  guideName: "authenticators-okta-email",
-},
-```
-
-The title is always contained inside a `title` property. Note that at the moment the title is always set equal to the `title` property contained in the linked article's `index.md` frontmatter — you currently can't override it by setting the tree nav `title` to something different. We are hoping to fix this in the future; for now, the best practice is to set it to a sensible shortened version of the article title, as appropriate.
-
-The reference to the document to link to can be set in one of two ways:
-
-   * Inside a `guideName` property, as shown above. This is the recommended way to set it for articles inside the `guides` tree nav data because you only have to specify the article's directory name, and the system sets up some useful features automatically when this is done. 
-     
-     However, bear in mind that:
-      * To use `guideName` successfully, you also have to include the article's name inside the `guides` property of the `packages/@okta/vuepress-site/docs/guides/index.md` frontmatter.
-      * As implied above, you can only use `guideName` for guides.
-   * Inside a `path` property, as shown in the example below. When using `path` you have to specify the entire path to the article folder relative to the `vuepress-site` directory, for example `/code/react/` or `/docs/reference/api/authn/`.
-
-     ``` 
-     {
-        title: "Policies",
-        path: "/docs/concepts/policies/",
-     },
-     ```
-
-> **Note**: You can only link to standard articles contained inside the dev.okta source code from the tree nav — you can't link to external URLs or non-standard/one-off pages.
-
-#### Create a sub-landing page
-
-If you want to group a set of articles underneath a sub-landing page, you can do so by adding them into an array inside a `subLinks` property, inside the sub-landing page object.
-
-For example:
-
-```
-{
-  title: "Understanding IAM",
-  path: "/docs/concepts/iam-overview/",
-  subLinks: [
-    {
-      title: "Identity management factors",
-      path: "/docs/concepts/iam-overview-identity-management-factors/"
-    },
-    {
-      title: "Authentication factors",
-      path: "/docs/concepts/iam-overview-authentication-factors/"
-    },
-      …
-  ]
-},
-```
-
-> **Note**: This structure works recursively — any article placed underneath a sub-landing page can itself be turned into a sub-landing page. However, best practice dictates that you should ideally use no more than three levels of nesting below each major docs section, to mitigate complexity.
-
-When rendered, a sub-landing page link is displayed with a small chevron next to it. Clicking the chevron opens the sub-directory to show the articles grouped underneath it. Clicking the link displays the sub-landing page link as well as opening the sub-directory.
-
-#### Specify what page is displayed when a sub-landing page link is followed
-
-When you click on a major docs section in the horizontal navigation (e.g. Guides), the landing page you see is defined in the `index.md` file inside the root of that section of the source code, for example `packages/@okta/vuepress-site/docs/guides/index.md` for the `Guides` landing page.
-
-For sub-landing pages, it works a bit differently. Unless otherwise specified, following a sub-landing page link will display an auto-generated list of links to the pages underneath it, plus a description of each one. For example, the `Redirect authentication` sub-landing page source looks like this:
-
-```
-{
-  title: "Redirect authentication",
-  subLinks: [
-    {
-      title: "Sign users in to your single-page application",
-      guideName: "sign-into-spa-redirect",
-    },
-    …
-  ],
-},
-```
-
-The rendered page looks like this:
-
-If you want to show a custom landing page instead of the default auto-generated page, you need to reference it inside a `guideName` or `path` property, just like you do for regular links. For example, the `Sign users in` sub-landing page source looks like this:
-
-```
-{
-  title: "Sign users in",
-  guideName: "sign-in-overview/main",
-  subLinks: [
-    …
-  ],
-},
-```
-
-When "Sign users in" is clicked in the tree nav, the page defined in the source at `guides/sign-in-overview/main` is displayed.
-
-#### Specify a custom abstract for an article
-
-When an article link and abstract are shown on an auto-generated sub-landing page, the default abstract shown is the first regular paragraph contained in that article's `index.md` source. If you want to instead show a custom description, you include the custom text inside a "slot description", at the top of the `index.md` source.
-
-For example:
-
-```
-::: slot description
-Add embedded authentication to your SPA app with Okta Auth JS.
-:::
-```
+See [Edit URL redirects](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2711570021/Edit+URL+redirects)
 
 [[images/grammar-crackers.jpeg]]
