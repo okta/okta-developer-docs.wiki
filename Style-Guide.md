@@ -3,18 +3,17 @@ This style guide should be used for all documentation on the [developer.okta.com
 ## Contents
 
 - Text and wording
-  - [Terminology](#terminology)
   - [Acronyms and abbreviations](#acronyms-and-abbreviations)
+  - [API endpoint intros](#api-endpoint-intros)
+  - [Article use (a, an, & the)](#article-use-a-an--the)
   - [Capitalization](#capitalization)
-  - [Usage of articles (a, an, & the)](#usage-of-articles-a-an--the)
   - [Dates](#dates)
   - [Punctuation](#punctuation)
-
+  - [Terminology](#terminology)
 - General formatting
-  - [API endpoint intros](#api-endpoint-intros)
+  - [Bold](#Bold)
   - [Front matter](#front-matter)
   - [Headings](#headings)
-  - [Bold](#Bold)
   - [Italics](#italics)
   - [Lists](#lists)
   - [Underline](#underline)
@@ -40,6 +39,66 @@ This style guide should be used for all documentation on the [developer.okta.com
 > **Note**: For any topic not covered here, we use the [Okta InfoDev Style Guide](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/722929640/InfoDev+Style+Guide) and the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/). If you don't find it in either this guide or in Microsoft's, refer to the Chicago Manual of Style.
 
 ## Text and wording
+
+### Acronyms and abbreviations
+
+If you need to define an acronym or abbreviation, spell it out on first use, then put the acronym or abbreviation in brackets after it. For example, "Amazon Web Services (AWS)" or "JSON Web Token (JWT)".
+
+However, a lot of acronyms don't need to be defined like "JSON", "HTTP", and "SAML". You can use common industry acronyms (such as "SSO", "SWA"), as long as they are defined in the [Okta glossary](https://help.okta.com/en/prod/okta_help_CSH.htm#ext_glossary).
+
+If you need to add a term to the glossary, create an SRB Jira for glossary additions. See [Glossary guidelines](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/898763967/Glossary+guidelines) and clone the [SRB Jira template](https://oktainc.atlassian.net/browse/OKTA-385476).
+
+You should capitalize solo file types. For example, "GIF" and "JPEG". However, you shouldn't capitalize file extensions when you're giving the full name of the file. For example, use `example.js` not `example.JS`.
+
+Examples:
+
+- Output is logged to the console as well as to a JSON log file.
+- You can upload any JPEG, BMP, or PNG file.
+- Download the `package.json` file.
+
+### API endpoint intros
+When there is only one line for an endpoint introduction, it should be a sentence fragment without a period. When there is more information, give the first fragment a period and follow it with the additional sentences.
+
+**Examples:**<br>
+Adds a new application to your Okta organization<br>
+Adds a SWA application. This application is only available to the org that creates it.<br>
+
+### Article use (a, an, & the)
+
+Some product or feature names are composed of common nouns like "Okta Expression Language" or "Okta Authorization Server". To make the sentence read naturally, feel free to use articles even though they aren't normally used with proper nouns. Let spoken language be your guide here.
+
+- When using the terms "Okta Identity Engine" or "Okta Classic Engine", don't use articles. For example, "Enhanced mail macros are supported in Okta Identity Engine." See [Terminology](#terminology).
+- When using the terms "Identity Engine" or "Classic Engine", don't use articles. For example, "Enhanced mail macros are supported in Identity Engine." See [Terminology](#terminology).
+- When using the term "Okta Expression Language", don't use articles. For example, "This document details the features and syntax of Okta Expression Language used in Identity Engine." See [Terminology](#terminology).
+
+### Capitalization
+
+- Don't use capitalization randomly. Use lowercase unless there is a specific reason for capitalizing.
+- Use sentence case for headings. For example, use "This is a heading" and not "This Is A Heading".
+- Do capitalize:
+  - **Proper nouns**: For example, "Microsoft" and "San Francisco".
+  - **Services**: For example, "Identity Provider" and "Service Provider".
+  - **Protocols and standards**: For example, "OAuth 2.0", "OpenID Connect"
+  - **Languages, libraries, and frameworks**: For example, "Express", "Spring", "Node", and "Python".
+  - **Okta objects**: You should capitalize the names of Okta objects, such as "User" and "Application". This helps when you're talking about modeling. For example, "The Okta User resource is used to model your application's users". **Note:** This doesn't mean to capitalize all instances of the word, only when you are talking about an Okta object, whether that is in a guide, a concept, or an API reference page.
+- Don't capitalize:
+  - **Common nouns**: The common instance of something. For example, "A computer server" versus "A copy of Windows Server 2003".
+  - **Common technical terms**: For example, use "access token" and "refresh token". (The OAuth 2.0 spec doesn't capitalize these, so why should we?)
+
+See [Product name terminology](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2414805644/Product+name+terminology) and row two of the [Best practices for common issues](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/722929640/InfoDev+Style+Guide#3.-Best-practices-for-common-issues).
+
+### Dates
+
+Use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/) if you have to mention a date. Write dates using the "Month Day, Year" format. For example, "May 3, 2017".
+
+### Punctuation
+
+- **Spaces**: Use one space after periods, not two.
+- **Numerals**: To form the plural of a numeral, add "s" but no apostrophe. For example, "Type three 2s".
+- **Apostrophes**: Don't use apostrophes to form plurals of proper nouns, acronyms, and numerals. For example, the plural of "FAQ" is "FAQs", not "FAQ's". Don't pluralize single letters, symbols, or mathematical signs by adding an apostrophe and an "s".
+  - **Incorrect**: "Salesforce replaces unrecognizable characters with @'s."
+  - **Correct**: "Salesforce replaces unrecognizable characters with the at (@) sign."
+- **Comments in code examples**: If the comments are a complete sentence, use a period.
 
 ### Terminology
 
@@ -95,67 +154,7 @@ When you're writing, be sure to use the correct terms!
 
 - **Style sheets**: Don't use "stylesheets". It's definitely two words. This is why the abbreviation is "CSS", and not "CS".
 
-### Acronyms and abbreviations
-
-If you need to define an acronym or abbreviation, spell it out on first use, then put the acronym or abbreviation in brackets after it. For example, "Amazon Web Services (AWS)" or "JSON Web Token (JWT)".
-
-However, a lot of acronyms don't need to be defined like "JSON", "HTTP", and "SAML". You can use common industry acronyms (such as "SSO", "SWA"), as long as they are defined in the [Okta glossary](https://help.okta.com/en/prod/okta_help_CSH.htm#ext_glossary).
-
-If you need to add a term to the glossary, create an SRB Jira for glossary additions. See [Glossary guidelines](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/898763967/Glossary+guidelines) and clone the [SRB Jira template](https://oktainc.atlassian.net/browse/OKTA-385476).
-
-You should capitalize solo file types. For example, "GIF" and "JPEG". However, you shouldn't capitalize file extensions when you're giving the full name of the file. For example, use `example.js` not `example.JS`.
-
-Examples:
-
-- Output is logged to the console as well as to a JSON log file.
-- You can upload any JPEG, BMP, or PNG file.
-- Download the `package.json` file.
-
-### Capitalization
-
-- Don't use capitalization randomly. Use lowercase unless there is a specific reason for capitalizing.
-- Use sentence case for headings. For example, use "This is a heading" and not "This Is A Heading".
-- Do capitalize:
-  - **Proper nouns**: For example, "Microsoft" and "San Francisco".
-  - **Services**: For example, "Identity Provider" and "Service Provider".
-  - **Protocols and standards**: For example, "OAuth 2.0", "OpenID Connect"
-  - **Languages, libraries, and frameworks**: For example, "Express", "Spring", "Node", and "Python".
-  - **Okta objects**: You should capitalize the names of Okta objects, such as "User" and "Application". This helps when you're talking about modeling. For example, "The Okta User resource is used to model your application's users". **Note:** This doesn't mean to capitalize all instances of the word, only when you are talking about an Okta object, whether that is in a guide, a concept, or an API reference page.
-- Don't capitalize:
-  - **Common nouns**: The common instance of something. For example, "A computer server" versus "A copy of Windows Server 2003".
-  - **Common technical terms**: For example, use "access token" and "refresh token". (The OAuth 2.0 spec doesn't capitalize these, so why should we?)
-
-See [Product name terminology](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2414805644/Product+name+terminology) and row two of the [Best practices for common issues](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/722929640/InfoDev+Style+Guide#3.-Best-practices-for-common-issues),
-
-### Article use (a, an, & the)
-
-Some product or feature names are composed of common nouns like "Okta Expression Language" or "Okta Authorization Server". To make the sentence read naturally, feel free to use articles even though they aren't normally used with proper nouns. Let spoken language be your guide here.
-
-- When using the terms "Okta Identity Engine" or "Okta Classic Engine", don't use articles. For example, "Enhanced mail macros are supported in Okta Identity Engine." See [Terminology](#terminology).
-- When using the terms "Identity Engine" or "Classic Engine", don't use articles. For example, "Enhanced mail macros are supported in Identity Engine." See [Terminology](#terminology).
-- When using the term "Okta Expression Language", don't use articles. For example, "This document details the features and syntax of Okta Expression Language used in Identity Engine." See [Terminology](#terminology).
-
-### Dates
-
-Use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/) if you have to mention a date. Write dates using the "Month Day, Year" format. For example, "May 3, 2017".
-
-### Punctuation
-
-- **Spaces**: Use one space after periods, not two.
-- **Numerals**: To form the plural of a numeral, add "s" but no apostrophe. For example, "Type three 2s".
-- **Apostrophes**: Don't use apostrophes to form plurals of proper nouns, acronyms, and numerals. For example, the plural of "FAQ" is "FAQs", not "FAQ's". Don't pluralize single letters, symbols, or mathematical signs by adding an apostrophe and an "s".
-  - **Incorrect**: "Salesforce replaces unrecognizable characters with @'s."
-  - **Correct**: "Salesforce replaces unrecognizable characters with the at (@) sign."
-- **Comments in code examples**: If the comments are a complete sentence, use a period.
-
 ## General formatting
-
-### API endpoint intros
-When there is only one line for an endpoint introduction, it should be a sentence fragment without a period. When there is more information, give the first fragment a period and follow it with the additional sentences.
-
-**Examples:**<br>
-Adds a new application to your Okta organization<br>
-Adds a SWA application. This application is only available to the org that creates it.<br>
 
 ### Front matter
 
