@@ -125,7 +125,7 @@ Examples:
   - **Common nouns**: The common instance of something. For example, "A computer server" versus "A copy of Windows Server 2003".
   - **Common technical terms**: For example, use "access token" and "refresh token". (The OAuth 2.0 spec doesn't capitalize these, so why should we?)
 
-See [Product name terminology](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2414805644/Product+name+terminology) and row 2 of the [Best practices for common issues](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/722929640/InfoDev+Style+Guide#3.-Best-practices-for-common-issues)
+See [Product name terminology](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2414805644/Product+name+terminology) and row 2 of the [Best practices for common issues](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/722929640/InfoDev+Style+Guide#3.-Best-practices-for-common-issues),
 
 ### Article use (a, an, & the)
 
