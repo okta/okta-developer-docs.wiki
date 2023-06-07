@@ -30,14 +30,16 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Product Doc links](#product-doc-links)
   - [Endpoint URLs](#endpoint-urls)
   - [cURL snippets](#curl-snippets)
-  - [Category links](#category-links)
+
 
 - VuePress authoring
-  - [URL redirects](#url-redirects)
-  - [Reusable text snippets](#reusable-text-snippets)
-  - [API CRUD and lifecycle tags](#api-crud-and-lifecycle-tags)
+  - [API CRUD and lifecycle tags](#api-crud-and-lifecycle-tags)  
+  - [Category links](#category-links)
+  - [Global components](#global-components)
   - [Left side navigation](#left-side-navigation)
-
+  - [Reusable text snippets](#reusable-text-snippets)
+  - [URL redirects](#url-redirects)
+  
 > **Note**: For any topic not covered here, we use the [Okta InfoDev Style Guide](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/722929640/InfoDev+Style+Guide) and the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/). If you don't find it in either this guide or in Microsoft's, refer to the Chicago Manual of Style.
 
 ## Text and wording
@@ -126,7 +128,7 @@ Examples:
   - **Common nouns**: The common instance of something. For example, "A computer server" versus "A copy of Windows Server 2003".
   - **Common technical terms**: For example, use "access token" and "refresh token". (The OAuth 2.0 spec doesn't capitalize these, so why should we?)
 
-See [Product name terminology](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2414805644/Product+name+terminology) and row 2 of the [Best practices for common issues](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/722929640/InfoDev+Style+Guide#3.-Best-practices-for-common-issues),
+See [Product name terminology](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2414805644/Product+name+terminology) and row two of the [Best practices for common issues](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/722929640/InfoDev+Style+Guide#3.-Best-practices-for-common-issues),
 
 ### Article use (a, an, & the)
 
@@ -149,7 +151,7 @@ Use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/wel
   - **Correct**: "Salesforce replaces unrecognizable characters with the at (@) sign."
 - **Comments in code examples**: If the comments are a complete sentence, use a period.
 
-## General formatting and VuePress authoring
+## General formatting
 
 ### API endpoint intros
 When there is only one line for an endpoint introduction, it should be a sentence fragment without a period. When there is more information, give the first fragment a period and follow it with the additional sentences.
@@ -334,9 +336,9 @@ Use periods in table text only if the cells contain complete sentences or if the
 
 See [DevDoc Image Guidelines and Process](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2673517759/DevDoc+Image+Guidelines+and+Process). This content includes information on alt image text.
 
-### Linking
+### Links
 
-Links to external websites should follow standard markup rules:
+Links to external websites should follow standard markdown rules:
 
 `[link text here](https://link.to.external/doc)`
 
@@ -352,9 +354,9 @@ Links to headers within the same doc should use anchor tags (see [Headings](#hea
 
 Links to Okta product docs should use aliases instead of exact URLs. See [Alias links for H.O.C.](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2730590233/Alias+links+for+help.okta.com?src=search). 
 
-Classic example: `[Customization variables for email and SMS templates](https://help.okta.com/okta_help.htm?id=ext_ref_email_variables)` 
+**Classic example**: `[Customization variables for email and SMS templates](https://help.okta.com/okta_help.htm?id=ext_ref_email_variables)` 
 
-Identity Engine example: `[Manage Profile Enrollment policies
+**Identity Engine example**: `[Manage Profile Enrollment policies
 ](https://help.okta.com/okta_help.htm?type=oie&id=ext-create-profile-enrollment)`
 
 ### Endpoint URLs
@@ -401,6 +403,64 @@ curl -L -X POST "https://{yourOktaDomain}/idp/idx"
 }"
 ```
 You can generate this type of output in Postman by navigating to **Code** > **Generate Code Snippet** > **cURL**.
+
+
+## VuePress authoring
+
+### API CRUD and lifecycle tags
+
+See [Understand lifecycle and CRUD tags](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2712014995/Understand+lifecycle+and+CRUD+tags)
+
+### Category links
+
+If you need to include a list of links for a category group that was defined in the front matter, you can use the `CategoryLinks` component.
+
+As long as you have the category defined in your markdown front matter, such as:
+
+```
+---
+category: myCategory
+---
+```
+
+You can then use the `<CategoryLinks>` tag:
+
+```html
+<CategoryLinks category="myCategory" />
+```
+
+A few options are provided to allow for customization:
+
+| Property    | Description                                                                                   |
+|-------------|-----------------------------------------------------------------------------------------------|
+| category    | The category you want to display for the links. This is based on your markdown front matter.  |
+| linkPrefix  | [ADVANCED] This property allows you to include links based on the path, instead of a category.|
+| sort        | This property allows you to sort based on the defined property                                |
+| showExcerpt | This property defaults to `true` and displays the front matter excerpt.                       |
+
+### Global components
+
+Some documents on the site contain references to reusable text snippets. These references are replaced with the matching content from files located in the `packages/@okta/vuepress-theme-prose/global-components` directory. For example, the `<ApiLifecycle access="ea" />` tag in the [Customize email templates](https://developer.okta.com/docs/guides/email-customization/customize-email-templates/) source file is replaced with the content from the `ApiLifecycle.vue` file, customized with the `access` prop passed into the component.
+
+> **Note**: Reach out to the developer documentation team if you want to create a new text snippet.
+
+### Left side navigation
+
+The left side navigation (or tree nav) provides structured links to all the different articles available on the site. If you want to modify the tree nav, edit the following file:
+
+```
+packages/@okta/vuepress-theme-prose/const/navbar.const.js
+```
+
+Inside this file there is a separate exported object that contains the tree nav data for each major docs section (Guides, Concepts, References, etc.).
+
+For example:
+
+```
+export const concepts = [
+  …
+];
+```
 
 #### Create a link to an article
 
@@ -506,62 +566,6 @@ For example:
 ::: slot description
 Add embedded authentication to your SPA app with Okta Auth JS.
 :::
-```
-## VuePress authoring
-
-### API CRUD and lifecycle tags
-
-See [Understand lifecycle and CRUD tags](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2712014995/Understand+lifecycle+and+CRUD+tags)
-
-### Category links
-
-If you need to include a list of links for a category group that was defined in the front matter, you can use the `CategoryLinks` component.
-
-As long as you have the category defined in your markdown front matter, such as:
-
-```
----
-category: myCategory
----
-```
-
-You can then use the `<CategoryLinks>` tag:
-
-```html
-<CategoryLinks category="myCategory" />
-```
-
-A few options are provided to allow for customization:
-
-| Property    | Description                                                                                   |
-|-------------|-----------------------------------------------------------------------------------------------|
-| category    | The category you want to display for the links. This is based on your markdown front matter.  |
-| linkPrefix  | [ADVANCED] This property allows you to include links based on the path, instead of a category.|
-| sort        | This property allows you to sort based on the defined property                                |
-| showExcerpt | This property defaults to `true` and displays the front matter excerpt.                       |
-
-### Global components
-
-Some documents on the site contain references to reusable text snippets. These references are replaced with the matching content from files located in the `packages/@okta/vuepress-theme-prose/global-components` directory. For example, the `<ApiLifecycle access="ea" />` tag in the [Customize email templates](https://developer.okta.com/docs/guides/email-customization/customize-email-templates/) source file is replaced with the content from the `ApiLifecycle.vue` file, customized with the `access` prop passed into the component.
-
-> **Note**: Reach out to the developer documentation team if you want to create a new text snippet.
-
-### Left side navigation
-
-The left side navigation (or tree nav) provides structured links to all the different articles available on the site. If you want to modify the tree nav, edit the following file:
-
-```
-packages/@okta/vuepress-theme-prose/const/navbar.const.js
-```
-
-Inside this file there is a separate exported object that contains the tree nav data for each major docs section (Guides, Concepts, References, etc.).
-
-For example:
-
-```
-export const concepts = [
-  …
-];
 ```
 
 [[images/grammar-crackers.jpeg]]
