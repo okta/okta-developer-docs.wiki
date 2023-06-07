@@ -53,42 +53,20 @@ When you're writing, be sure to use the correct terms!
 
 - **OAuth 2.0**: Use the full name and number, as opposed to "OAuth" (Unless you are referring to the endpoint `/oauth`).
 
-- **OpenID Connect**: Use the full name unless you are referring to the endpoint `/oidc`. If using the full name becomes awkward in a topic, you can introduce the abbreviation on first use in the topic (for example, "OpenID Connect (OIDC)"), then use "OIDC" from then on in the topic. Use the full name in headings and titles.
+- **Object**: The objects our REST API returns. When you `GET` an Okta User, you are requesting an Object.
 
 - **Okta Identity Engine** and **Okta Classic Engine**: Use the full name for the first use of the term on a page (not including front matter). Don't use articles.
   - For example, "Enhanced mail macros are supported in Okta Identity Engine."
 
-- **Identity Engine** and **Classic Engine**: After the first use of the full name, use the truncated name for all subsequent mentions on a page. Don't use articles.
+  **Identity Engine** and **Classic Engine**: After the first use of the full name, use the truncated name for all subsequent mentions on a page. Don't use articles.
   - For example, "Enhanced mail macros are supported in Identity Engine."
+
+- **Okta Support**: To provide a CTA for those looking for support, use `contact your Okta account team or ask us on our [forum](https://devforum.okta.com/)`. Don't use the Okta support email.
+
+- **OpenID Connect**: Use the full name unless you are referring to the endpoint `/oidc`. If using the full name becomes awkward in a topic, you can introduce the abbreviation on first use in the topic (for example, "OpenID Connect (OIDC)"), then use "OIDC" from then on in the topic. Use the full name in headings and titles.
 
 - **Property**: Objects contain properties.
   - For example, "The User object has a `statusChanged` property."
-
-- **Object**: The objects our REST API returns. When you `GET` an Okta User, you are requesting an Object.
-
-- **Okta Support**: To provide a CTA for those looking for support, use `contact your Okta account team or ask us on our [forum](https://devforum.okta.com/)`. Do not use the Okta support email.
-
-- **Sign in**: Use "sign in" and "sign-in".
-
-  - Don't use "login", "log in", "log-in", "log off", "log-off", "signon", "sign on", or "sign-on".
-
-    > **Exception**: If you spell out SSO, "Single Sign-On" is allowed.
-
-  - Use a hyphen when it's an adjective. For example, "sign-in page" or "sign-out URI".
-
-  - No hyphen when it's a verb. For example, "Sign in to the app".
-  
-  - Avoid the use of sign-in as a noun, for example:<br>
-    **Incorrect:** ".....can initiate the sign-in."<br>
-    **Better:** "...can initiate the sign-in request."
-
-  **Caveat:** There are UI elements that use something other than what is defined here. We must use what is in the UI to not confuse the reader.
-
-- **Sign-In Widget**: First reference: "the Okta Sign-In Widget" Second reference: "the Sign-In Widget" or "the widget". 
-
-- **Social login**: Use "social login" instead of "social authentication".
-
-- **Style sheets**: Don't use "stylesheets"; it's definitely two words. This is why the abbreviation is "CSS", and not "CS".
 
 - **Redirect and embedded deployment models**: When talking about the two broad categories of authentication deployment models that Okta makes available, we should use the following language as a guide.  See [redirect-vs-embedded](/docs/concepts/redirect-vs-embedded/) for more information on these concepts.
   - When talking about the authentication methods as concepts in general, DO USE:
@@ -107,6 +85,16 @@ When you're writing, be sure to use the correct terms!
     - Embedded authentication model
   - Only use "Okta-hosted" when talking about the widget, for example "Okta-hosted Sign-In Widget", or "redirect to the Okta-hosted Sign-In Widget".
 
+- **Sign in**: Use "sign in" and "sign-in". See row 4 of [Best practices for common issues](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/722929640/InfoDev+Style+Guide#3.-Best-practices-for-common-issues) for detailed info. 
+
+  **Caveat:** There are UI elements that use something other than what is defined here. We must use what is in the UI to not confuse the reader.
+
+- **Sign-In Widget**: First reference: "the Okta Sign-In Widget" Second reference: "the Sign-In Widget" or "the widget". 
+
+- **Social login**: Use "social login" instead of "social authentication".
+
+- **Style sheets**: Don't use "stylesheets". It's definitely two words. This is why the abbreviation is "CSS", and not "CS".
+
 ### Acronyms and abbreviations
 
 If you need to define an acronym or abbreviation, spell it out on first use, then put the acronym or abbreviation in brackets after it. For example, "Amazon Web Services (AWS)" or "JSON Web Token (JWT)".
@@ -115,17 +103,17 @@ However, a lot of acronyms don't need to be defined like "JSON", "HTTP", and "SA
 
 If you need to add a term to the glossary, create an SRB Jira for glossary additions. See [Glossary guidelines](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/898763967/Glossary+guidelines) and clone the [SRB Jira template](https://oktainc.atlassian.net/browse/OKTA-385476).
 
-Solo file types should be capitalized. For example, "GIF" and "JPEG". However, you shouldn't capitalize file extensions when you're giving the full name of the file. For example, use `example.js` not `example.JS`.
+You should capitalize solo file types. For example, "GIF" and "JPEG". However, you shouldn't capitalize file extensions when you're giving the full name of the file. For example, use `example.js` not `example.JS`.
 
 Examples:
 
-- "Output is logged to the console as well as to a JSON log file."
-- "You can upload any JPEG, BMP, or PNG file."
-- "Download the `package.json` file."
+- Output is logged to the console as well as to a JSON log file.
+- You can upload any JPEG, BMP, or PNG file.
+- Download the `package.json` file.
 
 ### Capitalization
 
-- Do not use capitalization randomly. Use lowercase unless there is a specific reason for capitalizing.
+- Don't use capitalization randomly. Use lowercase unless there is a specific reason for capitalizing.
 - Use sentence case for headings. For example, use "This is a heading" and not "This Is A Heading".
 - Do capitalize:
   - **Proper nouns**: For example, "Microsoft" and "San Francisco".
@@ -137,13 +125,13 @@ Examples:
   - **Common nouns**: The common instance of something. For example, "A computer server" versus "A copy of Windows Server 2003".
   - **Common technical terms**: For example, use "access token" and "refresh token". (The OAuth 2.0 spec doesn't capitalize these, so why should we?)
 
-### Usage of articles (a, an, & the)
+### Article use (a, an, & the)
 
 Some product or feature names are composed of common nouns like "Okta Expression Language" or "Okta Authorization Server". To make the sentence read naturally, feel free to use articles even though they aren't normally used with proper nouns. Let spoken language be your guide here.
 
 - When using the terms "Okta Identity Engine" or "Okta Classic Engine", don't use articles. For example, "Enhanced mail macros are supported in Okta Identity Engine." See [Terminology](#terminology).
 - When using the terms "Identity Engine" or "Classic Engine", don't use articles. For example, "Enhanced mail macros are supported in Identity Engine." See [Terminology](#terminology).
-- When using the term "Okta Expression Language", don't use articles. For example, "This document details the features and syntax of Okta Expression Language used in the Identity Engine." See [Terminology](#terminology).
+- When using the term "Okta Expression Language", don't use articles. For example, "This document details the features and syntax of Okta Expression Language used in Identity Engine." See [Terminology](#terminology).
 
 ### Dates
 
@@ -160,21 +148,31 @@ Use the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/wel
 
 ## General formatting and VuePress authoring
 
-### API Endpoint Intros
+### API endpoint intros
 When there is only one line for an endpoint introduction, it should be a sentence fragment without a period. When there is more information, give the first fragment a period and follow it with the additional sentences.
 
 **Examples:**<br>
 Adds a new application to your Okta organization<br>
 Adds a SWA application. This application is only available to the org that creates it.<br>
 
-### Front Matter
+### Front matter
 
-For a standard API reference page, use [front matter](https://v1.vuepress.vuejs.org/guide/markdown.html#front-matter) similar to this example:
+For a standard API reference page or a guide, use [front matter](https://v1.vuepress.vuejs.org/guide/markdown.html#front-matter) similar to this example:
 
+API
 ```
 ---
-title: Your title
-excerpt: A short description
+title: Apps
+category: management
+---
+```
+
+Guide
+```
+---
+title: Token inline hook
+excerpt: Learn how to easily implement a token inline hook
+layout: Guides
 ---
 ```
 
@@ -188,11 +186,11 @@ We use the [atx style](https://daringfireball.net/projects/markdown/syntax#heade
 ### This is an H3
 ```
 
-The content under the front matter should not have any `h1` headers - this will be set by the `title` property. All `h2` headers in the content will be rendered as a link in the table of contents that renders on the right of the page.
+The content under the front matter should not have any `h1` headers - this is set by the `title` property. All `h2` headers in the content are rendered as a link in the table of contents that renders on the right of the page.
 
 To ensure that the heading levels are consistent, set "Request parameters", "Response parameters", "Request example", and "Response example" headings to the `h5` level.
 
-> **Note**: Anchor tags for headings will only render as lower case alphanumeric characters, along with `-` (hyphen) and `_` (underscore), and spaces are replaced with `-` (hyphens). All other characters will be removed. For example, the anchor tag for a heading named "Bits & Bytes" becomes `#bits--bytes`.
+> **Note**: Anchor tags for headings only render as lower case alphanumeric characters, along with `-` (hyphen) and `_` (underscore), and spaces are replaced with `-` (hyphens). All other characters are removed. For example, the anchor tag for a heading named "Bits & Bytes" becomes `#bits--bytes`.
 
 Use sentence case in all headings (only the initial word is uppercase and any "proper nouns"). See the [Use sentence-style capitalization](https://docs.microsoft.com/en-us/style-guide/text-formatting/using-type/use-sentence-style-capitalization) section in the Microsoft Manual of Style.
 
@@ -202,7 +200,7 @@ End-user Notifications Actions<br>
 Okta-hosted flows<br>
 Requests sent by Okta<br>
 
-Avoid using gerunds in titles and headings. Titles and headings should answer the question: What are you trying to do? For example, if a user decides, "I want to "Enroll in OMM", the heading of the related article should be "Enroll in OMM".
+Don't use gerunds in titles and headings. Titles and headings should answer the question: What are you trying to do? For example, if a user decides, "I want to "Enroll in OMM", the heading of the related article should be "Enroll in OMM".
 
 Don't use monospace `code formatting` in headings.
 
@@ -216,7 +214,7 @@ Do not use.
 
 ### Lists
 
-When providing a list of properties/parameters or any type of list of items and a description, use a colon after the item, a space, and then capitalize the first letter of the first word in the description, whether it is a fragment or a complete sentence.
+When providing a list of properties/parameters or any type of list of items and a description, use a colon after the item, a space, and then capitalize the first letter of the first word in the description, whether it's a fragment or a complete sentence.
 
 For example:
 
@@ -227,7 +225,7 @@ For example:
 
 #### List indents
 
-If have a text, code, or note block that belongs under an ordered or unordered list item, add 3 spaces to indent the block.
+If you have a text, code, or note block that belongs under an ordered or unordered list item, add three spaces to indent the block.
 This Markdown convention aligns the block under the list item. For example:
 
 ```
@@ -235,7 +233,7 @@ This Markdown convention aligns the block under the list item. For example:
 
    The block appears indented and aligned under the numbered item.
    
-   > **Note:** This note is indented and aligned under the numbered item. Add 3 spaces to indent code blocks as well as image tags.
+   > **Note:** This note is indented and aligned under the numbered item. Add three spaces to indent code blocks as well as image tags.
 ```
 
 **Result:**
@@ -250,7 +248,7 @@ This Markdown convention aligns the block under the list item. For example:
    extra code block example
    ```
 
-> **Note:** 2 tabs or 4 spaces work as well for list indents, but use 3 spaces for consistency.
+> **Note:** Two tabs or four spaces work as well for list indents, but use three spaces for consistency.
 
 #### Definition lists
 
@@ -289,7 +287,7 @@ Use for:
 
 ### JSON examples
 
-Examples should be actual JSON requests to, and responses from, our server. **Never create examples by hand.** If you have any doubts about security/privacy, you are free to modify the JSON examples once you have copied them, but they should always resemble real examples as closely as possible.
+Examples should be actual JSON requests to, and responses from, our server. **Never create examples by hand.** If you have any doubts about security/privacy, you are free to modify the JSON examples after you copy them, but they should always resemble real examples as closely as possible.
 
 Domain names used in examples must either be domains owned by Okta, TLDs, or domains set aside for this precise purpose. See [RFC 2606](https://tools.ietf.org/html/rfc2606#page-2).
 
@@ -313,7 +311,7 @@ Examples:
 - `https://${yourOktaDomain}/api/v1/domains/`
 - `https://${yourAppRedirectUri}`
 
-> **Note**: Request examples need Okta URLs with `$`, but response examples do not. The `$` symbol means that a dev must input an Okta URL. To include the symbol in a response example could be confusing.
+> **Note**: Request examples need Okta URLs with `$`, but response examples don't. The `$` symbol means that a dev must input an Okta URL. To include the symbol in a response example could be confusing.
 
 ### Markdown filename and folder format
 
@@ -321,7 +319,7 @@ Folder names and filenames should be all lower case and words separated by hyphe
 
 ### Tables
 
-If you have columns with unbroken text, you can ensure your table won't overlap the right-nav by adding this immediately after the table:
+If you have columns with unbroken text, you can ensure your table won't overlap the right nav by adding this immediately after the table:
 
 `{:.table .table-word-break}`
 
@@ -347,63 +345,16 @@ Links to headers within the same doc should use anchor tags (see [Headings](#hea
 
 `[link to doc header](#the-heading-label)`
 
-### Product Doc Links
+### Product Doc links
 
-Links to Okta product docs should use aliases instead of exact URLs. See [Alias for H.O.C. documentation](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/233849798/Aliases+for+H.O.C.+documentation). 
+Links to Okta product docs should use aliases instead of exact URLs. See [Alias links for H.O.C.](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2730590233/Alias+links+for+help.okta.com?src=search). 
 
-Classic Example: `[Customization variables for email and SMS templates](https://help.okta.com/okta_help.htm?id=ext_ref_email_variables)` 
+Classic example: `[Customization variables for email and SMS templates](https://help.okta.com/okta_help.htm?id=ext_ref_email_variables)` 
 
-Identity Engine Example: `[Manage Profile Enrollment policies
+Identity Engine example: `[Manage Profile Enrollment policies
 ](https://help.okta.com/okta_help.htm?type=oie&id=ext-create-profile-enrollment)`
 
-> **Note**: As of September 2021, the base URL has now changed for both classic and Identity Engine alias URLs. The alias documentation link will be updated soon. The links above are accurate, namely use `https://help.okta.com/okta_help.htm?id=` for a classic base URL (no #) and `https://help.okta.com/okta_help.htm?type=oie&id=` for an Identity Engine URL. Always check to make sure your alias URL renders.
-
-### URL redirects
-
-Redirect links are maintained for legacy bookmark support. They are listed in the `conductor.yml` file, which is located in the `packages/@okta/vuepress-site` directory.
-
-> **Note**: The redirects specified in the `conductor.yml` file are only functional on the live documentation site and can't be tested when using `yarn dev` to build the site locally. For more information on locally building the site, see [Getting set up](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site) and [Contributing to the Site](https://github.com/okta/okta-developer-docs/wiki/Contributing-to-the-Site).
-
-**Page Redirects**<br>
-You must create two redirect links for each legacy link you want to update, which ensures that multiple URL variations of the legacy link resolve to the new path. 
-
-To create a redirect from `old/path/1` to `new/path/2`, you need to add the following redirects:<br>
-
-- `- from: /old/path/1/index.html`
-- `    to: /new/path/2/`
-- `- from: /old/path/1`	  <-- **NOTE:** Make sure NOT to include a forward slash on this `from` redirect.
-- `    to: /new/path/2/`
-
-The two redirect links ensure that anyone who has a bookmark, or types in, the URLs `/old/path/1/`, `/old/path/1`, or `old/path/1/index.html` resolve correctly to the new URL (`/new/path/2/`).<br>
-
-Ensure that all legacy links point to the latest version of the page in question. If a page has been renamed more than once, make sure there are redirects for all versions of the page. For example:
-
-- `old/path/1 -> new/path/3`
-- `old/path/2 -> new/path/3`
-
-> **Note**: You don't need a redirect from a specific page anchor (i.e. you don't need a `from:` line with an anchor `#` to a section heading). For example: `from: /docs/guides/submit-app/openidconnect/main/#prepare-a-customer-facing-configuration-guide`. Redirects don't work with `from:` lines that have anchors.
-
-**Guide Redirects**<br>
-After you create a guide, if that guide is then renamed, in addition to the redirects for the guide's new name, you must add redirects for the guide path that includes `/-/`:
-
-- `- from: /docs/guides/guide-old-name/-/section1/`
-- `  to: /docs/guides/guide-new-name/section1/`
-- `- from: /docs/guides/guide-old-name/-/section2/`
-- `  to: /docs/guides/guide-new-name/section2/`
-
-and so on....
-
-The `/-/` portion of the URL is always there as a placeholder for language selection (stack selectors), even if the guide doesn't have stack selectors.
-
-> **Note**: You can't use the regular convention for Help Okta Doc aliases in the `conductor.yml` file. The build fails when a URL contains the `?` and `=` characters. Instead, use the following convention until we can address this issue in our redirect process:
-> * OIE: `https://help.okta.com/oie/en-us/okta_help_CSH.htm#<alias-identifier>`
-> * Classic: `https://help.okta.com/en-us/okta_help_CSH.htm#<alias-identifier>`
-
-**Troubleshooting**<br>
-* Ensure there is one non-blank line at the end of the `conductor.yml` file, otherwise an error is thrown during tests.
-* Ensure that formatting, tabbing, and spacing are exact as existing redirects.
-
-### Reusable text snippets
+### Global components
 
 Some documents on the site contain references to reusable text snippets. These references are replaced with the matching content from files located in the `packages/@okta/vuepress-theme-prose/global-components` directory. For example, the `<ApiLifecycle access="ea" />` tag in the [Customize email templates](https://developer.okta.com/docs/guides/email-customization/customize-email-templates/) source file is replaced with the content from the `ApiLifecycle.vue` file, customized with the `access` prop passed into the component.
 
@@ -411,45 +362,7 @@ Some documents on the site contain references to reusable text snippets. These r
 
 ### API CRUD tags
 
-CRUD operation graphics are rendered using the following code:
-
-`<ApiOperation method="CRUDOperationHere" url="/api/v1/path/goes/here" />`
-
-Available operations are:
-
-- `post`
-- `get`
-- `put`
-- `delete`
-
-For example, this Markdown:
-
-```html
-<ApiOperation method="delete" url="/api/v1/apps" />
-```
-
-would render as:
-
-![](https://github.com/okta/okta-developer-docs/blob/master/.github/images/api-operations-rendered.png)
-
-### Lifecycle tags
-
-We have special markdown tags and a custom plugin which enables you to mark content as **Early Access** and **Deprecated** in the API docs.
-
-> **Note**: Apply the tag to the top of the file after the title if the whole API is affected by the status. Otherwise, apply it to the most appropriate section, or next to the property name in a table.
-
-- **Early Access content**: `<ApiLifecycle access="ea" />`
-- **Deprecated content**: `<ApiLifecycle access="deprecated" />`
-
-For example, if you add:
-
-```html
-<ApiLifecycle access="beta" />
-```
-
-it would render as:
-
-![](https://github.com/okta/okta-developer-docs/blob/master/.github/images/api-lifecycle-rendered.png)
+See [Understand lifecycle and CRUD tags](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2712014995/Understand+lifecycle+and+CRUD+tags)
 
 ### Endpoint URLs
 
@@ -494,7 +407,7 @@ curl -L -X POST "https://{yourOktaDomain}/idp/idx"
     "identifier" : "{{username}}"
 }"
 ```
-You can generate this type of output in Postman by navigating to **Code > Generate Code Snippet > cURL**.
+You can generate this type of output in Postman by navigating to **Code** > **Generate Code Snippet** > **cURL**.
 
 ### Left side navigation
 
@@ -504,7 +417,7 @@ The left side navigation (or tree nav) provides structured links to all the diff
 packages/@okta/vuepress-theme-prose/const/navbar.const.js
 ```
 
-Inside this file you'll find a separate exported object containing the tree nav data for each major docs section (Guides, Concepts, References, etc.).
+Inside this file there is a separate exported object that contains the tree nav data for each major docs section (Guides, Concepts, References, etc.).
 
 For example:
 
