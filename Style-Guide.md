@@ -11,7 +11,7 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Punctuation](#punctuation)
 
 - General formatting and VuePress authoring
-  - [API Endpoint Intros](#api-endpoint-intros)
+  - [API endpoint intros](#api-endpoint-intros)
   - [Front matter](#front-matter)
   - [Headings](#headings)
   - [Bold](#Bold)
@@ -27,7 +27,7 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Images](#images)
   - [Define alt text for images and diagrams](#define-alt-text-for-images-and-diagrams)
   - [Linking](#linking)
-  - [Product Doc Links](#product-doc-links)
+  - [Product Doc links](#product-doc-links)
   - [URL redirects](#url-redirects)
   - [Reusable text snippets](#reusable-text-snippets)
   - [API CRUD tags](#api-crud-tags)
@@ -49,11 +49,11 @@ When you're writing, be sure to use the correct terms!
   - **Incorrect**: "Get all Factor Profiles."
   - **Correct**: "List all Factor Profiles."
 
-- **Okta Expression Language**: Use the full name. Don't use articles with it. For example, "This document details the features and syntax of Okta Expression Language used in the Identity Engine."
-
 - **OAuth 2.0**: Use the full name and number, as opposed to "OAuth" (Unless you are referring to the endpoint `/oauth`).
 
 - **Object**: The objects our REST API returns. When you `GET` an Okta User, you are requesting an Object.
+
+- **Okta Expression Language**: Use the full name. Don't use articles with it. For example, "This document details the features and syntax of Okta Expression Language used in the Identity Engine."
 
 - **Okta Identity Engine** and **Okta Classic Engine**: Use the full name for the first use of the term on a page (not including front matter). Don't use articles.
   - For example, "Enhanced mail macros are supported in Okta Identity Engine."
