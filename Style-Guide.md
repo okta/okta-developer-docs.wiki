@@ -12,24 +12,22 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Terminology](#terminology)
 - General formatting
   - [Bold](#Bold)
+  - [cURL snippets](#curl-snippets)
+  - [Endpoint URLs](#endpoint-urls)
   - [Front matter](#front-matter)
   - [Headings](#headings)
-  - [Italics](#italics)
-  - [Lists](#lists)
-  - [Underline](#underline)
-  - [Monospace](#monospace)
-  - [JSON examples](#json-examples)
-  - [Variables in examples](#variables-in-examples)
-  - [Okta URLs](#okta-urls)
-  - [Markdown filename and folder format](#markdown-filename-and-folder-format)
-  - [Tables](#tables)
   - [Images](#images)
-  - [Define alt text for images and diagrams](#define-alt-text-for-images-and-diagrams)
-  - [Linking](#linking)
-  - [Product Doc links](#product-doc-links)
-  - [Endpoint URLs](#endpoint-urls)
-  - [cURL snippets](#curl-snippets)
-
+  - [Italics](#italics)
+  - [JSON examples](#json-examples)
+  - [Links](#links)
+  - [Lists](#lists)
+  - [List indents](#list-indents)
+  - [Markdown filename and folder format](#markdown-filename-and-folder-format)
+  - [Monospace](#monospace)
+  - [Okta URLs](#okta-urls)
+  - [Tables](#tables)
+  - [Underline](#underline)
+  - [Variables in examples](#variables-in-examples)
 - VuePress authoring
   - [API CRUD and lifecycle tags](#api-crud-and-lifecycle-tags)  
   - [Category links](#category-links)
@@ -156,6 +154,54 @@ When you're writing, be sure to use the correct terms!
 
 ## General formatting
 
+### Bold
+
+Only use for UI elements, such as dialog box titles and UI element labels. For example, "Select the **People** tab of your Okta OpenID Connect app and click **Assign to People**."
+
+### cURL snippets
+
+cURL snippets should resemble the following:
+
+```curl
+curl -L -X POST "https://{yourOktaDomain}/idp/idx"
+  -H "Content-Type: application/json"
+  -d "{
+    "stateHandle" : "{{stateHandle}}",
+    "identifier" : "{{username}}"
+}"
+```
+You can generate this type of output in Postman by navigating to **Code** > **Generate Code Snippet** > **cURL**.
+
+### Endpoint URLs
+
+When you mention an endpoint in any Developer Doc content (including both bugs, features, and enhancements in the API Release Notes), always include the full path that follows `/api/v1/` for all endpoints except OAuth endpoints. For OAuth endpoints, always include the full path that follows `/v1/`. 
+
+Also, when referencing an endpoint in any content, always be sure to provide a link to the endpoint API Reference page. Use the word "endpoint" to insert the link.
+
+**Good:** If a user was converted to use an external Federated IdP instead of Okta, any subsequent attempt to convert the user with a call to the `/users/${userId}/lifecycle/reset_password` endpoint returned an HTTP 501 error instead of an HTTP 400 error.
+
+**Bad:** When attempting to reset a user's password using the `lifecycle/reset_password` endpoint, admins received an HTTP 500 error code rather than a valid error message if the user's email address was invalid. 
+
+**Good OAuth Example:** When an OAuth service client called the `/authorize` endpoint, the returned error description was inaccurate.
+
+**Good Release Notes Example:** During user import, some POST requests to the `/users` [endpoint](/docs/reference/api/users/#create-user) incorrectly triggered Inline Hooks, resulting in higher latency. (OKTA-335769)
+
+When referencing operations performed on an endpoint, mention the operation and link to that specific operation for the endpoint in the API Reference content. 
+
+**Good Release Notes Example:** When the [Create a new Binding](/docs/reference/api/roles/#create-a-new-binding) or the [Add more Members to a Binding](/docs/reference/api/roles/#add-more-members-to-a-binding) operation was performed on the `/resource-sets` endpoint, and included all users or all groups in the request, the request didn't fail as expected. (OKTA-459994)
+
+When referencing .well-known endpoints, include the full path after the Okta base URL:
+
+For example:
+
+`/.well-known/openid-configuration`
+
+`/.well-known/oauth-authorization-server`
+
+`/oauth2/{authorizationServerId}/.well-known/openid-configuration`
+
+`/oauth2/{authorizationServerId}/.well-known/oauth-authorization-server`
+
 ### Front matter
 
 For a standard API reference page or a guide, use [front matter](https://v1.vuepress.vuejs.org/guide/markdown.html#front-matter) similar to this example:
@@ -205,13 +251,40 @@ Don't use gerunds in titles and headings. Titles and headings should answer the 
 
 Don't use monospace `code formatting` in headings.
 
-### Bold
+### Images
 
-Only use for UI elements, such as dialog box titles and UI element labels. For example, "Select the **People** tab of your Okta OpenID Connect app and click **Assign to People**."
+See [DevDoc Image Guidelines and Process](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2673517759/DevDoc+Image+Guidelines+and+Process). This content includes information on alt image text.
 
 ### Italics
 
 Do not use.
+
+### JSON examples
+
+Examples should be actual JSON requests to, and responses from, our server. **Never create examples by hand.** If you have any doubts about security/privacy, you are free to modify the JSON examples after you copy them, but they should always resemble real examples as closely as possible.
+
+Domain names used in examples must either be domains owned by Okta, TLDs, or domains set aside for this precise purpose. See [RFC 2606](https://tools.ietf.org/html/rfc2606#page-2).
+
+### Links
+
+Links to external websites should follow standard markdown rules:
+
+`[link text here](https://link.to.external/doc)`
+
+Links to docs inside the developer.okta.com domain should specify the full relative paths:
+
+`[link to okta doc](/docs/doctype/subfolder/)`
+
+Links to headers within the same doc should use anchor tags (see [Headings](#headings) for anchor format) :
+
+`[link to doc header](#the-heading-label)`
+
+Links to product docs should use aliases instead of exact URLs. See [Alias links for H.O.C.](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2730590233/Alias+links+for+help.okta.com?src=search). 
+
+**Classic example**: `[Customization variables for email and SMS templates](https://help.okta.com/okta_help.htm?id=ext_ref_email_variables)` 
+
+**Identity Engine example**: `[Manage Profile Enrollment policies
+](https://help.okta.com/okta_help.htm?type=oie&id=ext-create-profile-enrollment)`
 
 ### Lists
 
@@ -224,7 +297,7 @@ For example:
 * **Client Secret**: Paste the secret that you obtained in the previous section.
 * **Scopes**: Leave the defaults. These scopes are included when Okta makes an OpenID Connect request to the Identity Provider.
 
-#### List indents
+### List indents
 
 If you have a text, code, or note block that belongs under an ordered or unordered list item, add three spaces to indent the block.
 This Markdown convention aligns the block under the list item. For example:
@@ -251,6 +324,57 @@ This Markdown convention aligns the block under the list item. For example:
 
 > **Note:** Two tabs or four spaces work as well for list indents, but use three spaces for consistency.
 
+### Markdown filename and folder format
+
+Folder names and filenames should be all lower case and words separated by hyphens.
+
+### Monospace
+
+Use for:
+
+- Variable names and values
+- Methods and functions
+- Terminal commands
+  - "Run `DemoApplication` or start it from the command line using `./mvnw spring-boot:run`"
+- Filenames
+  - "`example.js`"
+
+### Okta URLs
+
+In request examples, replace Okta URLs with `{yourOktaDomain}` and preface them with `$`:
+
+`https://${yourOktaDomain}/further/path/goes/here`
+
+Examples:
+- `https://${yourOktaDomain}/api/v1/domains/`
+- `https://${yourAppRedirectUri}`
+
+> **Note**: Request examples need Okta URLs with `$`, but response examples don't. The `$` symbol means that a dev must input an Okta URL. To include the symbol in a response example could be confusing.
+
+### Tables
+
+If you have columns with unbroken text, you can ensure your table won't overlap the right nav by adding this immediately after the table:
+
+`{:.table .table-word-break}`
+
+When listing properties in tables, list them in alphabetical order. You can paste the table items into MS Word and then hit the **Sort Alphabetically** button, or you can install and use the [Sort lines](https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines) VS Code extension.
+
+Use periods in table text only if the cells contain complete sentences or if they contain a mixture of fragments and sentences. Don't put a period at the end of a fragment.
+
+### Underline
+
+_Never_ use underlining.
+
+### Variables in examples
+
+Refer to variables using the appropriate parameter format, place in curly braces, and preface with `$`.
+
+Examples:
+- `${clientId}`
+- `${authorizationServerId}`
+
+> **Note**: Request examples need variables with `$`, but response examples do not. The `$` symbol means that a dev must input a variable. To include the symbol in a response example could be confusing.
+
 #### Definition lists
 
 Create definition lists using the following syntax in markdown:
@@ -270,136 +394,6 @@ First term
 ```
 
 You are advised to keep it as simple as possible.
-
-### Underline
-
-_Never_ use underlining.
-
-### Monospace
-
-Use for:
-
-- Variable names and values
-- Methods and functions
-- Terminal commands
-  - "Run `DemoApplication` or start it from the command line using `./mvnw spring-boot:run`"
-- Filenames
-  - "`example.js`"
-
-### JSON examples
-
-Examples should be actual JSON requests to, and responses from, our server. **Never create examples by hand.** If you have any doubts about security/privacy, you are free to modify the JSON examples after you copy them, but they should always resemble real examples as closely as possible.
-
-Domain names used in examples must either be domains owned by Okta, TLDs, or domains set aside for this precise purpose. See [RFC 2606](https://tools.ietf.org/html/rfc2606#page-2).
-
-### Variables in examples
-
-Refer to variables using the appropriate parameter format, place in curly braces, and preface with `$`.
-
-Examples:
-- `${clientId}`
-- `${authorizationServerId}`
-
-> **Note**: Request examples need variables with `$`, but response examples do not. The `$` symbol means that a dev must input a variable. To include the symbol in a response example could be confusing.
-
-### Okta URLs
-
-In request examples, replace Okta URLs with `{yourOktaDomain}` and preface them with `$`:
-
-`https://${yourOktaDomain}/further/path/goes/here`
-
-Examples:
-- `https://${yourOktaDomain}/api/v1/domains/`
-- `https://${yourAppRedirectUri}`
-
-> **Note**: Request examples need Okta URLs with `$`, but response examples don't. The `$` symbol means that a dev must input an Okta URL. To include the symbol in a response example could be confusing.
-
-### Markdown filename and folder format
-
-Folder names and filenames should be all lower case and words separated by hyphens.
-
-### Tables
-
-If you have columns with unbroken text, you can ensure your table won't overlap the right nav by adding this immediately after the table:
-
-`{:.table .table-word-break}`
-
-When listing properties in tables, list them in alphabetical order. You can paste the table items into MS Word and then hit the **Sort Alphabetically** button, or you can install and use the [Sort lines](https://marketplace.visualstudio.com/items?itemName=Tyriar.sort-lines) VS Code extension.
-
-Use periods in table text only if the cells contain complete sentences or if they contain a mixture of fragments and sentences. Don't put a period at the end of a fragment.
-
-### Images
-
-See [DevDoc Image Guidelines and Process](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2673517759/DevDoc+Image+Guidelines+and+Process). This content includes information on alt image text.
-
-### Links
-
-Links to external websites should follow standard markdown rules:
-
-`[link text here](https://link.to.external/doc)`
-
-Links to docs inside the developer.okta.com domain should specify the full relative paths:
-
-`[link to okta doc](/docs/doctype/subfolder/)`
-
-Links to headers within the same doc should use anchor tags (see [Headings](#headings) for anchor format) :
-
-`[link to doc header](#the-heading-label)`
-
-### Product Doc links
-
-Links to Okta product docs should use aliases instead of exact URLs. See [Alias links for H.O.C.](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2730590233/Alias+links+for+help.okta.com?src=search). 
-
-**Classic example**: `[Customization variables for email and SMS templates](https://help.okta.com/okta_help.htm?id=ext_ref_email_variables)` 
-
-**Identity Engine example**: `[Manage Profile Enrollment policies
-](https://help.okta.com/okta_help.htm?type=oie&id=ext-create-profile-enrollment)`
-
-### Endpoint URLs
-
-When you mention an endpoint in any Developer Doc content (including both bugs, features, and enhancements in the API Release Notes), always include the full path that follows `/api/v1/` for all endpoints except OAuth endpoints. For OAuth endpoints, always include the full path that follows `/v1/`. 
-
-Also, when referencing an endpoint in any content, always be sure to provide a link to the endpoint API Reference page. Use the word "endpoint" to insert the link.
-
-**Good:** If a user was converted to use an external Federated IdP instead of Okta, any subsequent attempt to convert the user with a call to the `/users/${userId}/lifecycle/reset_password` endpoint returned an HTTP 501 error instead of an HTTP 400 error.
-
-**Bad:** When attempting to reset a user's password using the `lifecycle/reset_password` endpoint, admins received an HTTP 500 error code rather than a valid error message if the user's email address was invalid. 
-
-**Good OAuth Example:** When an OAuth service client called the `/authorize` endpoint, the returned error description was inaccurate.
-
-**Good Release Notes Example:** During user import, some POST requests to the `/users` [endpoint](/docs/reference/api/users/#create-user) incorrectly triggered Inline Hooks, resulting in higher latency. (OKTA-335769)
-
-When referencing operations performed on an endpoint, mention the operation and link to that specific operation for the endpoint in the API Reference content. 
-
-**Good Release Notes Example:** When the [Create a new Binding](/docs/reference/api/roles/#create-a-new-binding) or the [Add more Members to a Binding](/docs/reference/api/roles/#add-more-members-to-a-binding) operation was performed on the `/resource-sets` endpoint, and included all users or all groups in the request, the request didn't fail as expected. (OKTA-459994)
-
-When referencing .well-known endpoints, include the full path after the Okta base URL:
-
-For example:
-
-`/.well-known/openid-configuration`
-
-`/.well-known/oauth-authorization-server`
-
-`/oauth2/{authorizationServerId}/.well-known/openid-configuration`
-
-`/oauth2/{authorizationServerId}/.well-known/oauth-authorization-server`
-
-
-### cURL snippets
-
-cURL snippets should resemble the following:
-
-```curl
-curl -L -X POST "https://{yourOktaDomain}/idp/idx"
-  -H "Content-Type: application/json"
-  -d "{
-    "stateHandle" : "{{stateHandle}}",
-    "identifier" : "{{username}}"
-}"
-```
-You can generate this type of output in Postman by navigating to **Code** > **Generate Code Snippet** > **cURL**.
-
 
 ## VuePress authoring
 
