@@ -10,7 +10,7 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Dates](#dates)
   - [Punctuation](#punctuation)
 
-- General formatting and VuePress authoring
+- General formatting
   - [API endpoint intros](#api-endpoint-intros)
   - [Front matter](#front-matter)
   - [Headings](#headings)
@@ -28,14 +28,16 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [Define alt text for images and diagrams](#define-alt-text-for-images-and-diagrams)
   - [Linking](#linking)
   - [Product Doc links](#product-doc-links)
-  - [URL redirects](#url-redirects)
-  - [Reusable text snippets](#reusable-text-snippets)
-  - [API CRUD tags](#api-crud-tags)
   - [Lifecycle tags](#lifecycle-tags)
   - [Endpoint URLs](#endpoint-urls)
   - [cURL snippets](#curl-snippets)
   - [Left side navigation](#left-side-navigation)
   - [Category links](#category-links)
+
+- VuePress authoring
+  - [URL redirects](#url-redirects)
+  - [Reusable text snippets](#reusable-text-snippets)
+  - [API CRUD and lifecycle tags](#api-crud-and-lifecycle-tags)
 
 > **Note**: For any topic not covered here, we use the [Okta InfoDev Style Guide](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/722929640/InfoDev+Style+Guide) and the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/). If you don't find it in either this guide or in Microsoft's, refer to the Chicago Manual of Style.
 
@@ -362,7 +364,7 @@ Some documents on the site contain references to reusable text snippets. These r
 
 > **Note**: Reach out to the developer documentation team if you want to create a new text snippet.
 
-### API CRUD tags
+### API CRUD and lifecycle tags
 
 See [Understand lifecycle and CRUD tags](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2712014995/Understand+lifecycle+and+CRUD+tags)
 
