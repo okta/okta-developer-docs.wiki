@@ -37,6 +37,8 @@ This style guide should be used for all documentation on the [developer.okta.com
   
 > **Note**: For any topic not covered here, we use the [Okta InfoDev Style Guide](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/722929640/InfoDev+Style+Guide) and the [Microsoft Style Guide](https://docs.microsoft.com/en-us/style-guide/welcome/). If you don't find it in either this guide or in Microsoft's, refer to the Chicago Manual of Style.
 
+> **Note:** Looking for information on adding a page to the TOC? See [Add a doc to the TOC](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/2779425280/Add+a+doc+to+the+TOC).
+
 ## Text and wording
 
 ### Acronyms and abbreviations
