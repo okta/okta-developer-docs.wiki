@@ -13,6 +13,7 @@ This style guide should be used for all documentation on the [developer.okta.com
 - General formatting
   - [Bold](#Bold)
   - [cURL snippets](#curl-snippets)
+  - [Definition lists](#definition-lists)
   - [Endpoint URLs](#endpoint-urls)
   - [Front matter](#front-matter)
   - [Headings](#headings)
@@ -171,6 +172,26 @@ curl -L -X POST "https://{yourOktaDomain}/idp/idx"
 }"
 ```
 You can generate this type of output in Postman by navigating to **Code** > **Generate Code Snippet** > **cURL**.
+
+### Definition lists
+
+Create definition lists using the following syntax in markdown:
+
+```
+First term
+: First definition
+Second term
+: Second definition
+```
+
+Note that while not suitable for creating multiple terms with a single definition (or vice versa), or embedding a complex series of items in a single definition, you can put multiple lines inside a single definition using HTML:
+
+```
+First term
+: <p>First definition para</p><p>Second definition para</p>
+```
+
+You are advised to keep it as simple as possible.
 
 ### Endpoint URLs
 
@@ -374,26 +395,6 @@ Examples:
 - `${authorizationServerId}`
 
 > **Note**: Request examples need variables with `$`, but response examples do not. The `$` symbol means that a dev must input a variable. To include the symbol in a response example could be confusing.
-
-#### Definition lists
-
-Create definition lists using the following syntax in markdown:
-
-```
-First term
-: First definition
-Second term
-: Second definition
-```
-
-Note that while not suitable for creating multiple terms with a single definition (or vice versa), or embedding a complex series of items in a single definition, you can put multiple lines inside a single definition using HTML:
-
-```
-First term
-: <p>First definition para</p><p>Second definition para</p>
-```
-
-You are advised to keep it as simple as possible.
 
 ## VuePress authoring
 
