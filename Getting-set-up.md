@@ -3,7 +3,7 @@ Okta's developer documentation (this repo) is built using the [VuePress](https:/
 There are currently 2 parts to the site: the content and the theming/plugins.
 
 ### Requirements
- - [Node](https://nodejs.org/en/download/): 8+ but not greater than 14.x (versions above are not supported at this time)
+ - [Node](https://nodejs.org/en/download/): versions 14.x or 16.x
  - [Yarn](https://yarnpkg.com/lang/en/docs/install/#windows-stable): 1.15+
 
 We recommend using one of the package manager options for installation as specified in the installation sites.
@@ -28,7 +28,7 @@ yarn install
 
 This installs everything you need to build the documentation on your machine.
 
-> **Note**: If you get errors installing the dependencies, then check your Node version. A Node version greater than 14.x is not supported. Downgrade your Node version to 14.x. if required. Be sure to check the error message and the version dependency based on your version of Yarn. There are several Yarn/Node pairings that work, some of which include: Yarn 1.22.19 and node 14.18.1; Yarn 1.22.18 and node 14.18.1; and Yarn 1.22.17 and node 14.13.1.
+> **Note**: If you get errors installing the dependencies, then check your Node version. Downgrade your Node version if required. Be sure to check the error message and the version dependency based on your version of Yarn. There are several Yarn/Node pairings that work, some of which include: Yarn 1.22.19 and node 14.18.1; Yarn 1.22.18 and node 14.18.1; Yarn 1.22.17 and node 14.13.1; and Yarn 1.22.22 and node 16.18.1.
 
 
 ### Previewing the site
