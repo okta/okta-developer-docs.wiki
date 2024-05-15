@@ -390,13 +390,11 @@ _Never_ use underlining.
 
 ### Variables in examples
 
-Refer to variables using the appropriate parameter format, place in curly braces, and preface with `$`.
+Refer to variables using the appropriate parameter format, place in curly braces.
 
 Examples:
-- `${clientId}`
-- `${authorizationServerId}`
-
-> **Note**: Request examples need variables with `$`, but response examples do not. The `$` symbol means that a dev must input a variable. To include the symbol in a response example could be confusing.
+- `{clientId}`
+- `{authorizationServerId}`
 
 ## VuePress authoring
 
