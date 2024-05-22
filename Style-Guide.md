@@ -201,7 +201,7 @@ When you mention an endpoint in any Developer Doc content (including both bugs, 
 
 Also, when referencing an endpoint in any content, always be sure to provide a link to the endpoint API Reference page. Use the word "endpoint" to insert the link.
 
-**Good:** If a user was converted to use an external Federated IdP instead of Okta, any subsequent attempt to convert the user with a call to the `/users/${userId}/lifecycle/reset_password` endpoint returned an HTTP 501 error instead of an HTTP 400 error.
+**Good:** If a user was converted to use an external Federated IdP instead of Okta, any subsequent attempt to convert the user with a call to the `/users/{userId}/lifecycle/reset_password` endpoint returned an HTTP 501 error instead of an HTTP 400 error.
 
 **Bad:** When attempting to reset a user's password using the `lifecycle/reset_password` endpoint, admins received an HTTP 500 error code rather than a valid error message if the user's email address was invalid. 
 
@@ -364,15 +364,13 @@ Use for:
 
 ### Okta URLs
 
-In request examples, replace Okta URLs with `{yourOktaDomain}` and preface them with `$`:
+In request examples, replace Okta URLs with `{yourOktaDomain}`:
 
-`https://${yourOktaDomain}/further/path/goes/here`
+`https://{yourOktaDomain}/further/path/goes/here`
 
 Examples:
-- `https://${yourOktaDomain}/api/v1/domains/`
-- `https://${yourAppRedirectUri}`
-
-> **Note**: Request examples need Okta URLs with `$`, but response examples don't. The `$` symbol means that a dev must input an Okta URL. To include the symbol in a response example could be confusing.
+- `https://{yourOktaDomain}/api/v1/domains/`
+- `https://{yourAppRedirectUri}`
 
 ### Tables
 
