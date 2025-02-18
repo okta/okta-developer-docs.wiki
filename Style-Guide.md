@@ -309,7 +309,7 @@ Links to product docs should use aliases instead of exact URLs. See [Alias links
 **Identity Engine example**: `[Manage Profile Enrollment policies
 ](https://help.okta.com/okta_help.htm?type=oie&id=ext-create-profile-enrollment)`
 
-### Lists
+### Unordered lists
 
 When providing a list of properties/parameters or any type of list of items and a description, use a colon after the item, a space, and then capitalize the first letter of the first word in the description, whether it's a fragment or a complete sentence.
 
@@ -319,6 +319,19 @@ For example:
 * **Client Id**: Paste the app ID or client ID that you obtained when you configured the Identity Provider in the previous section.
 * **Client Secret**: Paste the secret that you obtained in the previous section.
 * **Scopes**: Leave the defaults. These scopes are included when Okta makes an OpenID Connect request to the Identity Provider.
+
+### Ordered lists
+
+When providing a list of numbered items for task content, use the numeral `1` for each item. If you want to add indented numbered items, use the following string: `[[style="list-style-type:lower-alpha"]]`.
+
+For example:
+
+1. Install [Okta CLI](https://cli.okta.com/).
+1. If you don't already have a free Okta developer account:
+   1. Open your terminal.
+   [[style="list-style-type:lower-alpha"]]
+   1. Run `okta register`, and enter your first name, last name, email address, and country. You can ignore the invalid cookie header warning.
+   1. Click or tap **Activate** in the account activation email that is sent to the email address that you gave.
 
 ### List indents
 
