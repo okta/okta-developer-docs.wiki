@@ -15,6 +15,7 @@ This style guide should be used for all documentation on the [developer.okta.com
   - [cURL snippets](#curl-snippets)
   - [Definition lists](#definition-lists)
   - [Endpoint URLs](#endpoint-urls)
+  - [Error code references](#error-code-references)
   - [Front matter](#front-matter)
   - [Headings](#headings)
   - [Images](#images)
@@ -225,6 +226,14 @@ For example:
 `/oauth2/{authorizationServerId}/.well-known/openid-configuration`
 
 `/oauth2/{authorizationServerId}/.well-known/oauth-authorization-server`
+
+### Error code references
+
+When referring to an [HTTP error code](https://www.w3schools.com/tags/ref_httpmessages.asp), always include the HTTP prior to the error code number. This helps differentiate from Okta error codes in our content.
+
+**Good:** Okta responds to the poll request with an HTTP 400 `authorization_pending` error.
+
+**Bad:** If an invalid email is passed to `profile` in the request body, the response returns a 400 BAD REQUEST with error code E0000001.
 
 ### Front matter
 
