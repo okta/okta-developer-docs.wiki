@@ -41,6 +41,7 @@ The updated [wiki pages](https://github.com/okta/okta-developer-docs/wiki) outli
 * Order of elements
 * Headings [new]
 * Define alt text for images/diagrams
+* Error code references
 
 ### [Deploying a Doc Release](https://oktawiki.atlassian.net/wiki/spaces/DOC/pages/1707806413/How+to+work+on+weekly+and+monthly+API+Release+Notes#Blurb-Templates)
 
